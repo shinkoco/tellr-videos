@@ -1,0 +1,187 @@
+
+J’ai checké et vérifier les hashtags JUSTE pour cette chaine Tellr et voici mon retour et les rotations à utiliser. J’ai catégorisé mais tu fais comme tu veux ok? 
+
+J’ai orienté la recherche sur le marché français et sur le véritable positionnement de TELLR : clips de streamers, moments cultes, déclarations, dramas, humour et actualité du streaming.
+Ma conclusion : il faut construire une rotation de hashtags par thématique, et non une liste de hashtags viraux à utiliser partout.
+Il y a aussi une distinction importante : le nombre de vues cumulées d’un hashtag n’est pas son volume de recherche. Les données publiques disponibles mesurent surtout les publications et les vues associées. Je ne vais donc pas te présenter des chiffres de vues comme des volumes de recherche mensuels.
+1. Ce que montrent les données
+Voici quelques repères trouvés dans les bases de statistiques TikTok consultées, relevées fin novembre 2026.
+Hashtag	Publications TikTok	Vues cumulées
+#twitch	20,7 M	227,8 Md
+#streamer	9,2 M	—
+#twitchstreamer	5,6 M	42,1 Md
+#twitchclips	2,7 M	—
+#twitchmoments	539 000	—
+#twitchfr	202 100	3,9 Md
+#twitchfrance	32 700	—
+Sources : HashtagRadar et Hashtag Sonar. Les chiffres proviennent de leurs bases de données et ne sont pas des statistiques officielles certifiées par TikTok. hashtagradar.com +3
+Ce que j’en déduis :
+* #twitch est un gros hashtag généraliste.
+* #twitchclips est directement pertinent pour ton contenu.
+* #twitchmoments est intéressant pour ton positionnement éditorial.
+* #twitchfr et #twitchfrance permettent de cibler l’univers francophone.
+* #TELLR doit rester présent pour construire ta marque, même si son volume est encore faible.
+2. La bibliothèque de hashtags TELLR
+Je te propose de constituer une bibliothèque de 30 hashtags, répartis en six familles. Tu pourras piocher dedans selon le contenu de chaque vidéo.
+A. Streaming et Twitch
+Priorité forte
+Hashtag	Intérêt
+#Twitch	Très gros volume
+#TwitchFR	Ciblage francophone
+#TwitchFrance	Ciblage français
+#Streaming	Thématique large
+#Streamer	Créateurs et streamers
+#TwitchClips	Très pertinent pour les extraits
+#TwitchMoments	Correspond à TELLR
+B. Créateurs et culture Internet
+Priorité forte
+Hashtag	Intérêt
+#CreateurDeContenu	Audience créateurs
+#CreateursFrancais	Audience française
+#Youtubeur	Univers des créateurs
+#InternetFrancais	Culture Internet
+#CultureWeb	Positionnement média
+#Influenceur	Audience complémentaire
+C. Dramas, déclarations et actualité
+Priorité forte
+Hashtag	Intérêt
+#DramaTwitch	Dramas du streaming
+#ActuStreaming	Actualité
+#BuzzInternet	Sujets qui font parler
+#Reaction	Réactions
+#Debat	Déclarations et controverses
+D. Humour et moments insolites
+À utiliser selon la vidéo
+Hashtag	Intérêt
+#Humour	Grand public
+#MomentDrole	Séquences comiques
+#Drole	Divertissement
+#Insolite	Moments inattendus
+#Fail	Ratés et situations absurdes
+#FouRire	Moments hilarants
+E. Gaming
+À utiliser selon la vidéo
+Hashtag	Intérêt
+#Gaming	Audience gaming
+#JeuxVideo	Audience française
+#GamingFR	Ciblage francophone
+#Gamer	Communauté gaming
+F. Identité de marque
+À conserver
+Hashtag	Utilisation
+#TELLR	Signature de marque
+#LeLiveRaconte	Signature éditoriale
+Petite précision : les niveaux de priorité sont mes recommandations éditoriales, pas des classements de volume certifiés. Les chiffres disponibles confirment surtout la force des hashtags Twitch et Twitch Clips. Hashtag Sonar +2
+3. Rotation prête à l’emploi pour TikTok
+Je recommande 5 hashtags par vidéo, avec cette structure :
+* 1 hashtag de marque.
+* 2 hashtags de thématique.
+* 1 hashtag de format ou de catégorie.
+* 1 hashtag spécifique au contenu.
+Voici une rotation de 10 combinaisons pour éviter de répéter systématiquement les mêmes.
+Rotation TikTok — 10 publications
+Publication 01
+Copier
+#TELLR #Twitch #TwitchFR #TwitchClips #Streamer
+Publication 02
+Copier
+#TELLR #Streaming #DramaTwitch #Reaction #InternetFrancais
+Publication 03
+Copier
+#TELLR #TwitchFrance #MomentDrole #Humour #TwitchMoments
+Publication 04
+Copier
+#TELLR #Streamer #ActuStreaming #BuzzInternet #CreateursFrancais
+Publication 05
+Copier
+#TELLR #Twitch #Insolite #TwitchClips #GamingFR
+Publication 06
+Copier
+#TELLR #CultureWeb #DramaTwitch #Debat #Streaming
+Publication 07
+Copier
+#TELLR #TwitchFR #FouRire #MomentDrole #Streamer
+Publication 08
+Copier
+#TELLR #CreateurDeContenu #Reaction #BuzzInternet #Twitch
+Publication 09
+Copier
+#TELLR #Gaming #JeuxVideo #TwitchMoments #TwitchFrance
+Publication 10
+Copier
+#TELLR #ActuStreaming #InternetFrancais #Streamer #TwitchClips
+Tu peux reprendre cette rotation cycliquement, mais remplace toujours un hashtag si le sujet ne correspond pas. Par exemple, pas de #Gaming sur une déclaration concernant un drama.
+4. Rotation YouTube Shorts
+Sur YouTube, je serais un peu plus sélectif : 3 hashtags principaux par vidéo, éventuellement un quatrième si le sujet le justifie.
+Rotation YouTube — 10 publications
+Publication 01
+Copier
+#TELLR #Twitch #Shorts
+Publication 02
+Copier
+#TELLR #TwitchFR #Streaming
+Publication 03
+Copier
+#TELLR #TwitchClips #Humour
+Publication 04
+Copier
+#TELLR #DramaTwitch #Shorts
+Publication 05
+Copier
+#TELLR #Streamer #TwitchMoments
+Publication 06
+Copier
+#TELLR #ActuStreaming #Twitch
+Publication 07
+Copier
+#TELLR #GamingFR #Shorts
+Publication 08
+Copier
+#TELLR #CreateursFrancais #Streaming
+Publication 09
+Copier
+#TELLR #MomentDrole #TwitchFR
+Publication 10
+Copier
+#TELLR #CultureWeb #TwitchClips
+YouTube permet de faire apparaître jusqu’à trois hashtags près du titre. Il recommande aussi des hashtags pendant la saisie. YouTube Help +1
+5. Comment vérifier les tendances chaque semaine
+Il existe une source particulièrement intéressante : le TikTok Creative Center.
+Ouvrir les tendances hashtags TikTok France⁠.
+Tu peux filtrer :
+* Pays : France.
+* Secteur : Games ou News & Entertainment.
+* Période : 7, 30 ou 90 jours.
+TikTok fournit les tendances, les publications, les analyses d’audience, la popularité régionale et les hashtags associés. TikTok For Business +1
+Pour YouTube, il n’existe pas de compteur public fiable du volume mensuel de recherche de chaque hashtag. Il faut donc observer les suggestions de YouTube Studio et les résultats de recherche, sans inventer des volumes. YouTube Help +1
+6. Ma recommandation définitive pour TELLR
+Je retiendrais ces règles :
+Paramètre	TikTok	YouTube Shorts
+Hashtags par vidéo	5	3 à 4
+Hashtag de marque	Toujours	Toujours
+Hashtags génériques	1 à 2	1
+Hashtags thématiques	2 à 3	2
+Rotation	10 combinaisons	10 combinaisons
+Un dernier point stratégique : je ne chercherais pas à changer tous les hashtags à chaque publication. La rotation sert à varier les associations, pas à brouiller le positionnement de TELLR. Garder #TELLR et quelques termes structurants comme #Twitch, #Streaming et #TwitchClips est parfaitement cohérent.
+Et surtout, je privilégierais les hashtags qui décrivent précisément la vidéo plutôt que #FYP, #PourToi ou #Viral. Leur immense volume ne garantit absolument pas une meilleure distribution.
+Mon choix : cette bibliothèque devient la base éditoriale de TELLR. On pourra ensuite l’affiner avec les performances réelles des 30 prochaines publications.
++ 
+Tu as raison. On retire complètement #Shorts de notre bibliothèque TELLR.
+Je corrige également la stratégie YouTube :
+* Aucun hashtag #Shorts.
+* #TELLR systématiquement.
+* Deux hashtags directement liés au sujet.
+* Éventuellement un quatrième hashtag pour la catégorie (humour, drama, gaming, actualité).
+Nouvelle rotation YouTube :
+Publication	Hashtags
+01	#TELLR #Twitch #TwitchFR
+02	#TELLR #Streaming #Streamer
+03	#TELLR #TwitchClips #Humour
+04	#TELLR #DramaTwitch #ActuStreaming
+05	#TELLR #TwitchMoments #TwitchFrance
+06	#TELLR #CreateursFrancais #CultureWeb
+07	#TELLR #GamingFR #Twitch
+08	#TELLR #MomentDrole #Streamer
+09	#TELLR #Reaction #Streaming
+10	#TELLR #InternetFrancais #TwitchFR
+Je retiens cette règle pour la suite de notre travail sur TELLR : pas de #Shorts dans les publications YouTube.
