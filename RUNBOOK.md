@@ -121,3 +121,4 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 
 ## HASHTAGS (28/11)
 Lire HASHTAGS.md : rotation de 10 combinaisons (TikTok 5 hashtags, YouTube 3), #TELLR toujours, jamais #Shorts, adapter au sujet.
+- Jamais deux hashtags avec le même mot ou la même racine (voir HASHTAGS.md, règle absolue).
