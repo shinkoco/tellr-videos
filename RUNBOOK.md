@@ -122,3 +122,6 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 ## HASHTAGS (28/11)
 Lire HASHTAGS.md : rotation de 10 combinaisons (TikTok 5 hashtags, YouTube 3), #TELLR toujours, jamais #Shorts, adapter au sujet.
 - Jamais deux hashtags avec le même mot ou la même racine (voir HASHTAGS.md, règle absolue).
+
+## YOUTUBE : règle des 24 h glissantes (29/11, erreur « daily posting limit » sur le Short de Kameto)
+La limite de 2 Shorts se mesure sur 24 h GLISSANTES et non par jour calendaire. Pour chaque Short : dueAt ≥ (heure d'envoi réelle, ou dueAt si pas encore envoyé, de l'AVANT-DERNIER Short de la chaîne TELLR) + 24 h 10 min, arrondi aux 5 min supérieures. Lister les posts envoyés ET programmés de la chaîne (Buffer list_posts) avant chaque envoi. Les heures « ~12:35 » et « ~21:35 » sont des cibles : les décaler si besoin. Si un post est en erreur « daily posting limit », le replanifier après l'heure autorisée (ne pas le supprimer).
