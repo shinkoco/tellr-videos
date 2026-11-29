@@ -1,6 +1,7 @@
 # TELLR — runbook
 
 Chaîne TikTok **TELLR** (@tellr_fr). Signature : **« TELLR. Le live, raconté. »**
+Lien YouTube (bio TikTok) : https://www.youtube.com/@Tellr_fr
 Bio (fait foi, 29/11, déjà en ligne sur TikTok, sur 2 lignes) :
 > Le live, raconté.
 > L'actu vue par les créateurs, en 90 sec.
