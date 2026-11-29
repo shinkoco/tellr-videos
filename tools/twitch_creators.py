@@ -8,7 +8,7 @@ LOGINS = """squeezie michou inoxtag domingo zerator kamet0 etoiles mistermv joue
 hugodecrypte samueletienne ponce angledroit bagherajones ultia aminematue gotaga rivenzi sardoche zacknani wankilstudio
 laink maximebiaggi doigby clemquicourt zawa_prod wissksrr mastu jltomy anyme023 littlebigwhale brucegrannec lefrenchie
 trinity maghla hortyunderscore deujna joyca byilhann alphacast mynthos billy lebouseuh potatozsh sylvainlevy
-chesscomfr djilsi nico_la theguill84""".split()
+clemovitch chesscomfr djilsi nico_la theguill84""".split()
 def gql(q):
     r = urllib.request.Request("https://gql.twitch.tv/gql", json.dumps({"query": q}).encode(), {"Client-Id": "kimne78kx3ncx6brgo4mv6wki5h1ko"})
     return json.load(urllib.request.urlopen(r, timeout=30))

@@ -31,6 +31,13 @@ Bio : « Le live, raconté. / Les moments forts des créateurs, en 90 secondes. 
 
 Exemple de référence : clips/tests/tellr_test2_michou.mp4 (+ .json = spec complète).
 
+## POSITIONNEMENT MÉDIA (décidé par Mathieu le 29/11/2026 — fait foi)
+- TELLR devient une chaîne média / d'actualité RACONTÉE PAR LES CRÉATEURS. Critère : un créateur ou streamer francophone qui raconte, analyse ou réagit à un sujet (actu générale, politique et société, web et streaming, tech, sport, culture, argent, gaming en réaction), avec un moment fort en 90 s max.
+- Sources élargies : revues de presse et analyses en live de créateurs (ex. Samuel Étienne « La Matinée est Tienne », Clément Viktorovitch, HugoDécrypte). Jamais les chaînes de médias institutionnels (L'Humanité, etc.) : ce sont des médias, pas des créateurs. Niches trop étroites (une seule discipline sportive) : non.
+- Mesure : viser environ 1 clip sur 3 en actu hors gaming au début, puis ajuster selon les vues (decision dans insights.takeaways du HUB).
+- Sujets sensibles (politique, faits d'actualité) : citation EXACTE et contexte factuel vérifié par recherche web, aucune prise de position de la chaîne, jamais de rumeur non sourcée.
+- Les descriptions YouTube gardent la phrase actuelle « L'actu des créateurs, en 90 sec. » tant que Mathieu ne demande pas de la changer.
+
 ## CATALOGUE ÉLARGI (demandé par Mathieu le 28/11/2026 — fait foi)
 - Raison : la demande est faible sur le périmètre habituel. On élargit les sujets.
 - JEU VIDÉO AUTORISÉ pour les RÉACTIONS (rire, surprise, rage, débat, annonce, avis, histoire racontée). Le gameplay pur (action ou performance sans réaction qui porte le moment) reste exclu. Test : sans les images du jeu, le moment garde-t-il son intérêt par ce que dit ou vit le streamer ? Au montage, garder le visage du streamer bien visible (facecam).
