@@ -1,7 +1,9 @@
 # TELLR — runbook
 
 Chaîne TikTok **TELLR** (@tellr_fr). Signature : **« TELLR. Le live, raconté. »**
-Bio (fait foi, 29/11, déjà en ligne sur TikTok) : « Le live, raconté. / L'actu vue par les créateurs, en 90 sec. »
+Bio (fait foi, 29/11, déjà en ligne sur TikTok, sur 2 lignes) :
+> Le live, raconté.
+> L'actu vue par les créateurs, en 90 sec.
 
 ## LIGNE ÉDITORIALE (décidée le 23/11/2026 — fait foi, remplace l'ancienne idée « clips d'entrepreneurs »)
 - Le meilleur du live, jeu vidéo compris QUAND C'EST UNE RÉACTION (règle du 28/11, voir CATALOGUE ÉLARGI) : moments drôles, clashs, débats, réactions à l'actu, histoires racontées en live,
