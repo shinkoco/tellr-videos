@@ -1,11 +1,12 @@
 {
- "updated": "2026-11-28T06:55:00+01:00",
- "date_label": "Samedi 28 novembre",
+ "updated": "2026-11-29T06:50:00+01:00",
+ "date_label": "Dimanche 29 novembre",
  "alerts": [
-  "TELLR : peu de demande hors jeu vidéo (GTA 6 domine), les 3 moments sont des clips de la semaine à audience modeste (environ 200 à 400 vues sur Twitch).",
-  "TELLR : 12:30, Willem Dafoe est l'identification de LeFrenchie, l'acteur n'a pas été identifié à l'image lors de la vérification. Des passants apparaissent (live en rue). Un nom cité est remplacé par […].",
-  "TELLR : 18:30, LittleBigWhale parle d'une application liée à sa gamelle (aucune marque nommée, partenariat éventuel non vérifié).",
-  "TELLR : 21:30, débrief à plusieurs, l'intervenant n'est pas identifié. Clip source de 54 s, écran de fin allongé à 6 s pour dépasser 61 s. Un nom incertain est remplacé par […]."
+  "TELLR : demande modeste pour les 3 moments du jour (environ 420 à 660 vues sur Twitch, clips de la semaine).",
+  "TELLR : 12:30, des images du show de catch commenté en live (logos visibles, dont BoursoBank) apparaissent. Lequel des deux raconte n'est pas précisé. Des mots grossiers restent audibles, sans sous-titres.",
+  "TELLR : 18:30, un logo « W » (probablement Whatnot) apparaît à l'image : partenariat éventuel non vérifié.",
+  "TELLR : 21:30, sujet politique (programme de Mélenchon) : débat vif, les répliques ne sont pas attribuées, des passages incertains ne sont pas sous-titrés et l'extrait s'arrête en pleine discussion.",
+  "TELLR : YouTube, 9 posts programmés sur 10 dans Buffer (toutes chaînes). Pas de nouveau rattrapage ajouté : les créneaux de 12:35 sont déjà pris jusqu'au 01/12. 9 clips restent à envoyer."
  ],
  "channel": {
   "name": "TELLR",
@@ -13,31 +14,43 @@
    "TELLR,",
    "3 clips programmés."
   ],
-  "summary": "LeFrenchie (Willem Dafoe en pleine rue) à 12:30, LittleBigWhale (la gamelle des chats) à 18:30, débrief PSG-Roma chez BruceGrannec à 21:30. Publication automatique.",
+  "summary": "La cascade de catch chez MaximeBiaggi à 12:30, Michou et son Dracaufeu à 18:30, le débat Sardoche × BadMulch à 21:30. Sur YouTube : Kameto à 12:35 et Michou à 21:35. Publication automatique.",
   "today": [
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "LeFrenchie · « J'ai vu sa tête de face » (Drôle)",
+    "title": "MaximeBiaggi · la cascade de catch (Coulisses)",
+    "status": "programmé"
+   },
+   {
+    "time": "12:35",
+    "platform": "YouTube",
+    "title": "Kameto · départ de Yike",
     "status": "programmé"
    },
    {
     "time": "18:30",
     "platform": "TikTok",
-    "title": "LittleBigWhale · « L'auteur du crime » (Insolite)",
+    "title": "Michou · Dracaufeu (Culture)",
     "status": "programmé"
    },
    {
     "time": "21:30",
     "platform": "TikTok",
-    "title": "Débrief PSG-Roma · Dembélé (Sport)",
+    "title": "Sardoche × BadMulch (Débat)",
+    "status": "programmé"
+   },
+   {
+    "time": "21:35",
+    "platform": "YouTube",
+    "title": "Michou · Dracaufeu",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
     "day": "Demain",
-    "text": "3 clips TELLR prévus à 12:30, 18:30 et 21:30 (préparés au prochain passage)"
+    "text": "3 clips TikTok à 12:30, 18:30 et 21:30 (préparés au prochain passage) · YouTube : Étoiles à 12:35"
    }
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
@@ -45,143 +58,162 @@
    "followers": 1118,
    "goal": 1000,
    "followers_delta": 0,
-   "followers_note": "1 118 au dernier relevé (27/11), objectif 1 000 dépassé. Pas de relevé à J-7 avant le 02/12.",
-   "views_7d": 17516,
+   "followers_note": "1 118 au dernier relevé (28/11), objectif 1 000 dépassé. Pas de relevé à J-7 avant le 02/12.",
+   "views_7d": 24635,
    "views_prev_7d": 0,
-   "avg_views": 1946,
-   "avg_watch": 18.0,
-   "avg_note": "9 vidéos (25 au 27/11) ; synchro du 28/11 au matin."
+   "avg_views": 2053,
+   "avg_watch": 15.3,
+   "avg_note": "12 vidéos (25 au 28/11) ; synchro du 29/11 au matin, vidéos du 28/11 encore récentes.",
+   "yt_views_7d": 555,
+   "yt_views_prev_7d": 0,
+   "yt_avg_views": 278,
+   "yt_note": "2 Shorts envoyés le 28/11 (553 et 2 vues, relevé du 28/11 au soir ; le second avait moins d'une heure)."
   },
   "insights": {
    "groups_title": "Par streamer",
    "streamers": [
     {
      "label": "ZeratoR",
-     "value": 8492,
+     "value": 8957,
      "detail": "1 clip"
     },
     {
      "label": "ClemQuiCourt",
-     "value": 3668,
-     "detail": "1 clip"
-    },
-    {
-     "label": "Kameto",
-     "value": 2202,
+     "value": 5870,
      "detail": "1 clip"
     },
     {
      "label": "Jean Massiet",
-     "value": 1286,
+     "value": 3499,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Kameto",
+     "value": 2223,
      "detail": "1 clip"
     },
     {
      "label": "Michou",
-     "value": 771,
+     "value": 785,
+     "detail": "1 clip"
+    },
+    {
+     "label": "BruceGrannec",
+     "value": 762,
+     "detail": "1 clip"
+    },
+    {
+     "label": "LeFrenchie",
+     "value": 716,
+     "detail": "1 clip"
+    },
+    {
+     "label": "LittleBigWhale",
+     "value": 711,
      "detail": "1 clip"
     },
     {
      "label": "Domingo",
-     "value": 323,
+     "value": 327,
      "detail": "1 clip"
     },
     {
      "label": "Hugo au perchoir",
-     "value": 300,
+     "value": 302,
      "detail": "1 clip"
     },
     {
      "label": "Étoiles",
-     "value": 248,
+     "value": 250,
      "detail": "1 clip"
     },
     {
      "label": "Joueur du Grenier",
-     "value": 226,
+     "value": 233,
      "detail": "1 clip"
     }
    ],
    "formats": [
     {
      "label": "Court 61-70 s",
-     "value": 1965,
-     "detail": "6 clips · 16,4 s regardées · 2,8 % vu en entier"
+     "value": 1609,
+     "detail": "9 clips · 13,1 s regardées · 2,0 % vu en entier"
     },
     {
      "label": "Long 71-90 s",
-     "value": 1908,
-     "detail": "3 clips · 21,2 s regardées · 2,3 % vu en entier"
+     "value": 3385,
+     "detail": "3 clips · 21,8 s regardées · 2,7 % vu en entier"
     }
    ],
    "slots": [
     {
      "label": "12:30",
-     "value": 415,
-     "detail": "3 clips",
+     "value": 496,
+     "detail": "4 clips",
      "group": 1
     },
     {
      "label": "18:30",
-     "value": 4889,
-     "detail": "2 clips",
-     "group": 1
-    },
-    {
-     "label": "21:30",
-     "value": 2057,
+     "value": 4389,
      "detail": "3 clips",
      "group": 1
     },
     {
+     "label": "21:30",
+     "value": 2289,
+     "detail": "4 clips",
+     "group": 1
+    },
+    {
      "label": "22:30",
-     "value": 323,
+     "value": 327,
      "detail": "1 clip (sorti en retard)",
      "group": 1
     }
    ],
    "takeaways": [
-    "Garder les coulisses et l'actu d'un événement précis : ZeratoR, ClemQuiCourt et Kameto sont en tête (1 clip chacun, échantillon encore petit).",
-    "Garder les deux formats : vues moyennes quasi égales (1 965 contre 1 908).",
-    "Tester des ouvertures plus directes : à 6 s il reste 35 à 66 % des spectateurs.",
-    "Garder 12:30, 18:30 et 21:30 : 12:30 est le plus faible (415 vues), mais sur 3 clips seulement."
+    "Garder l'actu précise et les coulisses : ZeratoR, ClemQuiCourt et Jean Massiet sont en tête (1 clip chacun, échantillon encore petit).",
+    "Tester encore le 71-90 s quand l'histoire le justifie : 3 385 vues contre 1 609, mais sur 3 clips seulement.",
+    "Tester des ouvertures plus directes : les clips du 28/11 ne sont regardés que 5 à 9 s en moyenne (vidéos encore récentes).",
+    "Garder 12:30, 18:30 et 21:30 : 12:30 est le plus faible (496 vues), sur 4 clips."
    ],
    "top": [
     {
      "title": "ZeratoR · drama des qualifs VALORANT",
-     "views": 8492,
-     "detail": "92 likes · 4 partages · 25,6 s regardées"
+     "views": 8957,
+     "detail": "95 likes · 4 partages · 25,5 s regardées"
     },
     {
      "title": "ClemQuiCourt · coulisses du live",
-     "views": 3668,
-     "detail": "97 likes · 2 partages · 26,3 s regardées"
+     "views": 5870,
+     "detail": "149 likes · 2 partages · 29,0 s regardées"
     },
     {
-     "title": "Kameto · départ de Yike",
-     "views": 2202,
-     "detail": "54 likes · 3 partages · 16,5 s regardées"
+     "title": "Jean Massiet · règles de l'Arcom",
+     "views": 3499,
+     "detail": "111 likes · 2 partages · 24,7 s regardées"
     }
    ]
   },
   "trend": {
    "labels": [
-    "22/11",
     "23/11",
     "24/11",
     "25/11",
     "26/11",
     "27/11",
-    "28/11"
+    "28/11",
+    "29/11"
    ],
    "series": {
     "TikTok": [
      0,
      0,
-     0,
      1391,
      2580,
-     12164,
-     1381
+     14311,
+     5466,
+     887
     ]
    }
   }

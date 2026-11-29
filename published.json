@@ -103,5 +103,32 @@
   "file": "clips/2026-11-28/tellr_debrief_psg_dembele.mp4",
   "slot": "21:30",
   "zernio_post": "6b0a6ba37ceb2676da6b2d25"
+ },
+ {
+  "date": "2026-11-29",
+  "streamer": "MaximeBiaggi",
+  "title": "La cascade de catch qui faisait le plus peur",
+  "source": "Twitch clip GracefulJollyAlpacaHumbleLife-c2hIZOeuCXRLiXRl (VOD 2931691457 @7654s)",
+  "file": "clips/2026-11-29/tellr_biaggi_catch.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b0bbac67dbd12fc113aba56"
+ },
+ {
+  "date": "2026-11-29",
+  "streamer": "Michou",
+  "title": "Boosters Pokémon : Dracaufeu sort",
+  "source": "Twitch clip TriangularBeautifulBaguetteSSSsss-4g4SaqlQbhTUBI-5",
+  "file": "clips/2026-11-29/tellr_michou_dracaufeu.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b0bbac712dbc1ecdeeeeab7"
+ },
+ {
+  "date": "2026-11-29",
+  "streamer": "Sardoche",
+  "title": "Débat avec BadMulch : les livres d'économie",
+  "source": "Twitch clip FancyEsteemedPelicanBloodTrail-UzP-gDGXRYMrEPcc (VOD 2942337608 @6934s)",
+  "file": "clips/2026-11-29/tellr_sardoche_debat.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b0bbac77dbd12fc113aba65"
  }
 ]
