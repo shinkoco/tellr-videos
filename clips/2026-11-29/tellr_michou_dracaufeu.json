@@ -1,0 +1,117 @@
+{
+ "src": "s_michou.mp4",
+ "start": 0,
+ "end": 60.0,
+ "guest": "Michou",
+ "category": "Culture",
+ "source": "Michou · Twitch",
+ "hook": "Regarde comment elle est belle !",
+ "context": "Ouverture de boosters Pokémon en live.",
+ "caption_y": 930,
+ "hook_secs": 3.0,
+ "end_secs": 4.5,
+ "zooms": [],
+ "takeaway": "En ouverture de cartes, une seule révélation suffit à enflammer le live.",
+ "captions": [
+  [
+   3.4,
+   5.2,
+   "une carte en *or*"
+  ],
+  [
+   8.6,
+   9.5,
+   "*Dracaufeu !*"
+  ],
+  [
+   9.5,
+   11.2,
+   "allez stop les Célébi"
+  ],
+  [
+   11.3,
+   12.2,
+   "*Dracaufeu !*"
+  ],
+  [
+   12.2,
+   13.2,
+   "qu'est-ce qu'on a d'autre ?"
+  ],
+  [
+   14.8,
+   16.3,
+   "frérot, il y en a beaucoup"
+  ],
+  [
+   18.3,
+   20.0,
+   "allez, du *rouge*"
+  ],
+  [
+   20.4,
+   21.5,
+   "stop, du rouge"
+  ],
+  [
+   21.6,
+   23.1,
+   "stop, du *rouge*"
+  ],
+  [
+   26.6,
+   27.5,
+   "il l'a *fait !*"
+  ],
+  [
+   29.0,
+   29.6,
+   "il l'a fait !"
+  ],
+  [
+   29.6,
+   31.1,
+   "attends, il y en a *d'autres !*"
+  ],
+  [
+   31.2,
+   33.2,
+   "non, frérot, montre !"
+  ],
+  [
+   36.4,
+   38.0,
+   "*Let's go !*"
+  ],
+  [
+   43.3,
+   44.2,
+   "*Let's go !*"
+  ],
+  [
+   48.9,
+   49.8,
+   "regarde comment elle est *belle !*"
+  ],
+  [
+   49.9,
+   51.6,
+   "elle est *master class,* frérot"
+  ],
+  [
+   51.7,
+   53.1,
+   "en plus elle est *parfaite*"
+  ],
+  [
+   57.1,
+   59.0,
+   "*sleeve, sleeve !*"
+  ],
+  [
+   59.1,
+   60.0,
+   "top loader !"
+  ]
+ ]
+}

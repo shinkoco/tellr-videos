@@ -233,7 +233,7 @@ def main(spec_path, out):
         caption_png(text, p)
         inputs += ["-i", p]
         idx = 3 + i
-        filt.append(f"[{last}][{idx}:v]overlay=0:1300:enable='between(t,{a},{b})'[c{i}]"); last = f"c{i}"
+        filt.append(f"[{last}][{idx}:v]overlay=0:{spec.get('caption_y',1300)}:enable='between(t,{a},{b})'[c{i}]"); last = f"c{i}"
     clip = os.path.join(tmp, "clip.mp4")
     run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt), "-map", f"[{last}]", "-map", "0:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy", clip])
