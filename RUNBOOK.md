@@ -135,3 +135,8 @@ Lire HASHTAGS.md : rotation de 10 combinaisons (TikTok 5 hashtags, YouTube 3), #
 
 ## YOUTUBE : règle des 24 h glissantes (29/11, erreur « daily posting limit » sur le Short de Kameto)
 La limite de 2 Shorts se mesure sur 24 h GLISSANTES et non par jour calendaire. Pour chaque Short : dueAt ≥ (heure d'envoi réelle, ou dueAt si pas encore envoyé, de l'AVANT-DERNIER Short de la chaîne TELLR) + 24 h 10 min, arrondi aux 5 min supérieures. Lister les posts envoyés ET programmés de la chaîne (Buffer list_posts) avant chaque envoi. Les heures « ~12:35 » et « ~21:35 » sont des cibles : les décaler si besoin. Si un post est en erreur « daily posting limit », le replanifier après l'heure autorisée (ne pas le supprimer).
+
+## RYTHME ET PAIEMENT YOUTUBE (décision de Mathieu, 29/11/2026)
+- Rythme maintenu : 3 TikTok par jour + 2 YouTube Shorts par jour, sur Buffer gratuit, sans aucun outil payant.
+- Point d'étape dans 1 à 2 mois (fin janvier 2027) : si les chiffres décollent (vues, abonnés en forte hausse, monétisation YouTube proche), passer à un plan payant (ex. Buffer Essentials, limite 100 Shorts/24 h avec e-mail vérifié) et augmenter la cadence. Sinon, on reste en gratuit.
+- Pour ce point d'étape, le HUB doit montrer : abonnés et vues YouTube sur 7 jours, évolution des abonnés, distance aux seuils de monétisation.
