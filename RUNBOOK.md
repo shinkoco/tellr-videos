@@ -38,7 +38,7 @@ Exemple de référence : clips/tests/tellr_test2_michou.mp4 (+ .json = spec comp
 - Sources élargies : revues de presse et analyses en live de créateurs (ex. Samuel Étienne « La Matinée est Tienne », Clément Viktorovitch, HugoDécrypte). Jamais les chaînes de médias institutionnels (L'Humanité, etc.) : ce sont des médias, pas des créateurs. Niches trop étroites (une seule discipline sportive) : non.
 - Mesure : viser environ 1 clip sur 3 en actu hors gaming au début, puis ajuster selon les vues (decision dans insights.takeaways du HUB).
 - Sujets sensibles (politique, faits d'actualité) : citation EXACTE et contexte factuel vérifié par recherche web, aucune prise de position de la chaîne, jamais de rumeur non sourcée.
-- Les descriptions YouTube gardent la phrase actuelle « L'actu des créateurs, en 90 sec. » tant que Mathieu ne demande pas de la changer.
+- Descriptions YouTube (29/11) : la phrase est « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. », alignée sur la bio.
 
 ## CATALOGUE ÉLARGI (demandé par Mathieu le 28/11/2026 — fait foi)
 - Raison : la demande est faible sur le périmètre habituel. On élargit les sujets.
