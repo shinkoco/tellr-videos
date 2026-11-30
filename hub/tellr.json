@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T06:50:00+01:00",
- "date_label": "Dimanche 29 novembre",
+ "updated": "2026-11-30T06:45:00+01:00",
+ "date_label": "Lundi 30 novembre",
  "alerts": [
-  "TELLR : demande modeste pour les 3 moments du jour (environ 420 à 660 vues sur Twitch, clips de la semaine).",
-  "TELLR : 12:30, des images du show de catch commenté en live (logos visibles, dont BoursoBank) apparaissent. Lequel des deux raconte n'est pas précisé. Des mots grossiers restent audibles, sans sous-titres.",
-  "TELLR : 18:30, un logo « W » (probablement Whatnot) apparaît à l'image : partenariat éventuel non vérifié.",
-  "TELLR : 21:30, sujet politique (programme de Mélenchon) : débat vif, les répliques ne sont pas attribuées, des passages incertains ne sont pas sous-titrés et l'extrait s'arrête en pleine discussion.",
-  "TELLR : YouTube, 9 posts programmés sur 10 dans Buffer (toutes chaînes). Pas de nouveau rattrapage ajouté : les créneaux de 12:35 sont déjà pris jusqu'au 01/12. 9 clips restent à envoyer."
+  "TELLR : YouTube, le Short ZeratoR a été décalé au 01/12 à 19:10 pour respecter la limite de 2 Shorts par 24 h. 7 posts programmés sur 10 dans Buffer (toutes chaînes).",
+  "TELLR : 12:30, logos visibles à l'image (Holy, habillage « Subathon Miami ») ; flux de lancement de la NASA affiché dans le live. Quelques répliques et mots grossiers possibles, non tous sous-titrés.",
+  "TELLR : 18:30, grossièretés audibles et non sous-titrées. L'image montre un jeu et un court extrait vidéo avec Mbappé ; une marque de casque est visible.",
+  "TELLR : 21:30, sujet politique : séance du 24/11 (clip de 6 jours). L'écran montre les images de l'Assemblée. La phrase « Je rêve ou elle compare… » est la réaction de Massiet, pas les mots de la ministre. Une partie inaudible (environ 5 s) est conservée pour tenir 61 s.",
+  "TELLR : demande modeste aujourd'hui hors GTA VI (clips retenus : environ 50 à 1 500 vues sur Twitch)."
  ],
  "channel": {
   "name": "TELLR",
@@ -14,206 +14,216 @@
    "TELLR,",
    "3 clips programmés."
   ],
-  "summary": "La cascade de catch chez MaximeBiaggi à 12:30, Michou et son Dracaufeu à 18:30, le débat Sardoche × BadMulch à 21:30. Sur YouTube : Kameto à 12:35 et Michou à 21:35. Publication automatique.",
+  "summary": "La fusée de JLTomy à 12:30, le grand écart d'Anyme023 à 18:30, Jean Massiet face à la réponse de la ministre à 21:30. Sur YouTube : Étoiles à 19:00 et la fusée à 21:35. Publication automatique.",
   "today": [
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "MaximeBiaggi · la cascade de catch (Coulisses)",
-    "status": "programmé"
-   },
-   {
-    "time": "12:35",
-    "platform": "YouTube",
-    "title": "Kameto · départ de Yike",
+    "title": "JLTomy · décollage d'une Falcon 9 (Espace)",
     "status": "programmé"
    },
    {
     "time": "18:30",
     "platform": "TikTok",
-    "title": "Michou · Dracaufeu (Culture)",
+    "title": "Anyme023 · le grand écart (Insolite)",
+    "status": "programmé"
+   },
+   {
+    "time": "19:00",
+    "platform": "YouTube",
+    "title": "Étoiles · culture G",
     "status": "programmé"
    },
    {
     "time": "21:30",
     "platform": "TikTok",
-    "title": "Sardoche × BadMulch (Débat)",
+    "title": "Jean Massiet · réponse à l'Assemblée (Politique)",
     "status": "programmé"
    },
    {
     "time": "21:35",
     "platform": "YouTube",
-    "title": "Michou · Dracaufeu",
+    "title": "JLTomy · décollage d'une Falcon 9",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
     "day": "Demain",
-    "text": "3 clips TikTok à 12:30, 18:30 et 21:30 (préparés au prochain passage) · YouTube : Étoiles à 12:35"
+    "text": "3 clips TikTok à 12:30, 18:30 et 21:30 (préparés au prochain passage) · YouTube : ZeratoR à 19:10, Sardoche à 21:45"
    }
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
    "followers": 1118,
    "goal": 1000,
-   "followers_delta": 0,
-   "followers_note": "1 118 au dernier relevé (28/11), objectif 1 000 dépassé. Pas de relevé à J-7 avant le 02/12.",
-   "views_7d": 24635,
+   "followers_delta": null,
+   "followers_note": "1 118 au relevé du 29/11, stable depuis le 25/11 (1 119). Objectif 1 000 dépassé ; pas encore de relevé à J-7.",
+   "views_7d": 34637,
    "views_prev_7d": 0,
-   "avg_views": 2053,
-   "avg_watch": 15.3,
-   "avg_note": "12 vidéos (25 au 28/11) ; synchro du 29/11 au matin, vidéos du 28/11 encore récentes.",
-   "yt_views_7d": 555,
+   "avg_views": 2309,
+   "avg_watch": 15.2,
+   "avg_note": "15 vidéos (25 au 29/11), synchro du 30/11 à l'aube ; la journée du 30/11 est partielle.",
+   "yt_views_7d": 2072,
    "yt_views_prev_7d": 0,
-   "yt_avg_views": 278,
-   "yt_note": "2 Shorts envoyés le 28/11 (553 et 2 vues, relevé du 28/11 au soir ; le second avait moins d'une heure)."
+   "yt_avg_views": 691,
+   "yt_note": "3 Shorts comptés (1 328, 743 et 1 vue, ce dernier envoyé il y a moins de 24 h) ; relevé Buffer du 29/11. Kameto (0 vue, moins de 24 h) ignoré."
   },
   "insights": {
    "groups_title": "Par streamer",
    "streamers": [
     {
      "label": "ZeratoR",
-     "value": 8957,
+     "value": 9115,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Sardoche",
+     "value": 8176,
      "detail": "1 clip"
     },
     {
      "label": "ClemQuiCourt",
-     "value": 5870,
+     "value": 6002,
      "detail": "1 clip"
     },
     {
      "label": "Jean Massiet",
-     "value": 3499,
+     "value": 3550,
      "detail": "1 clip"
     },
     {
      "label": "Kameto",
-     "value": 2223,
-     "detail": "1 clip"
-    },
-    {
-     "label": "Michou",
-     "value": 785,
+     "value": 2236,
      "detail": "1 clip"
     },
     {
      "label": "BruceGrannec",
-     "value": 762,
+     "value": 786,
      "detail": "1 clip"
     },
     {
+     "label": "Michou",
+     "value": 752,
+     "detail": "2 clips"
+    },
+    {
      "label": "LeFrenchie",
-     "value": 716,
+     "value": 721,
      "detail": "1 clip"
     },
     {
      "label": "LittleBigWhale",
-     "value": 711,
+     "value": 718,
+     "detail": "1 clip"
+    },
+    {
+     "label": "MaximeBiaggi",
+     "value": 704,
      "detail": "1 clip"
     },
     {
      "label": "Domingo",
-     "value": 327,
+     "value": 329,
      "detail": "1 clip"
     },
     {
      "label": "Hugo au perchoir",
-     "value": 302,
+     "value": 306,
      "detail": "1 clip"
     },
     {
      "label": "Étoiles",
-     "value": 250,
+     "value": 255,
      "detail": "1 clip"
     },
     {
      "label": "Joueur du Grenier",
-     "value": 233,
+     "value": 236,
      "detail": "1 clip"
     }
    ],
    "formats": [
     {
      "label": "Court 61-70 s",
-     "value": 1609,
-     "detail": "9 clips · 13,1 s regardées · 2,0 % vu en entier"
+     "value": 2025,
+     "detail": "12 clips · 13,6 s regardées · 2,0 % vu en entier"
     },
     {
      "label": "Long 71-90 s",
-     "value": 3385,
-     "detail": "3 clips · 21,8 s regardées · 2,7 % vu en entier"
+     "value": 3447,
+     "detail": "3 clips · 21,7 s regardées · 2,7 % vu en entier"
     }
    ],
    "slots": [
     {
      "label": "12:30",
-     "value": 496,
-     "detail": "4 clips",
+     "value": 541,
+     "detail": "5 clips",
      "group": 1
     },
     {
      "label": "18:30",
-     "value": 4389,
-     "detail": "3 clips",
-     "group": 1
-    },
-    {
-     "label": "21:30",
-     "value": 2289,
+     "value": 3524,
      "detail": "4 clips",
      "group": 1
     },
     {
+     "label": "21:30",
+     "value": 3501,
+     "detail": "5 clips",
+     "group": 1
+    },
+    {
      "label": "22:30",
-     "value": 327,
+     "value": 329,
      "detail": "1 clip (sorti en retard)",
      "group": 1
     }
    ],
    "takeaways": [
-    "Garder l'actu précise et les coulisses : ZeratoR, ClemQuiCourt et Jean Massiet sont en tête (1 clip chacun, échantillon encore petit).",
-    "Tester encore le 71-90 s quand l'histoire le justifie : 3 385 vues contre 1 609, mais sur 3 clips seulement.",
-    "Tester des ouvertures plus directes : les clips du 28/11 ne sont regardés que 5 à 9 s en moyenne (vidéos encore récentes).",
-    "Garder 12:30, 18:30 et 21:30 : 12:30 est le plus faible (496 vues), sur 4 clips."
+    "Garder l'actu hors gaming à environ 1 clip sur 3 ou plus : 4 011 vues en moyenne (Sardoche, Massiet, Hugo) contre 5 676 pour l'esport (ZeratoR, Kameto) ; échantillon trop petit (3 et 2 clips), aucun vrai gaming en réaction à comparer.",
+    "Garder les débats et l'actu précise : Sardoche monte à 8 176 vues en moins d'une nuit.",
+    "Tester des ouvertures plus directes : sur la vidéo Sardoche, il reste 52 % des spectateurs à 10 s.",
+    "Garder 18:30 et 21:30 ; surveiller 12:30 (541 vues en moyenne sur 5 clips)."
    ],
    "top": [
     {
      "title": "ZeratoR · drama des qualifs VALORANT",
-     "views": 8957,
-     "detail": "95 likes · 4 partages · 25,5 s regardées"
+     "views": 9115,
+     "detail": "96 likes · 4 partages · 25,5 s regardées"
+    },
+    {
+     "title": "Sardoche × BadMulch · débat",
+     "views": 8176,
+     "detail": "95 likes · 8 partages · 24,4 s regardées"
     },
     {
      "title": "ClemQuiCourt · coulisses du live",
-     "views": 5870,
+     "views": 6002,
      "detail": "149 likes · 2 partages · 29,0 s regardées"
-    },
-    {
-     "title": "Jean Massiet · règles de l'Arcom",
-     "views": 3499,
-     "detail": "111 likes · 2 partages · 24,7 s regardées"
     }
    ]
   },
   "trend": {
    "labels": [
-    "23/11",
     "24/11",
     "25/11",
     "26/11",
     "27/11",
     "28/11",
-    "29/11"
+    "29/11",
+    "30/11"
    ],
    "series": {
     "TikTok": [
-     0,
      0,
      1391,
      2580,
      14311,
      5466,
-     887
+     3209,
+     7680
     ]
    }
   }

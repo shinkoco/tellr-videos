@@ -130,5 +130,32 @@
   "file": "clips/2026-11-29/tellr_sardoche_debat.mp4",
   "slot": "21:30",
   "zernio_post": "6b0bbac77dbd12fc113aba65"
+ },
+ {
+  "date": "2026-11-30",
+  "streamer": "JLTomy",
+  "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
+  "source": "Twitch clip SincereEnergeticMangetoutMrDestructoid-Q9GHzN5OmefI9Td1 (VOD 2943165820 @102244s)",
+  "file": "clips/2026-11-30/tellr_jltomy_fusee.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b0d0b46a4b6e1cd7b410b2e"
+ },
+ {
+  "date": "2026-11-30",
+  "streamer": "Anyme023",
+  "title": "Anyme023 : le grand écart sans faire exprès",
+  "source": "Twitch clip ShinyToughCheetahTooSpicy-LtVWyOEJkZgXFjZS",
+  "file": "clips/2026-11-30/tellr_anyme_grand_ecart.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b0d0b475118b1d3e511a00a"
+ },
+ {
+  "date": "2026-11-30",
+  "streamer": "Jean Massiet",
+  "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
+  "source": "Twitch clip BusyInquisitiveDragonfruitKappa-7GanHq6orXYOirKu (VOD 2939306485 @6163s)",
+  "file": "clips/2026-11-30/tellr_massiet_ministre.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b0d0b48a4b6e1cd7b410b38"
  }
 ]
