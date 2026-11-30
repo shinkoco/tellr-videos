@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:57:42Z",
+  "updated": "2026-11-30T13:04:14Z",
   "date_label": "Lundi 30 novembre",
   "alerts": [],
   "channel": {
@@ -26,6 +26,12 @@
         "time": "19:00",
         "platform": "YouTube",
         "title": "Étoiles · culture G",
+        "status": "programmé"
+      },
+      {
+        "time": "20:15",
+        "platform": "YouTube",
+        "title": "Anyme023 · le grand écart",
         "status": "programmé"
       },
       {
@@ -222,7 +228,7 @@
       }
     },
     "notes": [
-      "YouTube, le Short ZeratoR a été décalé au 01/12 à 19:10 pour respecter la limite de 2 Shorts par 24 h. 7 posts programmés sur 10 dans Buffer (toutes chaînes).",
+      "Outils : depuis le 30/11 à 14:00, TELLR YouTube passe par Zernio (Buffer ne l'a plus) ; Kess TikTok est sur Buffer. Test en cours : 3 Shorts en moins de 24 h (19:00, 20:15, 21:35), puis ZeratoR et Sardoche le 01/12. Résultat à lire demain.",
       "12:30, logos visibles à l'image (Holy, habillage « Subathon Miami ») ; flux de lancement de la NASA affiché dans le live. Quelques répliques et mots grossiers possibles, non tous sous-titrés.",
       "18:30, grossièretés audibles et non sous-titrées. L'image montre un jeu et un court extrait vidéo avec Mbappé ; une marque de casque est visible.",
       "21:30, sujet politique : séance du 24/11 (clip de 6 jours). L'écran montre les images de l'Assemblée. La phrase « Je rêve ou elle compare… » est la réaction de Massiet, pas les mots de la ministre. Une partie inaudible (environ 5 s) est conservée pour tenir 61 s.",
