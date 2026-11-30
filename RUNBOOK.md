@@ -55,6 +55,14 @@ Exemple de référence : clips/tests/tellr_test2_michou.mp4 (+ .json = spec comp
 - Si la programmation échoue : réessayer, sinon le signaler dans les alertes du HUB. Ne JAMAIS se rabattre sur un brouillon.
 - La charte validée ci-dessus s'applique. Ne jamais toucher aux tâches, dépôts ou comptes de Tamko et de Partners in Vice.
 
+## COMMUNICATION : TOUT PASSE PAR LE HUB, SILENCE SINON (décidé par Mathieu le 30/11/2026 — fait foi)
+- Mathieu ne lit pas le récap quotidien : plus de récap dans la conversation de la tâche. Le but : alléger le flux, le moins de bruit possible.
+- Réponse finale de la tâche = UNE ligne : « TELLR : OK » quand tout s'est passé normalement. Pas de liste de clips, de stats, de liens ni de commentaires.
+- Un VRAI message (2 à 3 phrases, en français) UNIQUEMENT pour une erreur ou un GROS blocage non résolu : TikTok non programmé après réessai, compte Zernio ou Buffer déconnecté ou authentification expirée, impossible de produire 3 clips, dépôt impossible à pousser. Dans ce cas : la même chose en « alerts » du HUB.
+- hub/tellr.json : `alerts` = SEULEMENT ces erreurs ou gros blocages (barre « PROBLÈME » rouge dans le HUB ; liste vide = « TOUT EST OK »). Tout le reste (images ou logos visibles, mots grossiers, sujet sensible, décalage automatique d'un Short, demande modeste, places Buffer) va dans `notes` : liste de phrases courtes affichée dans le Log, sans déclencher de problème.
+- hub/tellr.json : `analyses` = les analyses que Mathieu recevait dans la conversation ; elles s'affichent dans l'onglet ANALYSES du HUB. Entrée : {"date": "AAAA-MM-JJ", "title", "tag" ("Hebdo", "Hashtags", "Positionnement", "YouTube"…), "summary" (1 à 2 phrases), "points": [constats], "decisions": [garder / arrêter / tester]}. Ajouter une entrée « Hebdo » chaque LUNDI (7 derniers jours : vues et abonnés TikTok et YouTube, actu hors gaming contre gaming en réaction, vues par type et par base de hashtags, décisions) et une entrée quand un échantillon devient exploitable (6 clips par groupe) ou quand quelque chose change nettement. Pas d'entrée les autres jours. Garder les 12 plus récentes. Ne jamais supprimer l'entrée du 30/11 (étude hashtags).
+- Pas de Slack. Pas d'autre canal.
+
 ## Installation (chaque exécution repart de zéro)
 `pip install --break-system-packages -q yt-dlp faster-whisper numpy pillow cairosvg` puis vérifier `ffmpeg` (sinon `apt-get install -y -q ffmpeg`).
 Les polices Inter Display sont attendues dans /usr/share/fonts/opentype/inter (sinon les télécharger dans tools/fonts/).
@@ -66,7 +74,7 @@ Les polices Inter Display sont attendues dans /usr/share/fonts/opentype/inter (s
   1. Trouver les vidéos via la recherche web (URL youtube.com/watch?v=…), les ajouter dans `relay/queue.txt`, commit + push.
   2. Le Mac les dépose dans la release « sources » (7 h et 19 h). Liste : relay/done.txt.
   3. Télécharger avec `curl -L -o src.mp4 https://github.com/shinkoco/tellr-videos/releases/download/sources/<id>.mp4`.
-  4. Si une vidéo n'est pas encore relayée, prendre une autre déjà dans done.txt, ou attendre l'exécution suivante (le signaler dans le récap).
+  4. Si une vidéo n'est pas encore relayée, prendre une autre déjà dans done.txt, ou attendre l'exécution suivante (le signaler dans les `notes` du HUB).
 - `creators.json` : base des créateurs. Priorité 1 (campagne de clips) d'abord, puis 2, puis 3. Alterner hommes et femmes.
 - Trouver la vidéo avec `yt-dlp "ytsearch10:<recherche>" --flat-playlist --print "%(id)s|%(channel)s|%(duration)s|%(title)s"`. Ne garder que la chaîne officielle de la personne ou d'un podcast/média sérieux, en français.
 - Quand la chaîne exacte est confirmée, la noter dans creators.json (`chaine`, `verifie: true`).
@@ -97,12 +105,12 @@ Les polices Inter Display sont attendues dans /usr/share/fonts/opentype/inter (s
 - TikTok @tellr_fr via Zernio, compte `6b060a9242fa5702dd3fa8a5`. NE JAMAIS publier sur Tamko (`6af7635df038e4d78c1b8569`) ni Partners in Vice (`6afc525031be0a779a30b36e`), qui sont sur le même Zernio.
 - 3 vidéos/jour MAX, PUBLICATION AUTOMATIQUE (décidé par Mathieu le 25/11 : les brouillons n'arrivent pas) : posts programmés directement à 12:30, 18:30 et 21:30 (Europe/Paris), PAS de brouillon.
 - tiktok_settings : {"draft": false, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "allowDuet": true, "allowStitch": true, "contentPreviewConfirmed": true, "expressConsentGiven": true}. Vidéo = URL raw GitHub du fichier poussé dans clips/AAAA-MM-JJ/.
-- La légende va dans le contenu du post (content). Ne PAS remplir channel.drafts dans hub/tellr.json (supprimer la clé : même une liste vide affiche la carte « Brouillons »). Légende : 1 phrase + « 🎥 <Streamer> en live sur Twitch » + 5 hashtags (dont #tellr), sans URL, jamais #shorts.
+- La légende va dans le contenu du post (content). Ne PAS remplir channel.drafts dans hub/tellr.json (supprimer la clé : même une liste vide affiche la carte « Brouillons »). Légende : 1 phrase dont les 100 premiers caractères contiennent 1 à 2 expressions-clés naturelles (« Extrait de live : … », « Réaction : … », « Débat : … ») + « 🎥 <Streamer> en live sur Twitch » + 5 hashtags choisis avec `python3 tools/hashtags.py` (voir HASHTAGS.md ; dont #TELLR), sans URL, jamais #shorts.
 - Avant d'envoyer, lister les posts Zernio du compte TELLR : ne jamais programmer 2 posts pour le même créneau.
 - Retour d'expérience Partners in Vice (22/11) : les gens décrochent vite. Ouvrir sur la phrase choc (le bandeau la porte), couper TOUS les temps morts, viser 61-75 s. Plafond ABSOLU : 90 s (promesse de la bio « en 90 secondes »), jamais au-delà, écran de fin compris.
 
 ## HUB
-- Écrire hub/tellr.json (format de https://github.com/studiomgi/studiomgi.github.io/blob/main/HUB.md) : planning du jour, stats TikTok (Zernio analytics du compte TELLR, 1 appel), alertes préfixées « TELLR : ». La page studiomgi.github.io affiche l'onglet TELLR automatiquement.
+- Écrire hub/tellr.json (format de https://github.com/studiomgi/studiomgi.github.io/blob/main/HUB.md) : planning du jour, stats TikTok (Zernio analytics du compte TELLR, 1 appel), alertes préfixées « TELLR : » (UNIQUEMENT les erreurs et gros blocages, voir COMMUNICATION), `notes` (journal sans urgence) et `analyses` (onglet ANALYSES). La page studiomgi.github.io affiche l'onglet TELLR automatiquement.
 
 ## RÈGLES AJOUTÉES LE 25/11/2026 (demande de Mathieu — font foi)
 - TOUJOURS 3 clips par jour. Ne jamais conclure « pas assez de bons moments » : une journée calme se compense en élargissant la recherche (LAST_WEEK, plus de catégories : Just Chatting, IRL, Talk Shows, Special Events, Sports, Music), en prenant des moments moins viraux mais intéressants, et en CHAÎNANT des clips contigus d'un même direct (tools/twitch_chain.py ; alignement par les mots, recouvrement possible entre clips).
@@ -116,7 +124,7 @@ Les polices Inter Display sont attendues dans /usr/share/fonts/opentype/inter (s
 
 ## HUB v2 : stats (à remplir à chaque passage, dans hub/tellr.json → "channel")
 Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce que les gens veulent voir. Pas d'Instagram, pas de stats décoratives.
-- Ne plus remplir kpis, engagement, best_time, keywords, followers. Garder today, warmup, upcoming, alerts.
+- Ne plus remplir kpis, engagement, best_time, keywords, followers. Garder today, warmup, upcoming, alerts, notes, analyses.
 - "growth" : followers (Zernio accounts_get_follower_stats, compte 6b060a9242fa5702dd3fa8a5), goal 1000, followers_delta (écart avec J-7), followers_note (phrase courte), views_7d et views_prev_7d (analytics_get_daily_metrics, attribution received), avg_views (vues moyennes par vidéo), avg_watch (moyenne de igReelsAvgWatchTime/1000 dans analytics_get_analytics, en secondes), avg_note. Pas de YouTube pour TELLR, donc pas de champs yt_*.
 - "insights" : groups_title « Par streamer » ; streamers [{label, value, detail:"n clips"}] triés par vues moyennes décroissantes ; formats [{label, value, detail}] (court 61-70 s vs long 71-90 s, avec temps regardé et % vu en entier = completionRate) ; slots [{label:"12:30", value, detail, group:1}] en heure de Paris ; takeaways = 3 à 4 DÉCISIONS (garder / arrêter / tester), signaler si l'échantillon est trop petit (< 9 vidéos) ; top = 3 meilleures vidéos [{title, views, detail}].
 - "trend" : 7 derniers jours glissants, labels "jj/mm", series.TikTok = vues par jour (recalculé à chaque passage).
@@ -124,14 +132,13 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 
 ## YOUTUBE (ajouté le 28/11, demande de Mathieu)
 - Chaîne « TELLR | Le Live Raconté » dans Buffer : channelId 6b0b0aa88541f09ecbd5f704 (org 6afa0ec6b734c24f5af94d04). Ne JAMAIS toucher les chaînes Tamko ni Partners in Vice.
-- Envoi automatique (jamais de brouillon) : Buffer create_post, mode customScheduled, schedulingType automatic, dueAt avec offset +01:00, vidéo = URL raw GitHub du clip, metadata.youtube {type "short", title (≤ 95 car.), categoryId "24", privacy "public", madeForKids false, isAiGenerated false}. Description = légende du clip + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags de HASHTAGS.md, JAMAIS #Shorts.
+- Envoi automatique (jamais de brouillon) : Buffer create_post, mode customScheduled, schedulingType automatic, dueAt avec offset +01:00, vidéo = URL raw GitHub du clip, metadata.youtube {type "short", title (≤ 95 car.), categoryId "24", privacy "public", madeForKids false, isAiGenerated false}. Description = légende du clip + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags YouTube donnés par `python3 tools/hashtags.py`, JAMAIS #Shorts. Titre : l'expression-clé du clip en début de titre (« Extrait de live : … », « Réaction : … », « Débat : … »), ≤ 95 caractères.
 - LIMITE : YouTube/Buffer accepte 2 Shorts MAXIMUM par jour sur cette chaîne (erreur « Limit reached… (2) » sinon, ne pas réessayer) ; Buffer plafonne aussi à 10 posts programmés au total (toutes chaînes confondues : compter ceux de Tamko et PIV). Donc : 2 par jour = 1 clip du jour (le meilleur) à ~21:35 + 1 clip de rattrapage à ~12:35. Cause (29/11) : limite Buffer plan gratuit = 2 Shorts YouTube par chaîne et par 24 h (limite « temporaire » fixée par Buffer). Décision de Mathieu : on reste sur Buffer gratuit, AUCUN autre outil ni connecteur payant (pas de Zernio YouTube, pas de Metricool, pas de plan payant).
-- CHOIX DES 2 SHORTS (décision du 29/11) : le 3e clip du jour reste TikTok uniquement. Sur YouTube, programmer les 2 MEILLEURS clips disponibles (le meilleur du jour + le meilleur clip encore à null parmi ceux de moins de 7 jours), pas forcément le plus ancien. Un clip de plus de 7 jours (surtout l'actu) n'est jamais envoyé : marquer « périmé » dans youtube.json. Ajouter chaque nouveau clip du jour au manifeste ; marquer les envoyés « programmé AAAA-MM-JJThh:mm ». Si Buffer refuse (limite), le dire dans les alertes du HUB.
+- CHOIX DES 2 SHORTS (décision du 29/11) : le 3e clip du jour reste TikTok uniquement. Sur YouTube, programmer les 2 MEILLEURS clips disponibles (le meilleur du jour + le meilleur clip encore à null parmi ceux de moins de 7 jours), pas forcément le plus ancien. Un clip de plus de 7 jours (surtout l'actu) n'est jamais envoyé : marquer « périmé » dans youtube.json. Ajouter chaque nouveau clip du jour au manifeste ; marquer les envoyés « programmé AAAA-MM-JJThh:mm ». Si Buffer refuse (limite), le noter dans les `notes` du HUB (ce n'est un gros blocage que si plus aucun Short ne peut partir).
 - Déjà fait le 28/11 : 5 premiers clips programmés (28/11 19:00 et 21:00, puis 29/11, 30/11 et 01/12 à 12:35).
 
-## HASHTAGS (28/11)
-Lire HASHTAGS.md : rotation de 10 combinaisons (TikTok 5 hashtags, YouTube 3), #TELLR toujours, jamais #Shorts, adapter au sujet.
-- Jamais deux hashtags avec le même mot ou la même racine (voir HASHTAGS.md, règle absolue).
+## HASHTAGS (stratégie v2 du 30/11/2026)
+Lire HASHTAGS.md EN ENTIER : mots-clés d'abord (légende, titre), 5 hashtags TikTok et 3 YouTube choisis avec `python3 tools/hashtags.py --type <actu|divertissement|createurs> [--theme ...] [--specific ...]`, #TELLR toujours, jamais #Shorts #FYP #PourToi #Viral, jamais deux hashtags de la même famille de mots, pas de #Polemique #Clash #FaitsDivers #AffaireInternet. Enregistrer dans published.json, pour chaque clip, "type" et "hashtags".
 
 ## YOUTUBE : règle des 24 h glissantes (29/11, erreur « daily posting limit » sur le Short de Kameto)
 La limite de 2 Shorts se mesure sur 24 h GLISSANTES et non par jour calendaire. Pour chaque Short : dueAt ≥ (heure d'envoi réelle, ou dueAt si pas encore envoyé, de l'AVANT-DERNIER Short de la chaîne TELLR) + 24 h 10 min, arrondi aux 5 min supérieures. Lister les posts envoyés ET programmés de la chaîne (Buffer list_posts) avant chaque envoi. Les heures « ~12:35 » et « ~21:35 » sont des cibles : les décaler si besoin. Si un post est en erreur « daily posting limit », le replanifier après l'heure autorisée (ne pas le supprimer).

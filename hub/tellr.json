@@ -1,13 +1,7 @@
 {
- "updated": "2026-11-30T06:45:00+01:00",
+ "updated": "2026-11-30T11:09:07+01:00",
  "date_label": "Lundi 30 novembre",
- "alerts": [
-  "TELLR : YouTube, le Short ZeratoR a été décalé au 01/12 à 19:10 pour respecter la limite de 2 Shorts par 24 h. 7 posts programmés sur 10 dans Buffer (toutes chaînes).",
-  "TELLR : 12:30, logos visibles à l'image (Holy, habillage « Subathon Miami ») ; flux de lancement de la NASA affiché dans le live. Quelques répliques et mots grossiers possibles, non tous sous-titrés.",
-  "TELLR : 18:30, grossièretés audibles et non sous-titrées. L'image montre un jeu et un court extrait vidéo avec Mbappé ; une marque de casque est visible.",
-  "TELLR : 21:30, sujet politique : séance du 24/11 (clip de 6 jours). L'écran montre les images de l'Assemblée. La phrase « Je rêve ou elle compare… » est la réaction de Massiet, pas les mots de la ministre. Une partie inaudible (environ 5 s) est conservée pour tenir 61 s.",
-  "TELLR : demande modeste aujourd'hui hors GTA VI (clips retenus : environ 50 à 1 500 vues sur Twitch)."
- ],
+ "alerts": [],
  "channel": {
   "name": "TELLR",
   "headline": [
@@ -226,6 +220,35 @@
      7680
     ]
    }
-  }
+  },
+  "notes": [
+   "YouTube, le Short ZeratoR a été décalé au 01/12 à 19:10 pour respecter la limite de 2 Shorts par 24 h. 7 posts programmés sur 10 dans Buffer (toutes chaînes).",
+   "12:30, logos visibles à l'image (Holy, habillage « Subathon Miami ») ; flux de lancement de la NASA affiché dans le live. Quelques répliques et mots grossiers possibles, non tous sous-titrés.",
+   "18:30, grossièretés audibles et non sous-titrées. L'image montre un jeu et un court extrait vidéo avec Mbappé ; une marque de casque est visible.",
+   "21:30, sujet politique : séance du 24/11 (clip de 6 jours). L'écran montre les images de l'Assemblée. La phrase « Je rêve ou elle compare… » est la réaction de Massiet, pas les mots de la ministre. Une partie inaudible (environ 5 s) est conservée pour tenir 61 s.",
+   "demande modeste aujourd'hui hors GTA VI (clips retenus : environ 50 à 1 500 vues sur Twitch)."
+  ],
+  "analyses": [
+   {
+    "date": "2026-11-30",
+    "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
+    "tag": "Hashtags",
+    "summary": "Étude solide sur la méthode (mots-clés d'abord, rotation par thème, aucun chiffre inventé), mais pensée pour une chaîne de clips Twitch. TELLR est maintenant un média d'actu raconté par les créateurs : on garde la méthode et on recentre les listes.",
+    "points": [
+     "À garder : un hashtag décrit la vidéo, il ne la distribue pas ; TikTok lit la légende, le texte à l'écran et les paroles ; YouTube lit le titre et la description et n'affiche que les 3 premiers hashtags.",
+     "À écarter : les volumes Google (influenceur 12 100 par mois, etc.) ne mesurent rien sur TikTok. Les notes « potentiel Fort / concurrence Moyenne » sont des estimations, pas des mesures. Seuls #TwitchFR (202 k publications), #TwitchFrance (32,7 k), #TwitchClips (2,7 M) et #TwitchMoments (539 k) ont un repère chiffré, non officiel.",
+     "Erreurs corrigées : hashtags avec espace (#debat twitch, #fou rireenlive) et doublons de famille (#ExtraitLive + #MomentDeLive, #ClipStreamer + #StreamerFR) contraires à ta règle du 28/11.",
+     "Conflit éditorial : #FaitsDivers, #Polemique, #Controverse, #Clash, #AffaireInternet vont contre nos exclusions (drames privés, accusations non prouvées). Retirés ; sur un sujet politique, seulement des hashtags neutres.",
+     "Taille : avec environ 1 100 abonnés, la niche (10 k à 500 k publications) sert mieux qu'un géant (#Twitch 20,7 M, #Streamer 9,2 M). #Twitch et #Streamer sortent de la rotation par défaut.",
+     "Décalage de positionnement : la base A de l'étude est 100 % Twitch, alors que l'actu racontée (Étienne, Viktorovitch, HugoDécrypte) attire un public hors Twitch. On ajoute une base actu neutre (#Actualite, #Decryptage, #Debat) et une base créateurs et argent."
+    ],
+    "decisions": [
+     "Nouvelle méthode : 5 hashtags TikTok = #TELLR + identité + type de clip + thème + sujet précis ; 3 en YouTube. Le script tools/hashtags.py choisit et contrôle (famille de mots, interdits).",
+     "Légende TikTok et titre YouTube commencent par l'expression-clé (« Extrait de live : », « Réaction : », « Débat : »).",
+     "Les hashtags sans volume vérifié sont des tests : chaque clip enregistre son type et ses hashtags ; premier vrai bilan à 6 clips par groupe, retrait sous 60 % de la moyenne, promotion au-dessus de 130 %.",
+     "Rien ne remplace le contenu : la distribution dépend d'abord du temps de visionnage, pas des hashtags."
+    ]
+   }
+  ]
  }
 }
