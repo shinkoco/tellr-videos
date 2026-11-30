@@ -1,0 +1,132 @@
+{
+ "src": "massiet_v.mp4",
+ "start": 0,
+ "end": 59.85,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "guest": "Jean Massiet",
+ "hook": "Je rêve ou elle compare ma liberté éditoriale avec l'injure, la diffamation et l'incitation à la haine ?",
+ "context": "24/11, Assemblée nationale : la ministre de la Culture répond à une question liée à l'Arcom. Massiet réagit en live.",
+ "source": "Jean Massiet · Twitch",
+ "category": "Politique",
+ "takeaway": "Avant 2027, la parole en ligne fait débat à l'Assemblée.",
+ "captions": [
+  [
+   0.0,
+   2.3,
+   "L'Arcom, je vous le *redis*,"
+  ],
+  [
+   2.3,
+   4.8,
+   "est cette autorité *indépendante*"
+  ],
+  [
+   4.8,
+   7.5,
+   "qui dispose de pouvoirs de *contrôle*"
+  ],
+  [
+   7.5,
+   9.2,
+   "et de *sanctions*, qu'elle exerce"
+  ],
+  [
+   9.2,
+   11.5,
+   "au terme de procédures *définies*"
+  ],
+  [
+   11.5,
+   15.2,
+   "qui respectent le principe du *contradictoire*"
+  ],
+  [
+   15.6,
+   18.4,
+   "Je n'ai donc pas à *commenter*"
+  ],
+  [
+   23.6,
+   25.6,
+   "Il en va, me semble-t-il,"
+  ],
+  [
+   25.6,
+   28.2,
+   "de notre *responsabilité* collective"
+  ],
+  [
+   28.2,
+   30.3,
+   "Si la *liberté d'expression*"
+  ],
+  [
+   30.3,
+   32.8,
+   "autorise chacun à parler comme il l'entend,"
+  ],
+  [
+   33.1,
+   35.4,
+   "est-il opportun de ne se fixer aucune *limite* ?"
+  ],
+  [
+   35.8,
+   38.4,
+   "Est-il opportun de tenir des propos"
+  ],
+  [
+   38.4,
+   39.8,
+   "toujours plus *extrêmes* ?"
+  ],
+  [
+   39.9,
+   41.2,
+   "Est-ce ainsi que nous aurons"
+  ],
+  [
+   41.2,
+   42.9,
+   "un débat *démocratique* ?"
+  ],
+  [
+   43.4,
+   44.3,
+   "Je ne le *crois pas*"
+  ],
+  [
+   44.3,
+   46.8,
+   "Je rêve ou elle compare ma *liberté éditoriale*"
+  ],
+  [
+   46.8,
+   48.9,
+   "avec l'injure, la *diffamation* et l'incitation à la haine ?"
+  ],
+  [
+   54.0,
+   56.6,
+   "Merci pour le *débat démocratique*"
+  ],
+  [
+   57.1,
+   59.8,
+   "Madame la ministre, la parole est à..."
+  ]
+ ],
+ "caption_y": 1330,
+ "zooms": [
+  [
+   44.3,
+   48.9
+  ]
+ ],
+ "end_secs": 4.2
+}

@@ -1,0 +1,126 @@
+{
+ "src": "fusee_v.mp4",
+ "start": 0,
+ "end": 59.9,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "guest": "JLTomy",
+ "hook": "C'est dingue, on vient de voir une fusée décoller les gars !",
+ "context": "29/11, Floride : une Falcon 9 emporte un cargo de ravitaillement (NG-25) vers la Station spatiale.",
+ "source": "JLTomy · Twitch",
+ "category": "Espace",
+ "takeaway": "Un décollage vu en vrai : d'abord la lumière, puis le son.",
+ "captions": [
+  [
+   0.0,
+   2.2,
+   "Moi je cligne des yeux *20 fois* là !"
+  ],
+  [
+   3.5,
+   5.4,
+   "C'est *dingue* les gars !"
+  ],
+  [
+   5.4,
+   6.9,
+   "Et ça va dans *l'espace* !"
+  ],
+  [
+   6.9,
+   9.0,
+   "On vient de voir une *fusée* décoller !"
+  ],
+  [
+   9.9,
+   11.1,
+   "Je pensais que ça allait être *plus grand* !"
+  ],
+  [
+   11.6,
+   14.4,
+   "Il n'y a pas de *son* ?"
+  ],
+  [
+   14.8,
+   17.5,
+   "Le feu, comme il doit être *énorme* !"
+  ],
+  [
+   17.6,
+   18.7,
+   "C'est une petite *lumière*"
+  ],
+  [
+   18.7,
+   20.2,
+   "et ça me fait mal aux *yeux* !"
+  ],
+  [
+   23.6,
+   24.9,
+   "Ah mais il y a le *nuage* !"
+  ],
+  [
+   25.0,
+   27.3,
+   "Mais on la voit *quand même* !"
+  ],
+  [
+   27.3,
+   29.2,
+   "Ah et là on *l'entend* !"
+  ],
+  [
+   29.2,
+   30.9,
+   "Le *son*, il arrive"
+  ],
+  [
+   33.7,
+   35.2,
+   "Il a mis du *temps*, le son"
+  ],
+  [
+   35.6,
+   37.5,
+   "La petite trace dans le *nuage*"
+  ],
+  [
+   42.4,
+   44.4,
+   "Elle est *où* ?"
+  ],
+  [
+   46.9,
+   48.0,
+   "*Waouh* !"
+  ],
+  [
+   55.0,
+   57.3,
+   "Parce que c'est *loin*, le son..."
+  ],
+  [
+   57.3,
+   58.8,
+   "*Waouh* !"
+  ]
+ ],
+ "caption_y": 1330,
+ "zooms": [
+  [
+   6.9,
+   9.0
+  ],
+  [
+   27.3,
+   29.2
+  ]
+ ],
+ "end_secs": 4.2
+}
