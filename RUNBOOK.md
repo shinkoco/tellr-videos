@@ -135,7 +135,7 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 - Depuis le 30/11 à 14:00, la chaîne YouTube « TELLR | Le Live Raconté » est connectée à ZERNIO (accountId 6b0d737483564493f4ce38a1), plus à Buffer. Le TikTok Kess Quiz est passé sur Buffer. Ne JAMAIS toucher aux comptes Zernio Tamko, Partners in Vice ni TikTok TELLR par erreur, ni aux chaînes Buffer Tamko Arcade, Partners in Vice.
 - Envoi automatique (jamais de brouillon) : Zernio call_tool posts_create_post. FORMAT COMPLET (décidé par Mathieu le 30/11, fait foi) :
   {"content": description (légende + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags YouTube de tools/hashtags.py, JAMAIS #Shorts),
-   "tags": [mots-clés SEO, au maximum, 500 caractères cumulés, générés par tools/yt_meta.py],
+   "tags": [mots-clés SEO, 15 MAXIMUM (Zernio : au-delà, la découvrabilité peut baisser), 500 caractères cumulés, générés par tools/yt_meta.py],
    "mediaItems":[{"type":"video","url":<URL raw GitHub>}], "scheduledFor":"AAAA-MM-JJThh:mm:00", "timezone":"Europe/Paris",
    "platforms":[{"platform":"youtube","accountId":"6b0d737483564493f4ce38a1","platformSpecificData":{"title":<≤ 95 car., expression-clé au début>,"visibility":"public","categoryId":"24","madeForKids":false,"containsSyntheticMedia":false,"playlistId":<playlist du type>,"firstComment":<commentaire d'accroche>,"defaultLanguage":"fr","defaultAudioLanguage":"fr"}}]}
   Vérifier status « scheduled » et que tags, playlistId, firstComment, defaultLanguage sont bien dans la réponse.

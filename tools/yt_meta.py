@@ -21,15 +21,19 @@ COMMENT = {
  "divertissement": "Tu aurais réagi comment ? Dis-le en commentaire 👇 TELLR, le live raconté : abonne-toi pour les meilleurs moments de live, en 90 secondes.",
  "createurs": "Tu connaissais cette histoire ? Raconte-nous en commentaire 👇 TELLR, le live raconté : abonne-toi pour la suite.",
 }
+MAX_TAGS = 15  # Zernio (30/11) : au-delà de 15 tags, la découvrabilité peut baisser
 def build(kind, streamer, kws):
-    tags, seen, total = [], set(), 0
-    for t in [streamer, f"{streamer} Twitch", f"{streamer} clip"] + list(kws) + BYTYPE[kind] + BASE:
+    """15 tags maximum : streamer, jusqu'à 6 mots-clés du sujet, puis types et base, par ordre de priorité."""
+    order = [streamer] + list(kws)[:6] + BYTYPE[kind][:4] + ["TELLR", "Le Live Raconté", "extrait de live",
+             "clip Twitch", "Twitch France", "streamer français", f"{streamer} Twitch"] + BYTYPE[kind][4:] + BASE
+    tags, seen = [], set()
+    for t in order:
         k = t.strip().lower()
         if not k or k in seen: continue
-        add = len(t) + (3 if " " in t else 1)  # YouTube compte les guillemets des tags à espaces + la virgule
-        if total + add > 480: continue
-        seen.add(k); tags.append(t.strip()); total += add
-    return {"tags": tags, "playlistId": PLAYLISTS[kind], "firstComment": COMMENT[kind], "chars": total}
+        seen.add(k); tags.append(t.strip())
+        if len(tags) == MAX_TAGS: break
+    chars = sum(len(t) + (3 if " " in t else 1) for t in tags)
+    return {"tags": tags, "playlistId": PLAYLISTS[kind], "firstComment": COMMENT[kind], "chars": chars}
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--type", required=True, choices=list(PLAYLISTS))
