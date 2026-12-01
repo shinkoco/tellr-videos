@@ -1,0 +1,132 @@
+{
+ "guest": "Kameto",
+ "hook": "Je vais faire une unité spéciale.",
+ "context": "Kameto prévient son chat : il compte revenir au NRP en 2027.",
+ "source": "Kameto · Twitch",
+ "category": "Créateurs",
+ "takeaway": "Poser ses règles tôt prépare sa communauté.",
+ "captions": [
+  [
+   1.2,
+   2.6,
+   "Ah, mais moi je vous *préviens*,"
+  ],
+  [
+   2.7,
+   4.8,
+   "j'ai respecté ma parole de *2027* :"
+  ],
+  [
+   5.6,
+   6.7,
+   "je n'ai pas stream de *NRP*."
+  ],
+  [
+   6.8,
+   8.6,
+   "De 2026, je n'ai pas stream de *NRP*."
+  ],
+  [
+   8.8,
+   11.3,
+   "Mais 2027, quand il y a mon *serveur* qui va sortir,"
+  ],
+  [
+   14.6,
+   15.6,
+   "Personne ne pourra *m'arrêter*."
+  ],
+  [
+   20.2,
+   22.0,
+   "Et le premier qui viendra..."
+  ],
+  [
+   22.7,
+   24.0,
+   "je vais recruter des *modos*."
+  ],
+  [
+   24.1,
+   25.5,
+   "Ils vont être *méchants*, frère."
+  ],
+  [
+   25.7,
+   28.0,
+   "Ils sont déjà méchants, mais là..."
+  ],
+  [
+   28.0,
+   29.9,
+   "je vais faire une *unité spéciale*."
+  ],
+  [
+   31.0,
+   32.8,
+   "Le premier qui se plaint, il est *ban*."
+  ],
+  [
+   34.3,
+   36.1,
+   "En 2027, il va y avoir *2-3 mois*."
+  ],
+  [
+   36.7,
+   37.9,
+   "2-3 mois, c'est un peu *beaucoup*."
+  ],
+  [
+   38.1,
+   41.4,
+   "Un bon 2 mois bien carré, personne va me parler,"
+  ],
+  [
+   44.5,
+   46.4,
+   "L'arc *NRP*, si ça perd pas en e-sport,"
+  ],
+  [
+   47.1,
+   49.0,
+   "ben venez me retrouver *IRL*, voilà."
+  ],
+  [
+   50.2,
+   52.7,
+   "Parce qu'en fait, il y en a, ils blaguent avec ça."
+  ],
+  [
+   53.1,
+   54.8,
+   "Et la blague, elle était *marrante* au début."
+  ],
+  [
+   54.9,
+   56.2,
+   "Le problème, c'est *quoi* ?"
+  ],
+  [
+   56.3,
+   57.9,
+   "C'est qu'il y en a, ils ne blaguent *pas* avec ça."
+  ]
+ ],
+ "zooms": [
+  [
+   28.0,
+   30.0
+  ]
+ ],
+ "end_secs": 5.0,
+ "src": "kam_v.mp4",
+ "start": 0,
+ "end": 58.0,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1360
+}
