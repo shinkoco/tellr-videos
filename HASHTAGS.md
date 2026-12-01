@@ -15,7 +15,7 @@ Remplace la rotation de 10 combinaisons du 28/11. Sources : étude de Mathieu du
 ## Les bases (tools/hashtags.py contient les mêmes listes)
 - Base A, identité (1 par publication TikTok) : #TwitchFR #StreamerFR #CultureInternet #TwitchFrance #ExtraitDeLive #ClipStreamer #ActualiteWeb #MomentDeLive
 - Base B, actualité et débats : #Actualite #Decryptage #Debat #ReactionActu #Societe #ActuStreaming #BuzzInternet #DebatDeSociete
-- Base C, divertissement et insolite : #MomentDrole #Insolite #HumourDeStreamer #SequenceCulte #FouRire #Fail #PerleDuLive #AnecdoteDeStreamer
+- Base C, divertissement et insolite : #MomentDrole #Insolite #SequenceCulte #FouRire #Fail #PerleDuLive #AnecdoteDeStreamer
 - Base D, créateurs et argent : #CreateursFrancais #EconomieDesCreateurs #CreateurDeContenu #Entrepreneuriat #Influenceur #BusinessEnLigne
 - Base E, thèmes (UNIQUEMENT si le sujet est dans la vidéo) : sport #Football #PSG #Mercato #FootballFR #Esport ; culture #CulturePop #Pokemon #Manga #Cinema #Series #Musique ; jeu vidéo #JeuxVideo #GamingFR #ActuGaming ; société et actu #Politique #Societe #Economie ; argent #Entrepreneuriat.
 - Spécifiques : le sujet, la personne ou l'événement précis quand un hashtag existe (ex. #Arcom, #PSG). Jamais inventé au hasard.
@@ -30,3 +30,6 @@ Remplace la rotation de 10 combinaisons du 28/11. Sources : étude de Mathieu du
 - À chaque clip, enregistrer dans published.json : "type" (actu | divertissement | createurs) et "hashtags" (les 5 TikTok).
 - Bilan dans l'onglet ANALYSES du HUB, chaque lundi : vues moyennes par type, par base (A, B, C, D) et par hashtag. Conclure seulement à partir de 6 clips par groupe. Retirer un hashtag s'il a servi au moins 6 fois et reste sous 60 % de la moyenne générale ; promouvoir (le garder plus souvent) celui qui reste au-dessus de 130 %. Écrire la décision (garder / retirer / tester) dans l'analyse, jamais de chiffre inventé.
 - Facultatif, à faire par Mathieu dans l'app : tendances hashtags France dans le TikTok Creative Center et « Recherches des followers » de Creator Search Insights (accessible, selon Metricool, à partir de 1 000 abonnés : non vérifié). Les tâches ne s'en servent pas.
+
+## HASHTAGS À VÉRIFIER DANS L'APP (01/12/2026)
+#HumourDeStreamer retiré (Mathieu : il n'existe pas sur YouTube, et rien ne prouve son volume sur TikTok). Seuls #TwitchFR, #TwitchFrance, #TwitchClips et #TwitchMoments ont des repères chiffrés ; tous les autres des bases A à E sont des TESTS issus d'une étude non vérifiée. Vérification à faire dans l'app TikTok : saisir le mot dans la recherche, ouvrir l'onglet Hashtags, regarder le nombre de vues ; sur YouTube, cliquer le hashtag d'une vidéo publiée et voir s'il existe d'autres vidéos. Un hashtag à moins de 10 000 vues TikTok, ou sans autre vidéo sur YouTube, sort des bases. Ne jamais inventer un hashtag.

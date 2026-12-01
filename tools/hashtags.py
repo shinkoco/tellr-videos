@@ -49,7 +49,7 @@ BASES = {
     "actu": ["#Actualite", "#Decryptage", "#Debat", "#ReactionActu", "#Societe", "#ActuStreaming",
              "#BuzzInternet", "#DebatDeSociete"],
     # Base C : divertissement et moments insolites
-    "divertissement": ["#MomentDrole", "#Insolite", "#HumourDeStreamer", "#SequenceCulte", "#FouRire",
+    "divertissement": ["#MomentDrole", "#Insolite", "#SequenceCulte", "#FouRire",
                        "#Fail", "#PerleDuLive", "#AnecdoteDeStreamer"],
     # Base D : créateurs, influence, argent
     "createurs": ["#CreateursFrancais", "#EconomieDesCreateurs", "#CreateurDeContenu", "#Entrepreneuriat",
