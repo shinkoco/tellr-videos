@@ -152,3 +152,6 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 
 ## HASHTAGS (stratégie v2 du 30/11/2026)
 Lire HASHTAGS.md EN ENTIER : mots-clés d'abord (légende, titre), 5 hashtags TikTok et 3 YouTube choisis avec `python3 tools/hashtags.py --type <actu|divertissement|createurs> [--theme ...] [--specific ...]`, #TELLR toujours, jamais #Shorts #FYP #PourToi #Viral, jamais deux hashtags de la même famille de mots, pas de #Polemique #Clash #FaitsDivers #AffaireInternet. Enregistrer dans published.json, pour chaque clip, "type" et "hashtags".
+
+## HORAIRES : ACTIVITÉ DES ABONNÉS TIKTOK (relevé de Mathieu, 01/12/2026)
+TikTok Studio > Analytics > Followers > Heures d'activité élevée (7 jours du 23 au 29/11, heure de Paris supposée) : creux de 2h à 6h, montée dès 8h, plateau de 12h à 22h avec pics entre 15h et 20h (25/11 18h, 26/11 20h, 27/11 16h, 28/11 20h, 29/11 15h ; 182 à 196 abonnés actifs au pic). Jours : environ 450 abonnés actifs par jour, très réguliers. Sexe 49 % hommes, 49 % femmes, 2 % autre. Conclusion : nos créneaux 12:30, 18:30 et 21:30 tombent dans le plateau, on ne change rien. Piste à tester seulement après 2 semaines de stats : décaler le créneau de 12:30 vers 15:30-16:00. Ne pas conclure avant 6 clips par créneau. Inclure ce relevé dans l'analyse du lundi 07/12.
