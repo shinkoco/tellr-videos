@@ -1,0 +1,122 @@
+{
+ "guest": "ZeratoR",
+ "hook": "Moi, je l'ai pris pour un appel à l'aide.",
+ "context": "ZeratoR raconte comment AlphaCast s'est plongé dans World of Warcraft.",
+ "source": "ZeratoR · Twitch",
+ "category": "Gaming",
+ "takeaway": "Certains jeux prennent bien plus de temps que prévu.",
+ "captions": [
+  [
+   0.3,
+   3.0,
+   "Il y a un souci : *Alpha* est en train de réaliser"
+  ],
+  [
+   3.0,
+   6.5,
+   "que *World of Warcraft*, c'est intéressant quand on aime le JDR,"
+  ],
+  [
+   7.0,
+   10.8,
+   "la magie, les guerriers, les orques, les gobelins,"
+  ],
+  [
+   10.8,
+   12.1,
+   "les *races*. Alpha adore les races,"
+  ],
+  [
+   12.5,
+   14.8,
+   "un joueur de *Warhammer* qui n'aime pas les races !"
+  ],
+  [
+   16.1,
+   19.5,
+   "Il découvre, il se fait une deuxième *jeunesse*."
+  ],
+  [
+   20.2,
+   22.3,
+   "Et il m'envoie des *messages*, c'est énorme."
+  ],
+  [
+   22.4,
+   24.8,
+   "Pour vous donner une idée..."
+  ],
+  [
+   25.7,
+   28.5,
+   "Moi, je suis passé niveau 60 en environ *120 heures*."
+  ],
+  [
+   31.3,
+   34.4,
+   "AlphaCast, en 120 heures, il est passé niveau *30*."
+  ],
+  [
+   34.8,
+   36.7,
+   "Et là vous vous dites : il troll ?"
+  ],
+  [
+   36.7,
+   38.6,
+   "Non, il ne troll pas. Il m'a dit :"
+  ],
+  [
+   39.2,
+   42.4,
+   "« J'en suis à mon *troisième perso*, j'essaye un peu tout,"
+  ],
+  [
+   42.8,
+   44.5,
+   "j'ai tous mes *métiers* montés au max,"
+  ],
+  [
+   44.6,
+   48.0,
+   "j'explore les zones du jeu, je lis les *quêtes*,"
+  ],
+  [
+   48.1,
+   49.2,
+   "je joue hors live. »"
+  ],
+  [
+   49.2,
+   52.7,
+   "J'étais en mode : « Ouh là, ça va, mec ? »"
+  ],
+  [
+   52.9,
+   55.0,
+   "Moi, je l'ai pris pour un *appel à l'aide*."
+  ],
+  [
+   56.0,
+   59.8,
+   "Je sais dans quoi il est, je pense que c'est *fini* pour lui."
+  ]
+ ],
+ "zooms": [
+  [
+   52.9,
+   55.0
+  ]
+ ],
+ "end_secs": 3.5,
+ "src": "z_v.mp4",
+ "start": 0,
+ "end": 60.0,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1420
+}

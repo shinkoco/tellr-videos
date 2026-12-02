@@ -1,0 +1,132 @@
+{
+ "guest": "Domingo",
+ "hook": "J'aurais pas pu rêver mieux",
+ "context": "En live, Domingo fait le point avec son chat sur ses projets et ses envies de streamer.",
+ "source": "Domingo · Twitch",
+ "category": "Créateurs",
+ "takeaway": "Varier les projets aide à garder l'envie.",
+ "captions": [
+  [
+   0.0,
+   3.2,
+   "Je vous le dis, un petit point *assemblée générale* :"
+  ],
+  [
+   5.3,
+   8.3,
+   "honnêtement, j'aurais pas pu *rêver mieux*"
+  ],
+  [
+   9.6,
+   11.0,
+   "comme *positionnement*,"
+  ],
+  [
+   11.6,
+   12.9,
+   "de faire ce que j'ai envie de faire,"
+  ],
+  [
+   13.9,
+   15.6,
+   "développer des *projets* qui me font kiffer."
+  ],
+  [
+   17.5,
+   19.0,
+   "À tous les niveaux, c'est trop *cool*."
+  ],
+  [
+   19.3,
+   21.9,
+   "Je suis trop content, j'ai plein de *nouvelles envies*."
+  ],
+  [
+   22.9,
+   25.1,
+   "Parce qu'à un moment, j'étais beaucoup là-dedans :"
+  ],
+  [
+   25.8,
+   27.7,
+   "ça doit être le *prochain truc*."
+  ],
+  [
+   29.0,
+   31.4,
+   "Là, il y a différentes tailles, différents *kiffs*."
+  ],
+  [
+   31.5,
+   33.8,
+   "En *décembre*, il va y avoir un truc trop cool."
+  ],
+  [
+   34.9,
+   36.7,
+   "Il y a différents types d'*art*."
+  ],
+  [
+   37.0,
+   40.4,
+   "Moi je me régale, j'aime bien faire des trucs *différents*."
+  ],
+  [
+   40.5,
+   42.3,
+   "Mes semaines, là c'est beaucoup de *GTA*,"
+  ],
+  [
+   42.4,
+   43.9,
+   "mais c'est génial."
+  ],
+  [
+   44.0,
+   46.8,
+   "Mais sinon, on a un peu de *réact*."
+  ],
+  [
+   47.0,
+   48.8,
+   "Je crois que je suis beaucoup comme ça."
+  ],
+  [
+   48.8,
+   51.9,
+   "Il y a des moments où je me *lasse* aussi."
+  ],
+  [
+   52.4,
+   55.4,
+   "T'as pas envie de lancer ton stream, d'avoir la chance d'être *streamer*."
+  ],
+  [
+   55.8,
+   57.9,
+   "J'ai la *flemme* de continuer ce jeu,"
+  ],
+  [
+   58.0,
+   59.8,
+   "mais j'ai lancé et je dois le faire."
+  ]
+ ],
+ "zooms": [
+  [
+   5.3,
+   8.3
+  ]
+ ],
+ "end_secs": 3.5,
+ "src": "d_v.mp4",
+ "start": 0,
+ "end": 59.8,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1370
+}
