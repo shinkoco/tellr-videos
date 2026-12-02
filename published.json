@@ -208,5 +208,56 @@
    "#Kameto",
    "#NRP"
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "streamer": "Domingo",
+  "title": "Domingo fait le point sur ses projets",
+  "source": "Twitch clip AmazingTolerantChipmunkNinjaGrumpy-XGsuznL7wXGELhUo",
+  "file": "clips/2026-12-02/tellr_domingo_projets.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b0fb10ff2ed87a2dd6d3c35",
+  "type": "createurs",
+  "hashtags": [
+   "#TELLR",
+   "#ExtraitDeLive",
+   "#CreateurDeContenu",
+   "#Domingo",
+   "#GTAVI"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "streamer": "ZeratoR",
+  "title": "ZeratoR : AlphaCast découvre World of Warcraft",
+  "source": "Twitch clip CooperativeGiftedLettuceMikeHogu-rPuV8uDCM3pMkG4x",
+  "file": "clips/2026-12-02/tellr_zerator_wow.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b0fb110f2ed87a2dd6d3c44",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#ClipStreamer",
+   "#MomentDrole",
+   "#JeuxVideo",
+   "#WorldOfWarcraft"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "streamer": "Jean Massiet",
+  "title": "Assemblée : la présidente reprend le gouvernement (essais nucléaires)",
+  "source": "Twitch clip EnchantingJazzyMeerkatFeelsBadMan-WIuFUGTpZTezktsI",
+  "file": "clips/2026-12-02/tellr_massiet_essais.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b0fb10ef2ed87a2dd6d3c30",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#Actualite",
+   "#Politique",
+   "#AssembleeNationale",
+   "#Polynesie"
+  ]
  }
 ]

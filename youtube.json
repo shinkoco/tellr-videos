@@ -66,19 +66,19 @@
   "date": "2026-11-27",
   "slot": "18:30",
   "streamer": "Jean Massiet",
-  "title": "Règles de l'Arcom pour 2027",
-  "description": "Jean Massiet réagit en live aux règles de l'Arcom pour la présidentielle 2027.\n🎥 Jean Massiet en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #actu #twitch #lelive #shorts",
+  "title": "Réaction à l'actu : les règles de l'Arcom pour 2027, Jean Massiet réagit",
+  "description": "Jean Massiet réagit en live aux règles de l'Arcom pour la présidentielle 2027.\n🎥 Jean Massiet en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Arcom #Politique",
   "file": "clips/2026-11-27/tellr_massiet_arcom.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-02T19:00"
  },
  {
   "date": "2026-11-27",
   "slot": "21:30",
   "streamer": "ClemQuiCourt",
-  "title": "Il a juste carry de fou le live",
-  "description": "Débrief de leurs 25 heures en direct : ce que l'animateur PA leur a apporté.\n🎥 ClemQuiCourt en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #coulisses #twitch #lelive #shorts",
+  "title": "Coulisses de live : le débrief après 25 heures en direct chez ClemQuiCourt",
+  "description": "Coulisses de créateurs : débrief des 25 heures en direct, ce que l'animateur PA leur a apporté.\n🎥 ClemQuiCourt en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #CreateurDeContenu #ClipStreamer",
   "file": "clips/2026-11-27/tellr_clem_animateur.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-02T12:35"
  },
  {
   "date": "2026-11-28",
@@ -187,5 +187,32 @@
   "description": "Extrait de live : Kameto prévient son chat avant son retour au NRP en 2027.\n🎥 Kameto en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Kameto #NRP",
   "file": "clips/2026-12-01/tellr_kameto_nrp.mp4",
   "youtube": null
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "12:30",
+  "streamer": "Domingo",
+  "title": "Extrait de live : Domingo fait le point sur ses projets",
+  "description": "Extrait de live : Domingo fait le point sur ses projets et son envie de streamer.\n🎥 Domingo en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Domingo #CreateurDeContenu",
+  "file": "clips/2026-12-02/tellr_domingo_projets.mp4",
+  "youtube": null
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "18:30",
+  "streamer": "ZeratoR",
+  "title": "Anecdote de live : AlphaCast découvre World of Warcraft, selon ZeratoR",
+  "description": "Anecdote de live : ZeratoR raconte comment AlphaCast s'est plongé dans World of Warcraft.\n🎥 ZeratoR en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #WorldOfWarcraft #JeuxVideo",
+  "file": "clips/2026-12-02/tellr_zerator_wow.mp4",
+  "youtube": null
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "21:30",
+  "streamer": "Jean Massiet",
+  "title": "Réaction à l'actu : l'Assemblée et les essais nucléaires en Polynésie",
+  "description": "Réaction à l'actu : la présidente de l'Assemblée reprend le gouvernement, en plein débat sur les essais nucléaires.\n🎥 Jean Massiet en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Polynesie #Politique",
+  "file": "clips/2026-12-02/tellr_massiet_essais.mp4",
+  "youtube": "programmé 2026-12-02T21:35"
  }
 ]

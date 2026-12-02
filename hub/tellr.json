@@ -1,666 +1,759 @@
 {
-  "updated": "2026-12-01T06:10:00Z",
-  "date_label": "Mardi 1 décembre",
-  "alerts": [],
-  "channel": {
-    "name": "TELLR",
-    "headline": [
-      "TELLR,",
-      "3 clips programmés."
-    ],
-    "summary": "Rivenzi (rugby) à 12:30, Kolo Muani chez BruceGrannec à 18:30, Kameto à 21:30. YouTube : Rivenzi à 12:35, ZeratoR à 19:10, Étoiles à 21:45. Publication automatique.",
-    "today": [
-      {
-        "time": "12:30",
-        "platform": "TikTok",
-        "title": "Rivenzi · XV de France à 13 contre 15 (Sport)",
-        "status": "programmé"
-      },
-      {
-        "time": "12:35",
-        "platform": "YouTube",
-        "title": "Rivenzi · XV de France à 13 contre 15",
-        "status": "programmé"
-      },
-      {
-        "time": "18:30",
-        "platform": "TikTok",
-        "title": "BruceGrannec · Kolo Muani expulsé (Football)",
-        "status": "programmé"
-      },
-      {
-        "time": "19:10",
-        "platform": "YouTube",
-        "title": "ZeratoR · qualifs VALORANT",
-        "status": "programmé"
-      },
-      {
-        "time": "21:30",
-        "platform": "TikTok",
-        "title": "Kameto · retour au NRP (Créateurs)",
-        "status": "programmé"
-      },
-      {
-        "time": "21:45",
-        "platform": "YouTube",
-        "title": "Étoiles · culture G",
-        "status": "programmé"
-      }
-    ],
-    "upcoming": [
-      {
-        "day": "Demain",
-        "text": "3 clips TikTok à 12:30, 18:30 et 21:30 (préparés au prochain passage) · jusqu'à 3 Shorts YouTube"
-      }
-    ],
-    "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
-    "growth": {
-      "followers": 1125,
-      "goal": 1000,
-      "followers_delta": null,
-      "followers_note": "1 125 au relevé du 30/11 (1 119 le 25/11), pas encore de relevé à J-7. Objectif 1 000 dépassé.",
-      "views_7d": 193526,
-      "views_prev_7d": 0,
-      "avg_views": 10751,
-      "avg_watch": 14.4,
-      "avg_note": "18 vidéos (25 au 30/11), synchro du 01/12 au matin ; Sardoche pèse l'essentiel.",
-      "yt_views_7d": 6514,
-      "yt_views_prev_7d": 0,
-      "yt_avg_views": 931,
-      "yt_note": "7 Shorts, relevé Zernio du 01/12 ; les 3 du 30/11 ont moins de 24 h."
+ "updated": "2026-12-02T05:48:44Z",
+ "date_label": "Mercredi 2 décembre",
+ "alerts": [],
+ "channel": {
+  "name": "TELLR",
+  "headline": [
+   "TELLR,",
+   "3 clips programmés."
+  ],
+  "summary": "Domingo (projets) à 12:30, ZeratoR (World of Warcraft) à 18:30, Jean Massiet (Assemblée) à 21:30. YouTube : ClemQuiCourt à 12:35, Arcom à 19:00, Massiet à 21:35. Publication automatique.",
+  "today": [
+   {
+    "time": "12:30",
+    "platform": "TikTok",
+    "title": "Domingo · ses projets (Créateurs)",
+    "status": "programmé"
+   },
+   {
+    "time": "12:35",
+    "platform": "YouTube",
+    "title": "ClemQuiCourt · 25 heures en direct",
+    "status": "programmé"
+   },
+   {
+    "time": "18:30",
+    "platform": "TikTok",
+    "title": "ZeratoR · AlphaCast et World of Warcraft",
+    "status": "programmé"
+   },
+   {
+    "time": "19:00",
+    "platform": "YouTube",
+    "title": "Jean Massiet · règles de l'Arcom",
+    "status": "programmé"
+   },
+   {
+    "time": "21:30",
+    "platform": "TikTok",
+    "title": "Jean Massiet · essais nucléaires (Politique)",
+    "status": "programmé"
+   },
+   {
+    "time": "21:35",
+    "platform": "YouTube",
+    "title": "Jean Massiet · essais nucléaires",
+    "status": "programmé"
+   }
+  ],
+  "upcoming": [
+   {
+    "day": "Demain",
+    "text": "3 clips TikTok à 12:30, 18:30 et 21:30 · Shorts YouTube (4 si la journée passe sans erreur)"
+   }
+  ],
+  "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
+  "growth": {
+   "followers": 1151,
+   "goal": 1000,
+   "followers_delta": null,
+   "followers_note": "1 151 au relevé du 01/12 (1 119 le 25/11), pas encore de point exactement à J-7.",
+   "views_7d": 246129,
+   "views_prev_7d": 1391,
+   "avg_views": 11787,
+   "avg_watch": 13.9,
+   "avg_note": "21 vidéos (25/11 au 01/12) ; Sardoche pèse l'essentiel. La période précédente ne compte qu'un jour (25/11).",
+   "yt_views_7d": 9873,
+   "yt_views_prev_7d": 0,
+   "yt_avg_views": 987,
+   "yt_note": "10 Shorts, relevé Zernio du 02/12 ; ceux du 01/12 ont moins de 24 h."
+  },
+  "insights": {
+   "groups_title": "Par streamer",
+   "streamers": [
+    {
+     "label": "Sardoche",
+     "value": 212416,
+     "detail": "1 clip"
     },
-    "insights": {
-      "groups_title": "Par streamer",
-      "streamers": [
-        {
-          "label": "Sardoche",
-          "value": 162935,
-          "detail": "1 clip"
-        },
-        {
-          "label": "ZeratoR",
-          "value": 9545,
-          "detail": "1 clip"
-        },
-        {
-          "label": "ClemQuiCourt",
-          "value": 6643,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Jean Massiet",
-          "value": 2336,
-          "detail": "2 clips"
-        },
-        {
-          "label": "Kameto",
-          "value": 2259,
-          "detail": "1 clip"
-        },
-        {
-          "label": "JLTomy",
-          "value": 895,
-          "detail": "1 clip"
-        },
-        {
-          "label": "BruceGrannec",
-          "value": 826,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Michou",
-          "value": 810,
-          "detail": "2 clips"
-        },
-        {
-          "label": "MaximeBiaggi",
-          "value": 768,
-          "detail": "1 clip"
-        },
-        {
-          "label": "LittleBigWhale",
-          "value": 741,
-          "detail": "1 clip"
-        },
-        {
-          "label": "LeFrenchie",
-          "value": 738,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Anyme023",
-          "value": 716,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Domingo",
-          "value": 338,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Hugo au perchoir",
-          "value": 315,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Étoiles",
-          "value": 270,
-          "detail": "1 clip"
-        },
-        {
-          "label": "Joueur du Grenier",
-          "value": 246,
-          "detail": "1 clip"
-        }
-      ],
-      "formats": [
-        {
-          "label": "Court 61-70 s",
-          "value": 12166,
-          "detail": "15 clips · 13,1 s regardées · 2,3 % vu en entier"
-        },
-        {
-          "label": "Long 71-90 s",
-          "value": 3681,
-          "detail": "3 clips · 21,1 s regardées · 2,7 % vu en entier"
-        }
-      ],
-      "slots": [
-        {
-          "label": "12:30",
-          "value": 619,
-          "detail": "6 clip(s)",
-          "group": 1
-        },
-        {
-          "label": "18:30",
-          "value": 3086,
-          "detail": "5 clip(s)",
-          "group": 1
-        },
-        {
-          "label": "21:30",
-          "value": 29008,
-          "detail": "6 clip(s)",
-          "group": 1
-        },
-        {
-          "label": "22:30",
-          "value": 338,
-          "detail": "1 clip(s) (sorti en retard)",
-          "group": 1
-        }
-      ],
-      "takeaways": [
-        "Garder l'actu hors gaming à 1 clip sur 3 ou plus : Sardoche 162 935 vues ; les 3 autres (Massiet ×2, Hugo) font 1 662 en moyenne, contre 5 902 pour l'esport (2 clips). Pas encore de vrai gaming en réaction à comparer.",
-        "Garder les débats avec un échange net et précis : une seule vidéo porte le record, à confirmer avant d'en faire une règle.",
-        "Garder 18:30 et 21:30 ; surveiller 12:30.",
-        "Tester le sport à chaud (rugby et football le 01/12)."
-      ],
-      "top": [
-        {
-          "title": "Sardoche · Débat avec BadMulch : les livres d'économie",
-          "views": 162935,
-          "detail": "7513 likes · 547 partages · 31,2 s regardées"
-        },
-        {
-          "title": "ZeratoR · Le drama BONK en qualifications VALORANT",
-          "views": 9545,
-          "detail": "97 likes · 4 partages · 25,1 s regardées"
-        },
-        {
-          "title": "ClemQuiCourt · Il a juste carry de fou le live",
-          "views": 6643,
-          "detail": "154 likes · 2 partages · 27,2 s regardées"
-        }
-      ]
+    {
+     "label": "ZeratoR",
+     "value": 9737,
+     "detail": "1 clip"
     },
-    "trend": {
-      "labels": [
-        "25/11",
-        "26/11",
-        "27/11",
-        "28/11",
-        "29/11",
-        "30/11",
-        "01/12"
-      ],
-      "series": {
-        "TikTok": [
-          1391,
-          2580,
-          14311,
-          5466,
-          3209,
-          154400,
-          12169
-        ]
-      }
+    {
+     "label": "ClemQuiCourt",
+     "value": 6892,
+     "detail": "1 clip"
     },
-    "notes": [
-      "YouTube : les 3 Shorts du 30/11 sont publiés sans erreur. Premier commentaire vérifié sur la vidéo Sardoche ; tags, playlist et langue enregistrés dans les posts Zernio, leur affichage sur les vidéos n'a pas été vérifié.",
-      "YouTube « IA = non » : aucun appel de correction aujourd'hui, les seuls Shorts Zernio déjà publiés sont les 3 réglés à la main.",
-      "Logos visibles : Adidas et bannière « GO HABS GO » (Rivenzi) ; faux visuel UFC avec Kolo Muani, habillage « Une Deux » et Sorare (BruceGrannec) ; casque Red Bull (Kameto).",
-      "Mots grossiers ou familiers audibles, certains non sous-titrés (Rivenzi, Kameto). Quelques répliques peu audibles ne sont pas sous-titrées.",
-      "Football : plusieurs intervenants, la bulle dit « Chez BruceGrannec » ; demande faible (environ 100 vues sur Twitch) ; carte de fin allongée à 6,8 s pour atteindre 61 s.",
-      "2 clips sur 3 en sport. La revue de presse de Samuel Étienne du 30/11 a été écartée : sujet judiciaire dépassé par la décision du jour, et le reste du direct est réservé aux abonnés."
-    ],
-    "analyses": [
-      {
-        "date": "2026-12-01",
-        "title": "YouTube : test des 3 Shorts réussi, et record TikTok",
-        "tag": "YouTube",
-        "summary": "Les 3 Shorts du 30/11 sont passés sans erreur sur Zernio. Côté TikTok, le débat Sardoche domine largement.",
-        "points": [
-          "3 Shorts publiés le 30/11 sans échec : 1 267 (Sardoche), 359 (JLTomy) et 82 vues (Anyme023), relevé du 01/12, moins de 24 h après publication.",
-          "Premier commentaire présent sur la vidéo Sardoche. La limite réelle de Zernio reste inconnue au-delà de 3 par jour.",
-          "Sardoche sur TikTok : 162 935 vues, 833 enregistrements, 31,2 s regardées. Un seul clip : pas de conclusion sur le type ou les hashtags."
-        ],
-        "decisions": [
-          "Garder 3 Shorts par jour (1er jour sans erreur validé le 30/11) ; passer à 4 après 3 jours consécutifs sans erreur.",
-          "Tester d'autres débats précis en actu."
-        ]
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
-        "tag": "Hashtags",
-        "summary": "Étude solide sur la méthode (mots-clés d'abord, rotation par thème, aucun chiffre inventé), mais pensée pour une chaîne de clips Twitch. TELLR est maintenant un média d'actu raconté par les créateurs : on garde la méthode et on recentre les listes.",
-        "points": [
-          "À garder : un hashtag décrit la vidéo, il ne la distribue pas ; TikTok lit la légende, le texte à l'écran et les paroles ; YouTube lit le titre et la description et n'affiche que les 3 premiers hashtags.",
-          "À écarter : les volumes Google (influenceur 12 100 par mois, etc.) ne mesurent rien sur TikTok. Les notes « potentiel Fort / concurrence Moyenne » sont des estimations, pas des mesures. Seuls #TwitchFR (202 k publications), #TwitchFrance (32,7 k), #TwitchClips (2,7 M) et #TwitchMoments (539 k) ont un repère chiffré, non officiel.",
-          "Erreurs corrigées : hashtags avec espace (#debat twitch, #fou rireenlive) et doublons de famille (#ExtraitLive + #MomentDeLive, #ClipStreamer + #StreamerFR) contraires à ta règle du 28/11.",
-          "Conflit éditorial : #FaitsDivers, #Polemique, #Controverse, #Clash, #AffaireInternet vont contre nos exclusions (drames privés, accusations non prouvées). Retirés ; sur un sujet politique, seulement des hashtags neutres.",
-          "Taille : avec environ 1 100 abonnés, la niche (10 k à 500 k publications) sert mieux qu'un géant (#Twitch 20,7 M, #Streamer 9,2 M). #Twitch et #Streamer sortent de la rotation par défaut.",
-          "Décalage de positionnement : la base A de l'étude est 100 % Twitch, alors que l'actu racontée (Étienne, Viktorovitch, HugoDécrypte) attire un public hors Twitch. On ajoute une base actu neutre (#Actualite, #Decryptage, #Debat) et une base créateurs et argent."
-        ],
-        "decisions": [
-          "Nouvelle méthode : 5 hashtags TikTok = #TELLR + identité + type de clip + thème + sujet précis ; 3 en YouTube. Le script tools/hashtags.py choisit et contrôle (famille de mots, interdits).",
-          "Légende TikTok et titre YouTube commencent par l'expression-clé (« Extrait de live : », « Réaction : », « Débat : »).",
-          "Les hashtags sans volume vérifié sont des tests : chaque clip enregistre son type et ses hashtags ; premier vrai bilan à 6 clips par groupe, retrait sous 60 % de la moyenne, promotion au-dessus de 130 %.",
-          "Rien ne remplace le contenu : la distribution dépend d'abord du temps de visionnage, pas des hashtags."
-        ]
-      }
-    ],
-    "videos": [
-      {
-        "date": "2026-11-25T11:34:11Z",
-        "platform": "TikTok",
-        "title": "Michou goûte Oui, la boisson de DJ Snake",
-        "duration": 80,
-        "type": "vidéo",
-        "views": 795,
-        "likes": 56,
-        "comments": 0,
-        "shares": 1,
-        "saves": 0,
-        "watch": 11.5,
-        "completion": 0.0135
-      },
-      {
-        "date": "2026-11-25T20:27:41Z",
-        "platform": "TikTok",
-        "title": "Kameto annonce le départ de Yike (Karmine Corp)",
-        "duration": 67,
-        "type": "vidéo",
-        "views": 2259,
-        "likes": 54,
-        "comments": 0,
-        "shares": 3,
-        "saves": 2,
-        "watch": 16.3,
-        "completion": 0.0355
-      },
-      {
-        "date": "2026-11-25T21:28:41Z",
-        "platform": "TikTok",
-        "title": "Le pigeon de Maxime Raynaud",
-        "duration": 61,
-        "type": "vidéo",
-        "views": 338,
-        "likes": 2,
-        "comments": 0,
-        "shares": 2,
-        "saves": 0,
-        "watch": 18.1,
-        "completion": 0.0222
-      },
-      {
-        "date": "2026-11-26T11:32:01Z",
-        "platform": "TikTok",
-        "title": "le prime en culture G",
-        "duration": 61,
-        "type": "vidéo",
-        "views": 270,
-        "likes": 5,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "watch": 13.8,
-        "completion": 0.0381
-      },
-      {
-        "date": "2026-11-26T17:31:00Z",
-        "platform": "TikTok",
-        "title": "Le drama BONK en qualifications VALORANT",
-        "duration": 65,
-        "type": "vidéo",
-        "views": 9545,
-        "likes": 97,
-        "comments": 11,
-        "shares": 4,
-        "saves": 9,
-        "watch": 25.1,
-        "completion": 0.0206
-      },
-      {
-        "date": "2026-11-26T20:30:58Z",
-        "platform": "TikTok",
-        "title": "C'est quand votre prochain live Twitch ?",
-        "duration": 62,
-        "type": "vidéo",
-        "views": 315,
-        "likes": 20,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "watch": 9.1,
-        "completion": 0.0145
-      },
-      {
-        "date": "2026-11-27T11:32:11Z",
-        "platform": "TikTok",
-        "title": "Arrêtez, c'est nul ! (alertes en live)",
-        "duration": 64,
-        "type": "vidéo",
-        "views": 246,
-        "likes": 6,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
-        "watch": 13.7,
-        "completion": 0.032
-      },
-      {
-        "date": "2026-11-27T17:31:24Z",
-        "platform": "TikTok",
-        "title": "Règles de l'Arcom pour 2027",
-        "duration": 72,
-        "type": "vidéo",
-        "views": 3604,
-        "likes": 113,
-        "comments": 0,
-        "shares": 2,
-        "saves": 6,
-        "watch": 24.6,
-        "completion": 0.0374
-      },
-      {
-        "date": "2026-11-27T20:31:23Z",
-        "platform": "TikTok",
-        "title": "Il a juste carry de fou le live",
-        "duration": 73,
-        "type": "vidéo",
-        "views": 6643,
-        "likes": 154,
-        "comments": 0,
-        "shares": 2,
-        "saves": 5,
-        "watch": 27.2,
-        "completion": 0.0302
-      },
-      {
-        "date": "2026-11-28T11:31:29Z",
-        "platform": "TikTok",
-        "title": "LeFrenchie assure reconnaître Willem Dafoe",
-        "duration": 63,
-        "type": "vidéo",
-        "views": 738,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "watch": 9.2,
-        "completion": 0.0113
-      },
-      {
-        "date": "2026-11-28T17:27:40Z",
-        "platform": "YouTube",
-        "title": "Michou goûte Oui, la boisson de DJ Snake",
-        "duration": 81,
-        "type": "vidéo",
-        "views": 1477,
-        "likes": 36,
-        "comments": 0,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-28T17:31:03Z",
-        "platform": "TikTok",
-        "title": "La gamelle qui filme les chats",
-        "duration": 62,
-        "type": "vidéo",
-        "views": 741,
-        "likes": 0,
-        "comments": 0,
-        "shares": 1,
-        "saves": 1,
-        "watch": 6.1,
-        "completion": 0.005
-      },
-      {
-        "date": "2026-11-28T20:00:53Z",
-        "platform": "YouTube",
-        "title": "Le pigeon de Maxime Raynaud",
-        "duration": 62,
-        "type": "vidéo",
-        "views": 806,
-        "likes": 4,
-        "comments": 2,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-28T20:31:09Z",
-        "platform": "TikTok",
-        "title": "Débrief PSG-Roma : l'entrée de Dembélé",
-        "duration": 61,
-        "type": "vidéo",
-        "views": 826,
-        "likes": 9,
-        "comments": 0,
-        "shares": 0,
-        "saves": 1,
-        "watch": 5.0,
-        "completion": 0.0034
-      },
-      {
-        "date": "2026-11-29T11:31:27Z",
-        "platform": "TikTok",
-        "title": "La cascade de catch qui faisait le plus peur",
-        "duration": 62,
-        "type": "vidéo",
-        "views": 768,
-        "likes": 2,
-        "comments": 0,
-        "shares": 1,
-        "saves": 0,
-        "watch": 8.4,
-        "completion": 0.0087
-      },
-      {
-        "date": "2026-11-29T17:31:10Z",
-        "platform": "TikTok",
-        "title": "Boosters Pokémon : Dracaufeu sort",
-        "duration": 65,
-        "type": "vidéo",
-        "views": 824,
-        "likes": 10,
-        "comments": 1,
-        "shares": 1,
-        "saves": 0,
-        "watch": 11.6,
-        "completion": 0.0103
-      },
-      {
-        "date": "2026-11-29T17:45:37Z",
-        "platform": "YouTube",
-        "title": "Kameto annonce le départ de Yike (Karmine Corp)",
-        "duration": 68,
-        "type": "vidéo",
-        "views": 1337,
-        "likes": 9,
-        "comments": 0,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-29T20:15:31Z",
-        "platform": "YouTube",
-        "title": "Boosters Pokémon : Dracaufeu sort",
-        "duration": 65,
-        "type": "vidéo",
-        "views": 1186,
-        "likes": 39,
-        "comments": 0,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-29T20:31:07Z",
-        "platform": "TikTok",
-        "title": "Débat avec BadMulch : les livres d'économie",
-        "duration": 63,
-        "type": "vidéo",
-        "views": 162935,
-        "likes": 7513,
-        "comments": 170,
-        "shares": 547,
-        "saves": 833,
-        "watch": 31.2,
-        "completion": 0.0957
-      },
-      {
-        "date": "2026-11-30T11:30:49Z",
-        "platform": "TikTok",
-        "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
-        "duration": 64,
-        "type": "vidéo",
-        "views": 895,
-        "likes": 11,
-        "comments": 0,
-        "shares": 2,
-        "saves": 0,
-        "watch": 8.2,
-        "completion": 0.0064
-      },
-      {
-        "date": "2026-11-30T17:31:11Z",
-        "platform": "TikTok",
-        "title": "Anyme023 : le grand écart sans faire exprès",
-        "duration": 64,
-        "type": "vidéo",
-        "views": 716,
-        "likes": 0,
-        "comments": 0,
-        "shares": 1,
-        "saves": 0,
-        "watch": 3.2,
-        "completion": 0.0
-      },
-      {
-        "date": "2026-11-30T18:00:37Z",
-        "platform": "YouTube",
-        "title": "Débat avec BadMulch : les livres d'économie",
-        "duration": 64,
-        "type": "vidéo",
-        "views": 1267,
-        "likes": 7,
-        "comments": 3,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-30T19:15:23Z",
-        "platform": "YouTube",
-        "title": "Anyme023 : le grand écart sans faire exprès",
-        "duration": 65,
-        "type": "vidéo",
-        "views": 82,
-        "likes": 1,
-        "comments": 1,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      },
-      {
-        "date": "2026-11-30T20:30:58Z",
-        "platform": "TikTok",
-        "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
-        "duration": 64,
-        "type": "vidéo",
-        "views": 1068,
-        "likes": 19,
-        "comments": 0,
-        "shares": 1,
-        "saves": 4,
-        "watch": 17.1,
-        "completion": 0.0443
-      },
-      {
-        "date": "2026-11-30T20:35:16Z",
-        "platform": "YouTube",
-        "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
-        "duration": 65,
-        "type": "vidéo",
-        "views": 359,
-        "likes": 4,
-        "comments": 1,
-        "shares": null,
-        "saves": null,
-        "watch": null,
-        "completion": null
-      }
-    ],
-    "followers_history": {
-      "TikTok": [
-        [
-          "2026-11-25",
-          1119
-        ],
-        [
-          "2026-11-26",
-          1118
-        ],
-        [
-          "2026-11-27",
-          1118
-        ],
-        [
-          "2026-11-28",
-          1118
-        ],
-        [
-          "2026-11-29",
-          1118
-        ],
-        [
-          "2026-11-30",
-          1125
-        ]
-      ]
+    {
+     "label": "Jean Massiet",
+     "value": 2980,
+     "detail": "2 clips"
+    },
+    {
+     "label": "Kameto",
+     "value": 1508,
+     "detail": "2 clips"
+    },
+    {
+     "label": "Rivenzi",
+     "value": 1105,
+     "detail": "1 clip"
+    },
+    {
+     "label": "JLTomy",
+     "value": 939,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Michou",
+     "value": 828,
+     "detail": "2 clips"
+    },
+    {
+     "label": "MaximeBiaggi",
+     "value": 785,
+     "detail": "1 clip"
+    },
+    {
+     "label": "BruceGrannec",
+     "value": 779,
+     "detail": "2 clips"
+    },
+    {
+     "label": "Anyme023",
+     "value": 760,
+     "detail": "1 clip"
+    },
+    {
+     "label": "LittleBigWhale",
+     "value": 755,
+     "detail": "1 clip"
+    },
+    {
+     "label": "LeFrenchie",
+     "value": 744,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Domingo",
+     "value": 345,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Hugo au perchoir",
+     "value": 318,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Étoiles",
+     "value": 282,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Joueur du Grenier",
+     "value": 250,
+     "detail": "1 clip"
     }
+   ],
+   "formats": [
+    {
+     "label": "Court 61-70 s",
+     "value": 13828,
+     "detail": "17 clips · 12,7 s regardées · 2,2 % vu en entier"
+    },
+    {
+     "label": "Long 71-90 s",
+     "value": 3112,
+     "detail": "4 clips · 19,1 s regardées · 2,3 % vu en entier"
+    }
+   ],
+   "slots": [
+    {
+     "label": "12:30",
+     "value": 701,
+     "detail": "7 clip(s)",
+     "group": 1
+    },
+    {
+     "label": "18:30",
+     "value": 2745,
+     "detail": "6 clip(s)",
+     "group": 1
+    },
+    {
+     "label": "21:30",
+     "value": 32256,
+     "detail": "7 clip(s)",
+     "group": 1
+    },
+    {
+     "label": "22:30",
+     "value": 345,
+     "detail": "1 clip(s) (sorti en retard)",
+     "group": 1
+    }
+   ],
+   "takeaways": [
+    "Garder l'actu hors gaming à 1 clip sur 3 : Sardoche (212 416 vues) et Massiet restent devant ; échantillon encore trop petit par type.",
+    "Tester d'autres débats précis : une seule vidéo porte le record.",
+    "Garder 18:30 et 21:30 ; surveiller 12:30.",
+    "Tester encore le sport : 719 à 1 105 vues le 01/12, rien de concluant."
+   ],
+   "top": [
+    {
+     "title": "Sardoche · Débat avec BadMulch : les livres d'économie",
+     "views": 212416,
+     "detail": "10339 likes · 693 partages · 31,2 s regardées"
+    },
+    {
+     "title": "ZeratoR · Le drama BONK en qualifications VALORANT",
+     "views": 9737,
+     "detail": "98 likes · 4 partages · 25,0 s regardées"
+    },
+    {
+     "title": "ClemQuiCourt · Il a juste carry de fou le live",
+     "views": 6892,
+     "detail": "156 likes · 2 partages · 26,6 s regardées"
+    }
+   ]
+  },
+  "trend": {
+   "labels": [
+    "26/11",
+    "27/11",
+    "28/11",
+    "29/11",
+    "30/11",
+    "01/12",
+    "02/12"
+   ],
+   "series": {
+    "TikTok": [
+     2580,
+     14311,
+     5466,
+     3209,
+     154400,
+     61190,
+     4973
+    ]
+   }
+  },
+  "notes": [
+   "YouTube : les 3 Shorts du 01/12 sont publiés sans erreur (2e journée de suite) ; 3 Shorts aujourd'hui, passage à 4 demain si tout passe.",
+   "YouTube « IA = non » : appel de correction accepté pour les 3 Shorts du 01/12 (Étoiles, ZeratoR, Rivenzi) ; affichage dans Studio non vérifié.",
+   "Politique : clip Massiet sur l'indemnisation des victimes des essais nucléaires ; vote vérifié (01/12, 203 voix pour, 0 contre), aucun orateur nommé hors Massiet. Images de l'Assemblée nationale à l'écran.",
+   "Images et logos visibles : habillage du direct de Massiet (BackSeat, dernier abonné), logo Nadeo et jeu Trackmania (ZeratoR).",
+   "Mots familiers possibles non vérifiés à l'oreille ; « kiffer » et « flemme » sous-titrés (Domingo).",
+   "Demande modeste pour Massiet et ZeratoR (environ 130 vues chacun sur Twitch)."
+  ],
+  "analyses": [
+   {
+    "date": "2026-12-01",
+    "title": "YouTube : test des 3 Shorts réussi, et record TikTok",
+    "tag": "YouTube",
+    "summary": "Les 3 Shorts du 30/11 sont passés sans erreur sur Zernio. Côté TikTok, le débat Sardoche domine largement.",
+    "points": [
+     "3 Shorts publiés le 30/11 sans échec : 1 267 (Sardoche), 359 (JLTomy) et 82 vues (Anyme023), relevé du 01/12, moins de 24 h après publication.",
+     "Premier commentaire présent sur la vidéo Sardoche. La limite réelle de Zernio reste inconnue au-delà de 3 par jour.",
+     "Sardoche sur TikTok : 162 935 vues, 833 enregistrements, 31,2 s regardées. Un seul clip : pas de conclusion sur le type ou les hashtags."
+    ],
+    "decisions": [
+     "Garder 3 Shorts par jour (1er jour sans erreur validé le 30/11) ; passer à 4 après 3 jours consécutifs sans erreur.",
+     "Tester d'autres débats précis en actu."
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "title": "Mots-clés et hashtags : ce qu'on retient de l'étude",
+    "tag": "Hashtags",
+    "summary": "Étude solide sur la méthode (mots-clés d'abord, rotation par thème, aucun chiffre inventé), mais pensée pour une chaîne de clips Twitch. TELLR est maintenant un média d'actu raconté par les créateurs : on garde la méthode et on recentre les listes.",
+    "points": [
+     "À garder : un hashtag décrit la vidéo, il ne la distribue pas ; TikTok lit la légende, le texte à l'écran et les paroles ; YouTube lit le titre et la description et n'affiche que les 3 premiers hashtags.",
+     "À écarter : les volumes Google (influenceur 12 100 par mois, etc.) ne mesurent rien sur TikTok. Les notes « potentiel Fort / concurrence Moyenne » sont des estimations, pas des mesures. Seuls #TwitchFR (202 k publications), #TwitchFrance (32,7 k), #TwitchClips (2,7 M) et #TwitchMoments (539 k) ont un repère chiffré, non officiel.",
+     "Erreurs corrigées : hashtags avec espace (#debat twitch, #fou rireenlive) et doublons de famille (#ExtraitLive + #MomentDeLive, #ClipStreamer + #StreamerFR) contraires à ta règle du 28/11.",
+     "Conflit éditorial : #FaitsDivers, #Polemique, #Controverse, #Clash, #AffaireInternet vont contre nos exclusions (drames privés, accusations non prouvées). Retirés ; sur un sujet politique, seulement des hashtags neutres.",
+     "Taille : avec environ 1 100 abonnés, la niche (10 k à 500 k publications) sert mieux qu'un géant (#Twitch 20,7 M, #Streamer 9,2 M). #Twitch et #Streamer sortent de la rotation par défaut.",
+     "Décalage de positionnement : la base A de l'étude est 100 % Twitch, alors que l'actu racontée (Étienne, Viktorovitch, HugoDécrypte) attire un public hors Twitch. On ajoute une base actu neutre (#Actualite, #Decryptage, #Debat) et une base créateurs et argent."
+    ],
+    "decisions": [
+     "Nouvelle méthode : 5 hashtags TikTok = #TELLR + identité + type de clip + thème + sujet précis ; 3 en YouTube. Le script tools/hashtags.py choisit et contrôle (famille de mots, interdits).",
+     "Légende TikTok et titre YouTube commencent par l'expression-clé (« Extrait de live : », « Réaction : », « Débat : »).",
+     "Les hashtags sans volume vérifié sont des tests : chaque clip enregistre son type et ses hashtags ; premier vrai bilan à 6 clips par groupe, retrait sous 60 % de la moyenne, promotion au-dessus de 130 %.",
+     "Rien ne remplace le contenu : la distribution dépend d'abord du temps de visionnage, pas des hashtags."
+    ]
+   }
+  ],
+  "videos": [
+   {
+    "date": "2026-11-25T11:34:11Z",
+    "platform": "TikTok",
+    "title": "Michou goûte Oui, la boisson de DJ Snake",
+    "duration": 80,
+    "type": "vidéo",
+    "views": 805,
+    "likes": 56,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 11.6,
+    "completion": 0.0134
+   },
+   {
+    "date": "2026-11-25T20:27:41Z",
+    "platform": "TikTok",
+    "title": "Kameto annonce le départ de Yike (Karmine Corp)",
+    "duration": 67,
+    "type": "vidéo",
+    "views": 2266,
+    "likes": 55,
+    "comments": 0,
+    "shares": 3,
+    "saves": 2,
+    "watch": 16.3,
+    "completion": 0.0358
+   },
+   {
+    "date": "2026-11-25T21:28:41Z",
+    "platform": "TikTok",
+    "title": "Le pigeon de Maxime Raynaud",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 345,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "watch": 17.9,
+    "completion": 0.0218
+   },
+   {
+    "date": "2026-11-26T11:32:01Z",
+    "platform": "TikTok",
+    "title": "le prime en culture G",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 282,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 13.5,
+    "completion": 0.0365
+   },
+   {
+    "date": "2026-11-26T17:31:00Z",
+    "platform": "TikTok",
+    "title": "Le drama BONK en qualifications VALORANT",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 9737,
+    "likes": 98,
+    "comments": 15,
+    "shares": 4,
+    "saves": 9,
+    "watch": 25.0,
+    "completion": 0.0208
+   },
+   {
+    "date": "2026-11-26T20:30:58Z",
+    "platform": "TikTok",
+    "title": "C'est quand votre prochain live Twitch ?",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 318,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.4,
+    "completion": 0.0144
+   },
+   {
+    "date": "2026-11-27T11:32:11Z",
+    "platform": "TikTok",
+    "title": "Arrêtez, c'est nul ! (alertes en live)",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 250,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "watch": 13.8,
+    "completion": 0.0316
+   },
+   {
+    "date": "2026-11-27T17:31:24Z",
+    "platform": "TikTok",
+    "title": "Règles de l'Arcom pour 2027",
+    "duration": 72,
+    "type": "vidéo",
+    "views": 3648,
+    "likes": 116,
+    "comments": 0,
+    "shares": 2,
+    "saves": 6,
+    "watch": 24.7,
+    "completion": 0.0377
+   },
+   {
+    "date": "2026-11-27T20:31:23Z",
+    "platform": "TikTok",
+    "title": "Il a juste carry de fou le live",
+    "duration": 73,
+    "type": "vidéo",
+    "views": 6892,
+    "likes": 156,
+    "comments": 0,
+    "shares": 2,
+    "saves": 5,
+    "watch": 26.6,
+    "completion": 0.0292
+   },
+   {
+    "date": "2026-11-28T11:31:29Z",
+    "platform": "TikTok",
+    "title": "LeFrenchie assure reconnaître Willem Dafoe",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 744,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.3,
+    "completion": 0.0125
+   },
+   {
+    "date": "2026-11-28T17:27:40Z",
+    "platform": "YouTube",
+    "title": "Michou goûte Oui, la boisson de DJ Snake",
+    "duration": 81,
+    "type": "vidéo",
+    "views": 1506,
+    "likes": 36,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-28T17:31:03Z",
+    "platform": "TikTok",
+    "title": "La gamelle qui filme les chats",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 755,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "watch": 6.3,
+    "completion": 0.0049
+   },
+   {
+    "date": "2026-11-28T20:00:53Z",
+    "platform": "YouTube",
+    "title": "Le pigeon de Maxime Raynaud",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 807,
+    "likes": 4,
+    "comments": 2,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-28T20:31:09Z",
+    "platform": "TikTok",
+    "title": "Débrief PSG-Roma : l'entrée de Dembélé",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 839,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "watch": 5.0,
+    "completion": 0.0033
+   },
+   {
+    "date": "2026-11-29T11:31:27Z",
+    "platform": "TikTok",
+    "title": "La cascade de catch qui faisait le plus peur",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 785,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 8.5,
+    "completion": 0.0085
+   },
+   {
+    "date": "2026-11-29T17:31:10Z",
+    "platform": "TikTok",
+    "title": "Boosters Pokémon : Dracaufeu sort",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 852,
+    "likes": 10,
+    "comments": 1,
+    "shares": 1,
+    "saves": 0,
+    "watch": 11.6,
+    "completion": 0.01
+   },
+   {
+    "date": "2026-11-29T17:45:37Z",
+    "platform": "YouTube",
+    "title": "Kameto annonce le départ de Yike (Karmine Corp)",
+    "duration": 68,
+    "type": "vidéo",
+    "views": 1371,
+    "likes": 9,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-29T20:15:31Z",
+    "platform": "YouTube",
+    "title": "Boosters Pokémon : Dracaufeu sort",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 1265,
+    "likes": 41,
+    "comments": 0,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-29T20:31:07Z",
+    "platform": "TikTok",
+    "title": "Débat avec BadMulch : les livres d'économie",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 212416,
+    "likes": 10339,
+    "comments": 213,
+    "shares": 693,
+    "saves": 1163,
+    "watch": 31.2,
+    "completion": 0.0971
+   },
+   {
+    "date": "2026-11-30T11:30:49Z",
+    "platform": "TikTok",
+    "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 939,
+    "likes": 11,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "watch": 8.1,
+    "completion": 0.0061
+   },
+   {
+    "date": "2026-11-30T17:31:11Z",
+    "platform": "TikTok",
+    "title": "Anyme023 : le grand écart sans faire exprès",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 760,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 3.3,
+    "completion": 0
+   },
+   {
+    "date": "2026-11-30T18:00:37Z",
+    "platform": "YouTube",
+    "title": "Débat avec BadMulch : les livres d'économie",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 1405,
+    "likes": 7,
+    "comments": 4,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-30T19:15:23Z",
+    "platform": "YouTube",
+    "title": "Anyme023 : le grand écart sans faire exprès",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 254,
+    "likes": 2,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-11-30T20:30:58Z",
+    "platform": "TikTok",
+    "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 2312,
+    "likes": 41,
+    "comments": 0,
+    "shares": 1,
+    "saves": 8,
+    "watch": 19.3,
+    "completion": 0.0379
+   },
+   {
+    "date": "2026-11-30T20:35:16Z",
+    "platform": "YouTube",
+    "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 567,
+    "likes": 7,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-01T11:31:31Z",
+    "platform": "TikTok",
+    "title": "Rugby : Rivenzi réagit à la victoire du XV de France à 13 contre 15",
+    "duration": 74,
+    "type": "vidéo",
+    "views": 1105,
+    "likes": 35,
+    "comments": 0,
+    "shares": 3,
+    "saves": 0,
+    "watch": 13.3,
+    "completion": 0.012
+   },
+   {
+    "date": "2026-12-01T11:35:10Z",
+    "platform": "YouTube",
+    "title": "Rugby : Rivenzi réagit à la victoire du XV de France à 13 contre 15",
+    "duration": 75,
+    "type": "vidéo",
+    "views": 1239,
+    "likes": 9,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-01T17:31:36Z",
+    "platform": "TikTok",
+    "title": "Kolo Muani expulsé à Côme : le débat",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 719,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 4.1,
+    "completion": 0.0054
+   },
+   {
+    "date": "2026-12-01T18:10:06Z",
+    "platform": "YouTube",
+    "title": "Le drama BONK en qualifications VALORANT",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 1176,
+    "likes": 16,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-01T20:31:06Z",
+    "platform": "TikTok",
+    "title": "Kameto prévient son chat avant son retour au NRP",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 751,
+    "likes": 14,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "watch": 12.7,
+    "completion": 0.0231
+   },
+   {
+    "date": "2026-12-01T20:45:05Z",
+    "platform": "YouTube",
+    "title": "le prime en culture G",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 283,
+    "likes": 7,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   }
+  ],
+  "followers_history": {
+   "TikTok": [
+    [
+     "2026-11-25",
+     1119
+    ],
+    [
+     "2026-11-26",
+     1118
+    ],
+    [
+     "2026-11-27",
+     1118
+    ],
+    [
+     "2026-11-28",
+     1118
+    ],
+    [
+     "2026-11-29",
+     1118
+    ],
+    [
+     "2026-11-30",
+     1125
+    ],
+    [
+     "2026-12-01",
+     1151
+    ]
+   ]
   }
+ }
 }
