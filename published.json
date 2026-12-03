@@ -259,5 +259,56 @@
    "#AssembleeNationale",
    "#Polynesie"
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "streamer": "Samuel Étienne",
+  "title": "Samuel Étienne et sa revue de presse",
+  "source": "Twitch clip BoldRacyLeopardLitty-IN4hw6a3Wqb1fzgf",
+  "file": "clips/2026-12-03/tellr_samuel_revue.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b11026087d7c43c6ccdb3e7",
+  "type": "createurs",
+  "hashtags": [
+   "#TELLR",
+   "#ActualiteWeb",
+   "#CreateursFrancais",
+   "#SamuelEtienne",
+   "#RevueDePresse"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "streamer": "Michou",
+  "title": "Michou : deux boosters Pokémon, deux reprints",
+  "source": "Twitch clip PeacefulHelplessJayItsBoshyTime-KLq5NY1ZhATZwu0D",
+  "file": "clips/2026-12-03/tellr_michou_reprints.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b110261dd61c87816f11c78",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#ExtraitDeLive",
+   "#MomentDrole",
+   "#Pokemon",
+   "#Michou"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "streamer": "Sardoche",
+  "title": "Débat : solaire ou nucléaire, Sardoche et BadMulch",
+  "source": "Twitch clip EasyDeliciousOrcaPJSugar-msbPz3NCeDH_WwK_",
+  "file": "clips/2026-12-03/tellr_sardoche_solaire.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b110261e6d28c143d644e5b",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#Actualite",
+   "#Debat",
+   "#Societe",
+   "#Energie"
+  ]
  }
 ]

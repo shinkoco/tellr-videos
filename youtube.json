@@ -51,7 +51,7 @@
   "title": "C'est quand votre prochain live Twitch ?",
   "description": "Hugo au perchoir interroge Raphaël Glucksmann.\n🎥 Hugo au perchoir en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #actu #twitch #lelive #shorts",
   "file": "clips/2026-11-26/tellr_hugo_glucksmann.mp4",
-  "youtube": null
+  "youtube": "périmé"
  },
  {
   "date": "2026-11-27",
@@ -159,7 +159,7 @@
   "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
   "description": "À l'Assemblée, la ministre de la Culture répond sur l'Arcom : Jean Massiet réagit en direct.\n🎥 Jean Massiet en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Politique #Arcom",
   "file": "clips/2026-11-30/tellr_massiet_ministre.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-03T16:00"
  },
  {
   "date": "2026-12-01",
@@ -195,7 +195,7 @@
   "title": "Extrait de live : Domingo fait le point sur ses projets",
   "description": "Extrait de live : Domingo fait le point sur ses projets et son envie de streamer.\n🎥 Domingo en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Domingo #CreateurDeContenu",
   "file": "clips/2026-12-02/tellr_domingo_projets.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-03T19:00"
  },
  {
   "date": "2026-12-02",
@@ -204,7 +204,7 @@
   "title": "Anecdote de live : AlphaCast découvre World of Warcraft, selon ZeratoR",
   "description": "Anecdote de live : ZeratoR raconte comment AlphaCast s'est plongé dans World of Warcraft.\n🎥 ZeratoR en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #WorldOfWarcraft #JeuxVideo",
   "file": "clips/2026-12-02/tellr_zerator_wow.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-03T12:35"
  },
  {
   "date": "2026-12-02",
@@ -214,5 +214,32 @@
   "description": "Réaction à l'actu : la présidente de l'Assemblée reprend le gouvernement, en plein débat sur les essais nucléaires.\n🎥 Jean Massiet en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Polynesie #Politique",
   "file": "clips/2026-12-02/tellr_massiet_essais.mp4",
   "youtube": "programmé 2026-12-02T21:35"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "12:30",
+  "streamer": "Samuel Étienne",
+  "title": "Coulisses : Samuel Étienne et sa revue de presse",
+  "description": "Coulisses de la revue de presse : Samuel Étienne explique pourquoi il ne la rate pas.\n🎥 Samuel Étienne en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #SamuelEtienne #RevueDePresse",
+  "file": "clips/2026-12-03/tellr_samuel_revue.mp4",
+  "youtube": null
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:30",
+  "streamer": "Michou",
+  "title": "Extrait de live : Michou, deux boosters Pokémon, deux reprints",
+  "description": "Extrait de live : Michou ouvre des boosters Pokémon et tombe sur deux reprints.\n🎥 Michou en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Michou #Pokemon",
+  "file": "clips/2026-12-03/tellr_michou_reprints.mp4",
+  "youtube": null
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "21:30",
+  "streamer": "Sardoche",
+  "title": "Débat : solaire ou nucléaire ? Sardoche et BadMulch en live",
+  "description": "Débat : solaire ou nucléaire, l'échange en live entre Sardoche et BadMulch.\n🎥 Sardoche en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Energie #Nucleaire",
+  "file": "clips/2026-12-03/tellr_sardoche_solaire.mp4",
+  "youtube": "programmé 2026-12-03T21:35"
  }
 ]
