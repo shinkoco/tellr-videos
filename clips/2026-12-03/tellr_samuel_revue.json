@@ -1,0 +1,102 @@
+{
+ "guest": "Samuel Étienne",
+ "hook": "Pour que je rate la revue de presse, il faut que je sois malade",
+ "context": "2 décembre, en direct : Samuel Étienne parle de son rendez-vous avec les journaux.",
+ "source": "Samuel Étienne · Twitch",
+ "category": "Coulisses",
+ "takeaway": "Tenir un rendez-vous, c'est le traiter comme une priorité.",
+ "zooms": [
+  [
+   6.3,
+   9.1
+  ]
+ ],
+ "src": "s_v.mp4",
+ "start": 0.0,
+ "end": 56.268,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1370,
+ "captions": [
+  [
+   0.2,
+   3.0,
+   "Un *rendez-vous*, c'est un rendez-vous."
+  ],
+  [
+   3.0,
+   6.0,
+   "C'est *tous les jours*, c'est déjà pas mal."
+  ],
+  [
+   6.3,
+   9.1,
+   "Pour que je rate la *revue de presse*, il faut que je sois *malade*."
+  ],
+  [
+   9.2,
+   12.0,
+   "C'est-à-dire que je ne mets aucun *rendez-vous* pro,"
+  ],
+  [
+   12.0,
+   15.0,
+   "aucune *réunion*, aucune collab, que sais-je,"
+  ],
+  [
+   15.0,
+   18.3,
+   "la *revue de presse*."
+  ],
+  [
+   18.4,
+   21.0,
+   "Pour pas la faire, il faut que je sois *malade*."
+  ],
+  [
+   21.1,
+   23.8,
+   "Ou que j'attende un *enfant*, mais j'en ai que trois,"
+  ],
+  [
+   23.8,
+   26.5,
+   "ça n'arrive quand même pas *si souvent*."
+  ],
+  [
+   39.8,
+   42.7,
+   "Personne n'a vu le *sapin* derrière ?"
+  ],
+  [
+   42.8,
+   44.8,
+   "Personne n'a vu que j'ai allumé un sapin ?"
+  ],
+  [
+   44.8,
+   46.8,
+   "Un petit sapin *discret*,"
+  ],
+  [
+   46.8,
+   49.8,
+   "pour l'esprit de *Noël*, mais pas trop quand même,"
+  ],
+  [
+   49.8,
+   53.1,
+   "vu les monstruosités qu'on raconte dans l'*actualité*."
+  ],
+  [
+   53.1,
+   56.0,
+   "Eh oui, il y a un *petit sapin*."
+  ]
+ ],
+ "end_secs": 5.1
+}

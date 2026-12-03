@@ -1,0 +1,127 @@
+{
+ "guest": "Sardoche × BadMulch",
+ "hook": "Ils sont en train de permettre à l'humanité de sortir des énergies fossiles",
+ "context": "27 novembre, en live : débat sur le solaire face au nucléaire.",
+ "source": "Sardoche · Twitch",
+ "category": "Débat",
+ "takeaway": "Pour comparer le coût des énergies, il faut dire ce qu'on compte.",
+ "zooms": [],
+ "src": "a_v.mp4",
+ "start": 3.6,
+ "end": 60.01,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 880,
+ "captions": [
+  [
+   0.2,
+   2.4,
+   "C'est plus *cher* que les ENR."
+  ],
+  [
+   3.7,
+   5.9,
+   "C'est plus cher que les *ENR* ?"
+  ],
+  [
+   6.0,
+   9.3,
+   "Le prix des *panneaux photovoltaïques*"
+  ],
+  [
+   9.4,
+   12.1,
+   "a tellement *chuté* dans les années récentes"
+  ],
+  [
+   12.2,
+   14.4,
+   "qu'actuellement, investir dans les *renouvelables*"
+  ],
+  [
+   14.4,
+   16.3,
+   "est moins cher que du *nucléaire*"
+  ],
+  [
+   16.4,
+   18.1,
+   "pour la même *capacité* installée."
+  ],
+  [
+   18.2,
+   19.6,
+   "*Pas du tout* !"
+  ],
+  [
+   19.7,
+   22.2,
+   "En prenant en compte le *stockage* avec batterie,"
+  ],
+  [
+   23.2,
+   25.4,
+   "le stockage avec *STEP*,"
+  ],
+  [
+   25.6,
+   27.6,
+   "je peux t'envoyer des *chiffres* là-dessus."
+  ],
+  [
+   27.7,
+   30.5,
+   "Après, tu vas faire un *débat* dédié,"
+  ],
+  [
+   30.5,
+   32.2,
+   "c'est un débat de *4 heures*."
+  ],
+  [
+   32.4,
+   34.6,
+   "Déjà, il faut que tu comprennes un truc :"
+  ],
+  [
+   34.6,
+   38.4,
+   "le marché du solaire est détenu à *90 %* par la Chine."
+  ],
+  [
+   38.9,
+   41.5,
+   "C'est la *Chine* qui a relancé le solaire."
+  ],
+  [
+   41.6,
+   43.6,
+   "Tout l'*argent* des panneaux solaires est en Chine."
+  ],
+  [
+   43.7,
+   46.3,
+   "C'est *trop bien* ! Ils sont en train"
+  ],
+  [
+   46.3,
+   48.9,
+   "de permettre à l'humanité de sortir des *fossiles*"
+  ],
+  [
+   49.8,
+   52.3,
+   "en produisant en *masse* des capacités"
+  ],
+  [
+   52.3,
+   56.3,
+   "de conversion de l'énergie solaire en *électricité*."
+  ]
+ ],
+ "end_secs": 5.0
+}

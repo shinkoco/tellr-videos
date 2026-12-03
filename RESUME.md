@@ -1,0 +1,39 @@
+# TELLR — résumé du RUNBOOK (le RUNBOOK.md fait foi ; réécrire ce résumé s'il change)
+## Principes
+- TOUT EN AUTOMATIQUE : jamais de brouillon (draft false, jamais isDraft). Ne jamais demander à Mathieu de publier. Ne jamais toucher Tamko / Partners in Vice (comptes, dépôts, tâches), ni Buffer.
+- COMMUNICATION PAR LE HUB : réponse finale = 1 ligne « TELLR : OK ». hub/tellr.json : alerts = erreurs/gros blocages seulement (« TELLR : … ») ; notes = le reste (phrases courtes, remplacées chaque jour) ; analyses = {date,title,tag,summary,points[],decisions[]} le LUNDI ou quand un échantillon devient exploitable (6 par groupe) ; 12 max ; ne jamais supprimer celle du 30/11. Pas de Slack.
+- 3 clips par jour TOUJOURS (élargir la recherche, LAST_WEEK, chaîner). Durée 61 à 90 s (viser 61-75, écran de fin compris).
+## Ligne éditoriale / positionnement / catalogue
+- Chaîne média : un créateur francophone raconte, analyse ou réagit (actu, politique/société, web/streaming, tech, sport, culture, argent, voyage/IRL, insolite, cuisine, art, coulisses, esport, jeu vidéo EN RÉACTION seulement : sans images du jeu le moment doit garder son intérêt ; visage visible).
+- Environ 1 clip sur 3 en actu hors gaming (Samuel Étienne, Clément Viktorovitch, HugoDécrypte…) ; jamais de chaînes de médias institutionnels, d'émissions TV, de fan accounts ni de clips déjà montés.
+- Source Twitch. FR en priorité, 1 clip anglais max sous-titré FR. 2 filtres : demande (haut de twitch_top) + intérêt après transcription.
+- Exclure : gameplay pur, sexuel, haine, harcèlement, mineurs mis en cause, drames privés, accusations non prouvées.
+- Sensible/politique : citation exacte, contexte vérifié par recherche web, aucune prise de position, aucune rumeur.
+- Jamais un moment déjà dans published.json. Varier streamers (hommes/femmes) et catégories. ESPORT = catégorie « Esport ».
+## Charte / textes
+- Orange #EF4A23, crème #FFF6EC, encre #1A1A1A ; Inter Display ; bulle orange d'accroche « NOM · CATÉGORIE » ; badge TellR, crédit « Streamer · Twitch » ; fin = écran orange « À retenir ».
+- Zone de sécurité : haut 300 px, côtés 120 px, bas 420 px (déjà réglée dans make_tellr.py).
+- Bulle = citation EXACTE ; contexte factuel sans piège à clics ; sous-titres fidèles (3-6 mots, 1 *mot-clé*) ; nom propre douteux : ne pas l'écrire ; boisson de DJ Snake = « Oui » ; takeaway reformulé, sans promesse de gains. Retrait immédiat sur demande d'un streamer.
+## Outils
+- pip install --break-system-packages yt-dlp faster-whisper numpy pillow cairosvg ; ffmpeg ; Inter Display (/usr/share/fonts/opentype/inter ou tools/fonts/).
+- tools/twitch_top.py LAST_DAY|LAST_WEEK FR ; tools/twitch_creators.py LAST_WEEK ; tools/twitch_dl.py tag=slug ; tools/twitch_chain.py ; tools/transcribe_words.py ; tools/make_tellr.py spec.json out.mp4 (voir docstring ; en arrière-plan, ~2 min).
+- Vérifier 4 images par clip (début, milieu, zoom, fin). Fichiers dans clips/AAAA-MM-JJ/ ; git pull --rebase ; git -c push.negotiate=true push origin HEAD:main.
+## Hashtags (HASHTAGS.md)
+- Mots-clés d'abord (1re phrase légende, début titre : « Extrait de live : », « Réaction : », « Débat : »). tools/hashtags.py --type actu|divertissement|createurs [--theme] [--specific] : 5 TikTok + 3 YouTube. #TELLR toujours ; jamais #Shorts #FYP #PourToi #Viral #Polemique #Clash #FaitsDivers #AffaireInternet ; jamais 2 de la même famille ; neutres sur sujet sensible. published.json : "type" + "hashtags".
+## Publication TikTok
+- Zernio compte 6b060a9242fa5702dd3fa8a5 UNIQUEMENT (jamais 6af7635df038e4d78c1b8569 ni 6afc525031be0a779a30b36e). Lister avant d'envoyer. 12:30, 18:30, 21:30 Europe/Paris.
+- posts_create_post, scheduled_for + timezone ; tiktok_settings {draft:false, privacyLevel:PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch:true, contentPreviewConfirmed:true, expressConsentGiven:true}. content = 1 phrase + « 🎥 <Streamer> en live sur Twitch » + 5 hashtags, sans URL ; vidéo = URL raw GitHub. Vérifier « scheduled ».
+## YouTube (Zernio, compte 6b0d737483564493f4ce38a1)
+- content = légende + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags YT (sans #Shorts) ; tags (15 max, 500 car.) ; mediaItems ; scheduledFor + timezone Europe/Paris ; platformSpecificData {title ≤95, visibility public, categoryId "24", madeForKids false, containsSyntheticMedia false, playlistId, firstComment, defaultLanguage fr, defaultAudioLanguage fr}. Pas de miniature. Pas de réponses aux commentaires.
+- tools/yt_meta.py --type --streamer --kw (5 à 9) → tags, playlistId, firstComment. Playlists : actu PLCq4PkDu8td4, divertissement PLVKxMmicfSGY, createurs PLJyXt3kt9SB0 ; thématique de 6+ clips : nouvelle playlist.
+- Chaque jour : posts_update_post_metadata (platform youtube, contains_synthetic_media false) sur les Shorts publiés la veille ou avant (pas les 3 du 30/11) ; le dire dans notes.
+- 3 Shorts/jour dès le 01/12 (parité TikTok + retard), 4 après 3 jours sans erreur, max 5 ; heures ~12:35, ~19:00, ~21:35. Échec de limite : noter l'erreur exacte, pas de boucle, revenir à 2/24 h. Jamais > 7 jours (« périmé »), jamais de doublon. youtube.json : title, description, file, youtube (null puis « programmé AAAA-MM-JJThh:mm »). Attendre URL raw 200.
+## HUB v2 (hub/tellr.json → channel)
+- headline, summary, today [{time,platform,title,status:"programmé"}], warmup, upcoming, alerts, notes, analyses. Pas de drafts, kpis, engagement, best_time, keywords, followers.
+- growth {followers (accounts_get_follower_stats), goal 1000, followers_delta J-7, followers_note, views_7d, views_prev_7d (analytics_get_daily_metrics attribution received), avg_views, avg_watch (igReelsAvgWatchTime/1000, s), avg_note} + yt_views_7d, yt_views_prev_7d, yt_avg_views, yt_note (ignorer un Short à 0 vue de moins de 24 h).
+- insights {groups_title "Par streamer", streamers[{label,value,detail "n clips"}] tri vues, formats (61-70 vs 71-90, temps regardé, completionRate), slots (12:30… heure Paris, group:1), takeaways 3-4 décisions garder/arrêter/tester (dire si < 9 vidéos ; actu hors gaming vs gaming), top 3 [{title,views,detail}]}.
+- trend : 7 jours, labels jj/mm, series.TikTok vues/jour.
+- ANALYSES NUMÉRIQUES : videos [{date ISO Z, platform, title, duration, type "vidéo", views, likes, comments, shares, saves, watch, completion}] (analytics_get_analytics 10 jours ; YouTube : shares/saves/watch/completion null ; remplacer, pas de doublon) ; followers_history {"TikTok":[[date,n]]}. Jamais de chiffre inventé (0/null).
+- Lundi 07/12 : inclure le relevé d'activité des abonnés (plateau 12h-22h, pics 15h-20h ; ne rien changer avant 2 semaines et 6 clips par créneau).
+## Si échec
+- Ne jamais publier un contenu à moitié fini ; alerts si gros blocage, sinon notes.

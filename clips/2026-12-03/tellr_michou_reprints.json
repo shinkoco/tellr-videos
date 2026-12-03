@@ -1,0 +1,112 @@
+{
+ "guest": "Michou",
+ "hook": "Deux boosters, deux reprints",
+ "context": "Michou ouvre des boosters Pokémon des 30 ans, à la recherche de cartes précises.",
+ "source": "Michou · Twitch",
+ "category": "Pop culture",
+ "takeaway": "Dans une chasse aux cartes, même une réédition fait vibrer.",
+ "zooms": [],
+ "src": "m_v.mp4",
+ "start": 0.0,
+ "end": 60.01,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1330,
+ "captions": [
+  [
+   0.3,
+   2.5,
+   "Bon, du coup, prochain *booster*."
+  ],
+  [
+   3.3,
+   5.8,
+   "Moi, *facile*, on va l'avoir."
+  ],
+  [
+   5.9,
+   8.5,
+   "Moi, j'ai choisi celui qui était là,"
+  ],
+  [
+   8.5,
+   10.5,
+   "je le *sentais*."
+  ],
+  [
+   11.4,
+   15.8,
+   "T'es un peu le *dragonnier*."
+  ],
+  [
+   16.0,
+   18.5,
+   "T'adores les *dragons*."
+  ],
+  [
+   19.5,
+   22.0,
+   "*Let's go* !"
+  ],
+  [
+   23.9,
+   25.8,
+   "C'est *scripté*, vraiment."
+  ],
+  [
+   26.0,
+   29.4,
+   "Les gens vont continuer à dire qu'on *surréagit*."
+  ],
+  [
+   29.5,
+   32.8,
+   "Non les gars, c'est *incroyable*, arrêtez !"
+  ],
+  [
+   32.9,
+   36.0,
+   "Imagine, c'est encore une qu'on n'a *pas*."
+  ],
+  [
+   36.0,
+   40.3,
+   "Tu sais c'est laquelle ? Oh non, je crois que c'est..."
+  ],
+  [
+   40.4,
+   43.4,
+   "*Amphinobi Turbo* ? J'espérais le *Cresselia*."
+  ],
+  [
+   43.5,
+   47.7,
+   "Pas content pour une *reprint*, c'est honteux !"
+  ],
+  [
+   47.8,
+   50.7,
+   "Non mais on est content, c'est qu'on cherche..."
+  ],
+  [
+   50.8,
+   54.4,
+   "En tout cas, *incroyable*."
+  ],
+  [
+   54.5,
+   56.4,
+   "Deux boosters, deux *reprints*,"
+  ],
+  [
+   56.5,
+   59.0,
+   "ça sent très bon pour *ce soir*."
+  ]
+ ],
+ "end_secs": 3.5
+}
