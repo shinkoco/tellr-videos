@@ -1,0 +1,1 @@
+# Identifiants des sources épuisées (ou écartées). Le Mac supprime ces fichiers de la Release « sources » à son prochain passage.

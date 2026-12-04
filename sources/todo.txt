@@ -1,0 +1,6 @@
+# Liste des sources YouTube à télécharger (remplie par la tâche TELLR, lue par le Mac de Mathieu).
+# Format : identifiant | lien | début (s) | fin (s)
+# RÈGLES : vidéos HORIZONTALES de CRÉATEURS (jamais de médias institutionnels, jamais de Shorts verticaux ni de vidéos déjà sous-titrées).
+# Préférer un EXTRAIT (début et fin en secondes, 10 min maximum, d'après les chapitres) : la Release est publique.
+# « auto | auto » (vidéo entière, 25 min max) seulement sans chapitres et pour une vidéo de 15 min maximum.
+# 10 lignes en attente au maximum. Twitch reste la source principale.
