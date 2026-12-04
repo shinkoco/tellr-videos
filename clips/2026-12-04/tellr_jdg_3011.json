@@ -1,0 +1,125 @@
+{
+ "src": "jdg.mp4",
+ "start": 1.9,
+ "end": 59.9,
+ "crop": [
+  660,
+  0,
+  608,
+  1080
+ ],
+ "guest": "Joueur du Grenier",
+ "category": "Coulisses",
+ "hook": "C'est resté, c'est devenu le 30-11",
+ "context": "Joueur du Grenier explique d'où vient la blague du « 30-11 ».",
+ "source": "Joueur du Grenier · Twitch",
+ "takeaway": "Une blague de live peut devenir un code.",
+ "captions": [
+  [
+   0.8000000000000003,
+   3.1999999999999997,
+   "à des gens qui *connaissent pas* ?"
+  ],
+  [
+   4.0,
+   5.5,
+   "comment expliquer ça ?"
+  ],
+  [
+   5.800000000000001,
+   8.6,
+   "31… c'était un *code*"
+  ],
+  [
+   8.6,
+   11.1,
+   "sur un jeu qui s'appelait…"
+  ],
+  [
+   11.9,
+   13.6,
+   "c'était un *prop hunt*"
+  ],
+  [
+   14.299999999999999,
+   16.8,
+   "comment il s'appelait ?"
+  ],
+  [
+   16.900000000000002,
+   18.700000000000003,
+   "*Prop Night*, je crois"
+  ],
+  [
+   18.700000000000003,
+   21.5,
+   "un code pour avoir des *skins*"
+  ],
+  [
+   21.6,
+   23.900000000000002,
+   "sur Prop Night"
+  ],
+  [
+   24.1,
+   27.5,
+   "quand *Mynthos* avait des codes"
+  ],
+  [
+   28.400000000000002,
+   30.5,
+   "il nous lisait ces codes"
+  ],
+  [
+   30.6,
+   33.1,
+   "ça a été un énorme *fou rire*"
+  ],
+  [
+   33.2,
+   34.1,
+   "où il faisait"
+  ],
+  [
+   34.1,
+   38.0,
+   "*30, 11*, 82, 8, 9"
+  ],
+  [
+   38.0,
+   39.300000000000004,
+   "à toute vitesse"
+  ],
+  [
+   39.5,
+   41.9,
+   "on était en mode : *stop*, arrête-toi"
+  ],
+  [
+   42.800000000000004,
+   45.0,
+   "voilà, et c'est *resté*"
+  ],
+  [
+   45.1,
+   47.0,
+   "c'est devenu le *30-11*"
+  ],
+  [
+   47.2,
+   51.1,
+   "et pour récupérer le…"
+  ],
+  [
+   53.5,
+   55.7,
+   "le cocktail secret à *Fougères*"
+  ],
+  [
+   55.9,
+   58.0,
+   "il faut donner le code *30-11*"
+  ]
+ ],
+ "end_style": "E"
+}

@@ -1,0 +1,141 @@
+{
+ "src": "brm916.mp4",
+ "start": 0.3,
+ "end": 58.9,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 1075,
+ "guest": "BruceGrannec",
+ "category": "Football",
+ "hook": "Marseille est bien là",
+ "context": "Débrief Ligue 1 après la victoire 2-0 de l'OM à Auxerre.",
+ "source": "BruceGrannec · Twitch",
+ "takeaway": "Pour viser l'Europe, il faut être régulier.",
+ "captions": [
+  [
+   0.5,
+   2.1,
+   "pour la *Ligue des champions*"
+  ],
+  [
+   2.1,
+   4.8,
+   "on se disait, après le début de saison"
+  ],
+  [
+   4.9,
+   6.6000000000000005,
+   "ils vont être *hors course*"
+  ],
+  [
+   6.8,
+   7.8,
+   "maintenant ils sont *très bien placés*"
+  ],
+  [
+   7.8999999999999995,
+   9.799999999999999,
+   "il y a plus de *cohérence*"
+  ],
+  [
+   10.5,
+   13.1,
+   "rouler sur *tout le monde*"
+  ],
+  [
+   13.299999999999999,
+   14.7,
+   "il y aura des moments"
+  ],
+  [
+   14.799999999999999,
+   17.4,
+   "comme les autres équipes *européennes*"
+  ],
+  [
+   18.2,
+   21.2,
+   "calendrier plus *abordable*"
+  ],
+  [
+   22.2,
+   24.2,
+   "ils ont su être *réguliers*"
+  ],
+  [
+   24.2,
+   25.7,
+   "au niveau *comptable*"
+  ],
+  [
+   25.7,
+   28.099999999999998,
+   "beaucoup ont du mal à *enchaîner*"
+  ],
+  [
+   28.4,
+   29.599999999999998,
+   "peu importe tes adversaires"
+  ],
+  [
+   30.099999999999998,
+   32.5,
+   "*Marseille* est bien là"
+  ],
+  [
+   33.400000000000006,
+   34.900000000000006,
+   "on peut *compter* sur eux"
+  ],
+  [
+   35.300000000000004,
+   38.900000000000006,
+   "*Genesio*, j'ai confiance en lui"
+  ],
+  [
+   39.0,
+   41.2,
+   "avec la *forme* de certains"
+  ],
+  [
+   42.1,
+   44.7,
+   "*Gouiri* qui marche sur l'eau"
+  ],
+  [
+   46.6,
+   48.7,
+   "on sait qu'il est ultra *décisif*"
+  ],
+  [
+   48.7,
+   50.7,
+   "à lui tout seul"
+  ],
+  [
+   50.800000000000004,
+   52.7,
+   "le taf *offensivement* de deux"
+  ],
+  [
+   52.800000000000004,
+   54.1,
+   "tu peux jouer avec lui au *ballon*"
+  ],
+  [
+   54.2,
+   56.1,
+   "les petits espaces, les *décalages*"
+  ],
+  [
+   56.800000000000004,
+   58.6,
+   "maintenant je suis *confiant*"
+  ]
+ ],
+ "end_style": "E"
+}
