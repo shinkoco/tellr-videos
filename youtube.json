@@ -186,7 +186,7 @@
   "title": "Extrait de live : Kameto prépare son retour au NRP en 2027",
   "description": "Extrait de live : Kameto prévient son chat avant son retour au NRP en 2027.\n🎥 Kameto en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Kameto #NRP",
   "file": "clips/2026-12-01/tellr_kameto_nrp.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-04T19:00"
  },
  {
   "date": "2026-12-02",
@@ -222,7 +222,7 @@
   "title": "Coulisses : Samuel Étienne et sa revue de presse",
   "description": "Coulisses de la revue de presse : Samuel Étienne explique pourquoi il ne la rate pas.\n🎥 Samuel Étienne en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #SamuelEtienne #RevueDePresse",
   "file": "clips/2026-12-03/tellr_samuel_revue.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-04T16:00"
  },
  {
   "date": "2026-12-03",
@@ -241,5 +241,32 @@
   "description": "Débat : solaire ou nucléaire, l'échange en live entre Sardoche et BadMulch.\n🎥 Sardoche en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Energie #Nucleaire",
   "file": "clips/2026-12-03/tellr_sardoche_solaire.mp4",
   "youtube": "programmé 2026-12-03T21:35"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "12:30",
+  "streamer": "Joueur du Grenier",
+  "title": "Anecdote de live : Joueur du Grenier et la blague du 30-11",
+  "description": "Anecdote de live : Joueur du Grenier explique d'où vient la blague du « 30-11 ».\n🎥 Joueur du Grenier en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #JoueurDuGrenier #AnecdoteDeStreamer",
+  "file": "clips/2026-12-04/tellr_jdg_3011.mp4",
+  "youtube": null
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:30",
+  "streamer": "BruceGrannec",
+  "title": "Débat foot : l'OM peut-il viser la Ligue des champions ?",
+  "description": "Débat foot : l'OM peut-il viser la Ligue des champions ? Le débrief chez BruceGrannec.\n🎥 BruceGrannec en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #OM #Football",
+  "file": "clips/2026-12-04/tellr_brucegrannec_om.mp4",
+  "youtube": "programmé 2026-12-04T12:35"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "21:30",
+  "streamer": "Sardoche",
+  "title": "Débat : relance keynésienne ou bon sens ? Sardoche en live",
+  "description": "Débat : « bon sens » ou théorie économique ? Sardoche et BadMulch en live.\n🎥 Sardoche en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Keynes #Economie",
+  "file": "clips/2026-12-04/tellr_sardoche_keynes.mp4",
+  "youtube": "programmé 2026-12-04T21:35"
  }
 ]

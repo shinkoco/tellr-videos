@@ -310,5 +310,56 @@
    "#Societe",
    "#Energie"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "streamer": "Joueur du Grenier",
+  "title": "JDG : la blague du 30-11",
+  "source": "Twitch clip DreamyBlushingBatKappaClaus-pxOM98OC2eqgGXB-",
+  "file": "clips/2026-12-04/tellr_jdg_3011.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b12508b09e0246b04d1ddba",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#TwitchFrance",
+   "#AnecdoteDeStreamer",
+   "#MomentDrole",
+   "#JoueurDuGrenier"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "streamer": "BruceGrannec",
+  "title": "Débat foot : l'OM peut-il viser la Ligue des champions ?",
+  "source": "Twitch clip CloudyCrackyTireSSSsss-lauynrFKw8TCUuqQ",
+  "file": "clips/2026-12-04/tellr_brucegrannec_om.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b12508c5b97c5ed35d162f6",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#TwitchFrance",
+   "#ReactionActu",
+   "#Football",
+   "#OM"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "streamer": "Sardoche",
+  "title": "Débat : relance keynésienne ou bon sens ?",
+  "source": "Twitch clips BreakablePlacidGiraffeKreygasm--ao5ANmFjkz48rB7 + HappyVibrantLousePeteZaroll-qzGZK6lUl89AaaHv (VOD 2942337608 @6778)",
+  "file": "clips/2026-12-04/tellr_sardoche_keynes.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b12508d5d846e3aa436b813",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#TwitchFrance",
+   "#Debat",
+   "#Economie",
+   "#Keynes"
+  ]
  }
 ]
