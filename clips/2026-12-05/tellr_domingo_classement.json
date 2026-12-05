@@ -1,0 +1,136 @@
+{
+ "src": "dom916.mp4",
+ "start": 0.0,
+ "end": 59.3,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "caption_y": 955,
+ "guest": "Domingo",
+ "category": "Streaming",
+ "hook": "On est passé de la quatorzième à la sixième place",
+ "context": "Domingo lit le classement 2026 des chaînes Twitch FR les plus regardées (heures), analyse de Nicolas Bouchaib.",
+ "source": "Domingo · Twitch",
+ "takeaway": "En un an, Domingo passe de la 14e à la 6e place en heures regardées.",
+ "end_style": "E",
+ "captions": [
+  [
+   0.2,
+   3.0,
+   "*28 millions* non mais Kameto"
+  ],
+  [
+   3.1,
+   5.2,
+   "il était deuxième, là il est *premier*"
+  ],
+  [
+   5.3,
+   7.0,
+   "avec *27 millions* d'heures"
+  ],
+  [
+   7.1,
+   9.4,
+   "Kameto a plus d'heures qu'*OTP*"
+  ],
+  [
+   9.5,
+   10.5,
+   "qui fait un gros taf"
+  ],
+  [
+   10.6,
+   13.0,
+   "Tommy, très *régulier*"
+  ],
+  [
+   13.1,
+   14.5,
+   "c'est *monstrueux*"
+  ],
+  [
+   14.7,
+   19.8,
+   "*Gotaga* était huitième en 2025"
+  ],
+  [
+   19.9,
+   21.5,
+   "qui était *troisième* ?"
+  ],
+  [
+   21.6,
+   24.4,
+   "Anyme en *troisième*"
+  ],
+  [
+   24.6,
+   28.1,
+   "Amine a moins stream *cette année*"
+  ],
+  [
+   28.3,
+   29.6,
+   "il a 5 fois les *viewers moyens*"
+  ],
+  [
+   29.7,
+   31.6,
+   "c'est un *rapport*"
+  ],
+  [
+   31.7,
+   34.0,
+   "entre le *temps de stream*"
+  ],
+  [
+   34.9,
+   36.8,
+   "et ton nombre de *viewers*"
+  ],
+  [
+   39.8,
+   41.0,
+   "*écoutez*, écoutez"
+  ],
+  [
+   41.2,
+   43.4,
+   "on chope une place *qualificative*"
+  ],
+  [
+   43.5,
+   45.2,
+   "en Europe cette année"
+  ],
+  [
+   45.9,
+   48.0,
+   "mais j'étais *quatorzième* moi !"
+  ],
+  [
+   49.9,
+   51.8,
+   "il était *milieu de tableau*"
+  ],
+  [
+   52.0,
+   53.2,
+   "on est passé de la"
+  ],
+  [
+   53.3,
+   55.0,
+   "*quatorzième* à la *sixième* place"
+  ],
+  [
+   56.9,
+   59.2,
+   "ça fait *plaisir*"
+  ]
+ ]
+}

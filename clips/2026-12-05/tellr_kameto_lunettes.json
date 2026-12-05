@@ -1,0 +1,116 @@
+{
+ "src": "kam916.mp4",
+ "start": 4.0,
+ "end": 59.7,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "guest": "Kameto",
+ "category": "Moment de live",
+ "hook": "J'ai pas une tête à lunettes",
+ "context": "Kameto arrive en live avec de nouvelles lunettes et répond aux vannes de son chat.",
+ "source": "Kameto · Twitch",
+ "takeaway": "De nouvelles lunettes, et le chat a de quoi parler.",
+ "end_style": "E",
+ "captions": [
+  [
+   3.5,
+   5.0,
+   "allô la *team*, ça va ?"
+  ],
+  [
+   5.1,
+   7.2,
+   "la tête de *fou*"
+  ],
+  [
+   7.4,
+   9.0,
+   "ça va, ça va !"
+  ],
+  [
+   9.1,
+   12.6,
+   "vous êtes des *menteurs*"
+  ],
+  [
+   12.7,
+   14.6,
+   "ça va, ça va ?"
+  ],
+  [
+   14.7,
+   16.5,
+   "ah oui quand même"
+  ],
+  [
+   18.4,
+   20.2,
+   "tranquille les gars"
+  ],
+  [
+   20.3,
+   22.2,
+   "j'ai obligé de mettre des *lunettes*"
+  ],
+  [
+   22.4,
+   26.5,
+   "j'ai acheté de nouvelles *lunettes*"
+  ],
+  [
+   26.7,
+   29.8,
+   "t'as fini le *bilan compta* ?"
+  ],
+  [
+   30.0,
+   31.1,
+   "les *big bordures*"
+  ],
+  [
+   31.2,
+   33.5,
+   "si j'ai des lunettes sans le truc"
+  ],
+  [
+   33.6,
+   36.2,
+   "autour, elles se *dévissent*"
+  ],
+  [
+   37.2,
+   38.0,
+   "le *comptable*"
+  ],
+  [
+   38.0,
+   40.5,
+   "t'es le mec du *CDI*"
+  ],
+  [
+   41.2,
+   44.2,
+   "les gars j'ai *mal aux yeux*"
+  ],
+  [
+   45.7,
+   48.7,
+   "j'ai pas une *tête à lunettes*"
+  ],
+  [
+   49.5,
+   52.0,
+   "des bordures *épaisses*"
+  ],
+  [
+   53.0,
+   55.5,
+   "*Jimmy Neutron*"
+  ]
+ ],
+ "end_secs": 5.5
+}

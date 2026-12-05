@@ -1,0 +1,145 @@
+{
+ "src": "eto916.mp4",
+ "start": 0.0,
+ "end": 68.5,
+ "crop": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "guest": "Étoiles",
+ "category": "Coulisses",
+ "hook": "Je vous mets aucun contexte",
+ "context": "Le 30 novembre, Étoiles annonce un live du 1er décembre dans le tourbus d'Orelsan.",
+ "source": "Étoiles · Twitch",
+ "takeaway": "Pour annoncer un gros live, Étoiles mise d'abord sur le suspense.",
+ "end_style": "E",
+ "captions": [
+  [
+   0.6,
+   2.4,
+   "il faut que je vous *annonce* un truc"
+  ],
+  [
+   2.5,
+   4.2,
+   "ça vient d'être *validé*"
+  ],
+  [
+   4.4,
+   8.2,
+   "petite annonce *3 sur 10*"
+  ],
+  [
+   8.4,
+   10.6,
+   "vraiment en *détente*"
+  ],
+  [
+   12.3,
+   15.1,
+   "je vous mets *aucun contexte*"
+  ],
+  [
+   15.3,
+   17.8,
+   "je vais faire un *tweet*"
+  ],
+  [
+   17.9,
+   20.3,
+   "va falloir le *citer*"
+  ],
+  [
+   20.5,
+   23.1,
+   "vous pouvez donner de la *force*"
+  ],
+  [
+   25.0,
+   27.0,
+   "alors attendez, aucun contexte"
+  ],
+  [
+   27.1,
+   29.0,
+   "je dis rien du tout"
+  ],
+  [
+   29.3,
+   31.1,
+   "petite *nuit au musée* ?"
+  ],
+  [
+   31.4,
+   34.2,
+   "non, c'est *mieux* en vrai"
+  ],
+  [
+   34.9,
+   38.5,
+   "en vrai c'est tellement…"
+  ],
+  [
+   39.4,
+   41.0,
+   "ok… *aucun contexte*"
+  ],
+  [
+   42.2,
+   44.4,
+   "boum, *boum*"
+  ],
+  [
+   45.8,
+   47.8,
+   "comme ça"
+  ],
+  [
+   48.0,
+   50.8,
+   "sans *prévenir*"
+  ],
+  [
+   51.0,
+   53.8,
+   "sans prévenir"
+  ],
+  [
+   55.8,
+   57.0,
+   "voilà"
+  ],
+  [
+   57.1,
+   59.1,
+   "*demain soir, 22h*"
+  ],
+  [
+   59.2,
+   60.6,
+   "dans le *tourbus* avec Orelsan"
+  ],
+  [
+   60.6,
+   62.3,
+   "qui est dans sa *tournée*"
+  ],
+  [
+   62.5,
+   64.8,
+   "on part comme des *monstres*"
+  ],
+  [
+   65.0,
+   66.7,
+   "et je lui pose des *questions*"
+  ],
+  [
+   66.8,
+   68.5,
+   "un petit *PowerPoint*"
+  ]
+ ]
+}
