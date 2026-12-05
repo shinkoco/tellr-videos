@@ -183,3 +183,11 @@ Constat (30 clips TikTok, 25/11 au 04/12) : 6 clips sur 30 dépassent 5 000 vues
 - SUIVI : dans published.json, pour chaque clip, « format » (debat | drole | recit | actu | info | annonce) et « force » (fort | moyen). L'analyse du lundi compare vues et visionnage complet par format (conclure seulement à partir de 6 clips par format) et propose garder / arrêter.
 - SOURCES YOUTUBE (renforcées le 05/12) : la tâche peut prendre jusqu'à 2 des 3 clips du jour dans la Release « sources » s'ils sont plus forts que le Twitch du jour. Dans todo.txt, viser en priorité plateaux, débats, clashs et séquences drôles de créateurs ; la courbe « Les plus revus » (heatmap de <id>.info.json) sert à repérer le passage fort.
 
+## CADENCE TIKTOK : 3 PAR JOUR, PUIS 4 SI LES MOMENTS FORTS SUIVENT (décidé par Mathieu le 05/12/2026 — fait foi)
+Mathieu se demandait s'il fallait publier 6 à 8 fois par jour. Réponse retenue : non, le frein est le nombre de moments FORTS, pas le montage (6 clips sur 30 dépassent 5 000 vues). Plus de volume n'a de sens que si les clips en plus sont forts.
+- État dans cadence.json (à la racine) : `par_jour` (3 pour l'instant), `creneaux` (12:30, 18:30, 21:30), `creneau_4` (15:30, dans le pic d'activité des abonnés 15h-20h), `journal` [{date, forts_trouves, publies}].
+- CHAQUE JOUR (étape 2) : compte les moments FORTS trouvés (candidats qui passent le test de la sélection durcie, utilisés ou non) et ajoute {date, forts_trouves, publies} au journal de cadence.json ; une phrase dans `notes` du HUB.
+- TEST : 06/12, 07/12 et 08/12 à 3 par jour avec la sélection durcie. Le 09/12 (et seulement alors) : si `forts_trouves` ≥ 4 les 3 jours, passe `par_jour` à 4 (4e créneau à 15:30) et note la décision dans les analyses du HUB ; sinon reste à 3 et note pourquoi.
+- Ensuite : un 5e clip (maximum absolu 5 par jour) seulement après 3 nouveaux jours avec `forts_trouves` ≥ 5, et Mathieu en est informé dans les analyses. Jamais de clip faible pour remplir un créneau : si les forts manquent, on revient à 3.
+- YouTube reste réglé par sa propre règle (jusqu'à 4 Shorts par jour) et ne change pas.
+
