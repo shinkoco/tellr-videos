@@ -361,5 +361,56 @@
    "#Economie",
    "#Keynes"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "streamer": "Kameto",
+  "title": "Extrait de live : les nouvelles lunettes de Kameto font réagir son chat",
+  "source": "Twitch clip LuckyCloudyClintmullinsPrimeMe-6SKpGNTift4XSOSN",
+  "file": "clips/2026-12-05/tellr_kameto_lunettes.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b13a3046155fcee0726e743",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#ClipStreamer",
+   "#MomentDrole",
+   "#Insolite",
+   "#Kameto"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "streamer": "Étoiles",
+  "title": "Coulisses : Étoiles annonce son live dans le tourbus d'Orelsan",
+  "source": "Twitch clips SolidCourageousToadMoreCowbell-p73v6OoKYVaQ1ln3 + JollyAttractiveWeaselRitzMitz-D-AioC_eYwFps0B- (VOD 2945429895)",
+  "file": "clips/2026-12-05/tellr_etoiles_tourbus.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b13a3050797045aef04a2ba",
+  "type": "createurs",
+  "hashtags": [
+   "#TELLR",
+   "#ExtraitDeLive",
+   "#CreateursFrancais",
+   "#Etoiles",
+   "#Orelsan"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "streamer": "Domingo",
+  "title": "Réaction au classement Twitch FR 2026 : Domingo passe 14e à 6e",
+  "source": "Twitch clip FlirtyArborealAniseAMPEnergyCherry-tuodrmpH9O4-hX-h",
+  "file": "clips/2026-12-05/tellr_domingo_classement.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b13a3066155fcee0726e749",
+  "type": "createurs",
+  "hashtags": [
+   "#TELLR",
+   "#ActualiteWeb",
+   "#CreateursFrancais",
+   "#TwitchFR",
+   "#Domingo"
+  ]
  }
 ]

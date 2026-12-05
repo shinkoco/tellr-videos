@@ -4,3 +4,7 @@
 # Préférer un EXTRAIT (début et fin en secondes, 10 min maximum, d'après les chapitres) : la Release est publique.
 # « auto | auto » (vidéo entière, 25 min max) seulement sans chapitres et pour une vidéo de 15 min maximum.
 # 10 lignes en attente au maximum. Twitch reste la source principale.
+a5yZvep8aPU | https://www.youtube.com/watch?v=a5yZvep8aPU | 0 | 587
+7xSfbX3nbJQ | https://www.youtube.com/watch?v=7xSfbX3nbJQ | 0 | 600
+oKxozSfVeVI | https://www.youtube.com/watch?v=oKxozSfVeVI | 0 | 600
+n1ZRoGqi-l0 | https://www.youtube.com/watch?v=n1ZRoGqi-l0 | 0 | 600

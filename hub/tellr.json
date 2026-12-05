@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:40:00+01:00",
- "date_label": "Vendredi 4 décembre",
+ "updated": "2026-12-05T06:50:00+01:00",
+ "date_label": "Samedi 5 décembre",
  "alerts": [],
  "channel": {
   "name": "TELLR",
@@ -8,48 +8,48 @@
    "TELLR,",
    "3 clips programmés."
   ],
-  "summary": "Joueur du Grenier (30-11) à 12:30, débat foot sur l'OM à 18:30, débat éco Sardoche et BadMulch à 21:30. YouTube : 4 Shorts à 12:35, 16:00, 19:00 et 21:35. Publication automatique.",
+  "summary": "Kameto et ses lunettes à 12:30, Étoiles et le tourbus d'Orelsan à 18:30, Domingo et le classement Twitch FR à 21:30. YouTube : 4 Shorts. Publication automatique.",
   "today": [
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Joueur du Grenier · la blague du 30-11",
+    "title": "Kameto · les nouvelles lunettes",
     "status": "programmé"
    },
    {
     "time": "12:35",
     "platform": "YouTube",
-    "title": "BruceGrannec · l'OM et l'Europe",
+    "title": "Joueur du Grenier · la blague du 30-11",
     "status": "programmé"
    },
    {
     "time": "16:00",
     "platform": "YouTube",
-    "title": "Samuel Étienne · revue de presse",
+    "title": "Étoiles · le tourbus d'Orelsan",
     "status": "programmé"
    },
    {
     "time": "18:30",
     "platform": "TikTok",
-    "title": "BruceGrannec · l'OM et l'Europe",
+    "title": "Étoiles · le tourbus d'Orelsan",
     "status": "programmé"
    },
    {
     "time": "19:00",
     "platform": "YouTube",
-    "title": "Kameto · retour au NRP",
+    "title": "Kameto · les nouvelles lunettes",
     "status": "programmé"
    },
    {
     "time": "21:30",
     "platform": "TikTok",
-    "title": "Sardoche × BadMulch · relance ou bon sens",
+    "title": "Domingo · classement Twitch FR 2026",
     "status": "programmé"
    },
    {
     "time": "21:35",
     "platform": "YouTube",
-    "title": "Sardoche × BadMulch · relance ou bon sens",
+    "title": "Domingo · classement Twitch FR 2026",
     "status": "programmé"
    }
   ],
@@ -61,86 +61,96 @@
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
-   "followers": 1175,
+   "followers": 1182,
    "goal": 1000,
-   "followers_delta": 57,
-   "followers_note": "1 175 au relevé du 03/12, contre 1 118 le 26/11.",
-   "views_7d": 317421,
+   "followers_delta": 64,
+   "followers_note": "1 182 au relevé du 04/12, contre 1 118 le 28/11.",
+   "views_7d": 341382,
    "views_prev_7d": 18282,
-   "avg_views": 12433,
+   "avg_views": 12066,
    "avg_watch": 14.1,
-   "avg_note": "27 vidéos (25/11 au 03/12) ; Sardoche pèse l'essentiel. La période précédente commence au 25/11.",
-   "yt_views_7d": 34841,
+   "avg_note": "30 vidéos (25/11 au 04/12) ; Sardoche pèse l'essentiel. La période précédente commence au 25/11.",
+   "yt_views_7d": 73116,
    "yt_views_prev_7d": 0,
-   "yt_avg_views": 2046,
-   "yt_note": "17 Shorts, 3 abonnés (relevé du 03/12)."
+   "yt_avg_views": 3701,
+   "yt_note": "21 Shorts, 8 abonnés (relevé du 04/12)."
   },
   "insights": {
    "groups_title": "Par streamer",
    "streamers": [
     {
      "label": "Sardoche",
-     "value": 121378,
-     "detail": "2 clips"
+     "value": 84477,
+     "detail": "3 clips"
     },
     {
      "label": "ZeratoR",
-     "value": 29518,
+     "value": 33493,
      "detail": "2 clips"
     },
     {
      "label": "ClemQuiCourt",
-     "value": 6991,
+     "value": 7008,
      "detail": "1 clip"
     },
     {
+     "label": "Joueur du Grenier",
+     "value": 3478,
+     "detail": "2 clips"
+    },
+    {
      "label": "Domingo",
-     "value": 2902,
+     "value": 2949,
      "detail": "2 clips"
     },
     {
      "label": "Jean Massiet",
-     "value": 2294,
+     "value": 2302,
      "detail": "3 clips"
     },
     {
      "label": "Kameto",
-     "value": 1740,
+     "value": 1754,
      "detail": "2 clips"
     },
     {
      "label": "Rivenzi",
-     "value": 1168,
+     "value": 1182,
      "detail": "1 clip"
     },
     {
      "label": "JLTomy",
-     "value": 952,
+     "value": 954,
      "detail": "1 clip"
     },
     {
      "label": "Michou",
-     "value": 792,
+     "value": 801,
      "detail": "3 clips"
     },
     {
-     "label": "BruceGrannec",
-     "value": 792,
-     "detail": "2 clips"
-    },
-    {
      "label": "MaximeBiaggi",
-     "value": 786,
-     "detail": "1 clip"
-    },
-    {
-     "label": "Anyme023",
-     "value": 766,
+     "value": 788,
      "detail": "1 clip"
     },
     {
      "label": "LittleBigWhale",
+     "value": 772,
+     "detail": "1 clip"
+    },
+    {
+     "label": "Anyme023",
+     "value": 770,
+     "detail": "1 clip"
+    },
+    {
+     "label": "BruceGrannec",
      "value": 764,
+     "detail": "3 clips"
+    },
+    {
+     "label": "Samuel Étienne",
+     "value": 754,
      "detail": "1 clip"
     },
     {
@@ -149,85 +159,75 @@
      "detail": "1 clip"
     },
     {
-     "label": "Samuel Étienne",
-     "value": 742,
-     "detail": "1 clip"
-    },
-    {
      "label": "Hugo au perchoir",
-     "value": 318,
+     "value": 320,
      "detail": "1 clip"
     },
     {
      "label": "Étoiles",
      "value": 295,
      "detail": "1 clip"
-    },
-    {
-     "label": "Joueur du Grenier",
-     "value": 252,
-     "detail": "1 clip"
     }
    ],
    "formats": [
     {
      "label": "Court 61-70 s",
-     "value": 14046,
-     "detail": "23 clips · 13,2 s regardées · 2,2 % vu en entier"
+     "value": 13434,
+     "detail": "26 clips · 13,4 s regardées · 2,3 % vu en entier"
     },
     {
      "label": "Long 71-90 s",
-     "value": 3160,
-     "detail": "4 clips · 19,0 s regardées · 2,3 % vu en entier"
+     "value": 3169,
+     "detail": "4 clips · 18,7 s regardées · 2,3 % vu en entier"
     }
    ],
    "slots": [
     {
      "label": "12:30",
-     "value": 1245,
-     "detail": "9 clip(s)",
+     "value": 1804,
+     "detail": "10 clip(s)",
      "group": 1
     },
     {
      "label": "18:30",
-     "value": 8318,
-     "detail": "8 clip(s)",
-     "group": 1
-    },
-    {
-     "label": "21:30",
-     "value": 28622,
+     "value": 8360,
      "detail": "9 clip(s)",
      "group": 1
     },
     {
+     "label": "21:30",
+     "value": 26835,
+     "detail": "10 clip(s)",
+     "group": 1
+    },
+    {
      "label": "22:30",
-     "value": 347,
+     "value": 348,
      "detail": "1 clip(s) (sorti en retard)",
      "group": 1
     }
    ],
    "takeaways": [
-    "Garder les récits de gaming en réaction : ZeratoR sur World of Warcraft fait 49 087 vues sur TikTok et 19 022 sur YouTube.",
-    "Garder l'actu hors gaming à 1 clip sur 3 : le record reste le débat de Sardoche, mais les autres clips d'actu récents restent modestes ; pas de verdict sur un si petit groupe.",
-    "Tester d'autres débats précis : celui sur l'énergie plafonne à 848 vues en une nuit.",
-    "Garder 18:30 et 21:30 ; surveiller 12:30."
+    "Garder les récits et anecdotes : ZeratoR sur World of Warcraft atteint 56 883 vues sur TikTok et 58 085 sur YouTube ; Joueur du Grenier 6 703 sur TikTok.",
+    "Actu hors gaming contre gaming en réaction : un seul gros succès de chaque côté (Sardoche, ZeratoR) ; garder le mélange, pas de verdict.",
+    "Tester d'autres débats précis : les derniers (énergie, OM, économie) restent sous 1 000 vues sur TikTok.",
+    "Garder 12:30, 18:30 et 21:30 sans changement."
    ],
    "top": [
     {
      "title": "Sardoche · Débat avec BadMulch : les livres d'économie",
-     "views": 241909,
-     "detail": "12136 likes · 800 partages · 31,1 s regardées"
+     "views": 251676,
+     "detail": "12729 likes · 828 partages · 30,9 s regardées"
     },
     {
      "title": "ZeratoR · ZeratoR : AlphaCast découvre World of Warcraft",
-     "views": 49087,
-     "detail": "1714 likes · 239 partages · 33,8 s regardées"
+     "views": 56883,
+     "detail": "2041 likes · 282 partages · 33,7 s regardées"
     },
     {
      "title": "ZeratoR · Le drama BONK en qualifications VALORANT",
-     "views": 9950,
-     "detail": "101 likes · 4 partages · 24,9 s regardées"
+     "views": 10103,
+     "detail": "104 likes · 6 partages · 24,9 s regardées"
     }
    ]
   },
@@ -249,18 +249,20 @@
      61190,
      40739,
      48251,
-     4166
+     28127
     ]
    }
   },
   "notes": [
-   "YouTube : les 4 Shorts du 03/12 sont publiés sans erreur (4e jour de suite) ; maintien à 4 par jour. La limite de Zernio reste inconnue.",
-   "YouTube « IA = non » : correction acceptée pour les 4 Shorts du 03/12 ; affichage dans Studio non vérifié.",
-   "Sujet politique (économie) : débat Sardoche et BadMulch, avec une phrase sur Macron et les riches ; TELLR ne valide aucune affirmation. Les sous-titres ne disent pas qui parle.",
-   "Débat foot : quatre intervenants à l'image, la voix n'est pas identifiée. Écussons, photo de match, calendrier et logos « Une Deux » et Sorare visibles.",
-   "Images visibles : drapeau français (Sardoche), figurines, logos et heure du 30/11 (Joueur du Grenier).",
-   "Demande modeste sur Twitch pour les clips Joueur du Grenier et BruceGrannec ; le clip Sardoche date du 27/11.",
-   "Les rediffusions de Samuel Étienne et Jean Massiet sont réservées aux abonnés : seuls les extraits publics sont utilisés."
+   "YouTube : les 4 Shorts du 04/12 sont publiés sans erreur (5e jour de suite) ; maintien à 4 par jour. La limite de Zernio reste inconnue.",
+   "YouTube « IA = non » : correction acceptée pour les 4 Shorts du 04/12 ; affichage dans Studio non vérifié.",
+   "Réponses : 3 TikTok, 2 YouTube.",
+   "Sources YouTube : Release vide (0 reçue, 0 utilisée), 4 liens en attente dans la liste ; 2 portent sur l'actu politique ou économique.",
+   "Pas de clip d'actu pure aujourd'hui : rediffusions réservées aux abonnés et extraits publics trop courts (annonce télé de Samuel Étienne, 30 s ; vote, Jean Massiet, 48 s).",
+   "Étoiles : clip d'annonce du 30/11 (le live a eu lieu le 01/12) ; affiche avec la photo d'Orelsan visible.",
+   "Domingo : classement affiché à l'écran (analyse de Nicolas Bouchaib), avec photos et logos de chaînes.",
+   "Kameto : logos de casque et de fauteuil visibles ; écran de fin allongé à 5,5 s pour dépasser 61 s.",
+   "1 clip YouTube du 27/11 marqué périmé."
   ],
   "analyses": [
    {
@@ -321,13 +323,13 @@
     "title": "Michou goûte Oui, la boisson de DJ Snake",
     "duration": 80,
     "type": "vidéo",
-    "views": 807,
+    "views": 811,
     "likes": 56,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 11.6,
-    "completion": 0.0134
+    "watch": 10.4,
+    "completion": 0.0133
    },
    {
     "date": "2026-11-25T20:27:41Z",
@@ -335,7 +337,7 @@
     "title": "Kameto annonce le départ de Yike (Karmine Corp)",
     "duration": 67,
     "type": "vidéo",
-    "views": 2271,
+    "views": 2276,
     "likes": 55,
     "comments": 0,
     "shares": 3,
@@ -349,13 +351,13 @@
     "title": "Le pigeon de Maxime Raynaud",
     "duration": 61,
     "type": "vidéo",
-    "views": 347,
+    "views": 348,
     "likes": 2,
     "comments": 0,
     "shares": 2,
     "saves": 0,
-    "watch": 16.8,
-    "completion": 0.0218
+    "watch": 16.7,
+    "completion": 0.0217
    },
    {
     "date": "2026-11-26T11:32:01Z",
@@ -377,10 +379,10 @@
     "title": "Le drama BONK en qualifications VALORANT",
     "duration": 65,
     "type": "vidéo",
-    "views": 9950,
-    "likes": 101,
-    "comments": 25,
-    "shares": 4,
+    "views": 10103,
+    "likes": 104,
+    "comments": 19,
+    "shares": 6,
     "saves": 9,
     "watch": 24.9,
     "completion": 0.0206
@@ -391,7 +393,7 @@
     "title": "C'est quand votre prochain live Twitch ?",
     "duration": 62,
     "type": "vidéo",
-    "views": 318,
+    "views": 320,
     "likes": 20,
     "comments": 0,
     "shares": 0,
@@ -419,13 +421,13 @@
     "title": "Règles de l'Arcom pour 2027",
     "duration": 72,
     "type": "vidéo",
-    "views": 3673,
+    "views": 3675,
     "likes": 116,
     "comments": 0,
     "shares": 2,
     "saves": 6,
     "watch": 24.7,
-    "completion": 0.0375
+    "completion": 0.0374
    },
    {
     "date": "2026-11-27T20:31:23Z",
@@ -433,13 +435,13 @@
     "title": "Il a juste carry de fou le live",
     "duration": 73,
     "type": "vidéo",
-    "views": 6991,
+    "views": 7008,
     "likes": 158,
     "comments": 0,
     "shares": 2,
     "saves": 5,
     "watch": 26.5,
-    "completion": 0.0289
+    "completion": 0.029
    },
    {
     "date": "2026-11-28T11:31:29Z",
@@ -461,7 +463,7 @@
     "title": "Michou goûte Oui, la boisson de DJ Snake",
     "duration": 81,
     "type": "vidéo",
-    "views": 1521,
+    "views": 1537,
     "likes": 36,
     "comments": 0,
     "shares": null,
@@ -475,7 +477,7 @@
     "title": "La gamelle qui filme les chats",
     "duration": 62,
     "type": "vidéo",
-    "views": 764,
+    "views": 772,
     "likes": 0,
     "comments": 0,
     "shares": 1,
@@ -489,7 +491,7 @@
     "title": "Le pigeon de Maxime Raynaud",
     "duration": 62,
     "type": "vidéo",
-    "views": 814,
+    "views": 816,
     "likes": 4,
     "comments": 2,
     "shares": null,
@@ -503,7 +505,7 @@
     "title": "Débrief PSG-Roma : l'entrée de Dembélé",
     "duration": 61,
     "type": "vidéo",
-    "views": 845,
+    "views": 847,
     "likes": 9,
     "comments": 0,
     "shares": 0,
@@ -517,7 +519,7 @@
     "title": "La cascade de catch qui faisait le plus peur",
     "duration": 62,
     "type": "vidéo",
-    "views": 786,
+    "views": 788,
     "likes": 2,
     "comments": 0,
     "shares": 1,
@@ -531,7 +533,7 @@
     "title": "Boosters Pokémon : Dracaufeu sort",
     "duration": 65,
     "type": "vidéo",
-    "views": 861,
+    "views": 862,
     "likes": 10,
     "comments": 1,
     "shares": 1,
@@ -545,7 +547,7 @@
     "title": "Kameto annonce le départ de Yike (Karmine Corp)",
     "duration": 68,
     "type": "vidéo",
-    "views": 1348,
+    "views": 1350,
     "likes": 9,
     "comments": 0,
     "shares": null,
@@ -559,7 +561,7 @@
     "title": "Boosters Pokémon : Dracaufeu sort",
     "duration": 65,
     "type": "vidéo",
-    "views": 1298,
+    "views": 1307,
     "likes": 41,
     "comments": 0,
     "shares": null,
@@ -573,13 +575,13 @@
     "title": "Débat avec BadMulch : les livres d'économie",
     "duration": 63,
     "type": "vidéo",
-    "views": 241909,
-    "likes": 12136,
-    "comments": 255,
-    "shares": 800,
-    "saves": 1336,
-    "watch": 31.1,
-    "completion": 0.0952
+    "views": 251676,
+    "likes": 12729,
+    "comments": 288,
+    "shares": 828,
+    "saves": 1393,
+    "watch": 30.9,
+    "completion": 0.0942
    },
    {
     "date": "2026-11-30T11:30:49Z",
@@ -587,7 +589,7 @@
     "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
     "duration": 64,
     "type": "vidéo",
-    "views": 952,
+    "views": 954,
     "likes": 11,
     "comments": 0,
     "shares": 2,
@@ -601,13 +603,13 @@
     "title": "Anyme023 : le grand écart sans faire exprès",
     "duration": 64,
     "type": "vidéo",
-    "views": 766,
+    "views": 770,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 3.3,
-    "completion": 0.0
+    "completion": 0
    },
    {
     "date": "2026-11-30T18:00:37Z",
@@ -615,8 +617,8 @@
     "title": "Débat avec BadMulch : les livres d'économie",
     "duration": 64,
     "type": "vidéo",
-    "views": 1447,
-    "likes": 7,
+    "views": 1483,
+    "likes": 8,
     "comments": 4,
     "shares": null,
     "saves": null,
@@ -629,7 +631,7 @@
     "title": "Anyme023 : le grand écart sans faire exprès",
     "duration": 65,
     "type": "vidéo",
-    "views": 273,
+    "views": 274,
     "likes": 2,
     "comments": 1,
     "shares": null,
@@ -643,13 +645,13 @@
     "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
     "duration": 64,
     "type": "vidéo",
-    "views": 2410,
+    "views": 2427,
     "likes": 42,
     "comments": 0,
     "shares": 1,
     "saves": 8,
-    "watch": 19.1,
-    "completion": 0.0367
+    "watch": 18.9,
+    "completion": 0.0365
    },
    {
     "date": "2026-11-30T20:35:16Z",
@@ -657,7 +659,7 @@
     "title": "JLTomy voit une fusée Falcon 9 décoller en vrai",
     "duration": 65,
     "type": "vidéo",
-    "views": 773,
+    "views": 776,
     "likes": 7,
     "comments": 1,
     "shares": null,
@@ -671,13 +673,13 @@
     "title": "Rugby : Rivenzi réagit à la victoire du XV de France à 13 contre 15",
     "duration": 74,
     "type": "vidéo",
-    "views": 1168,
-    "likes": 35,
+    "views": 1182,
+    "likes": 36,
     "comments": 0,
     "shares": 3,
     "saves": 0,
-    "watch": 13.2,
-    "completion": 0.0114
+    "watch": 13.3,
+    "completion": 0.0112
    },
    {
     "date": "2026-12-01T11:35:10Z",
@@ -685,7 +687,7 @@
     "title": "Rugby : Rivenzi réagit à la victoire du XV de France à 13 contre 15",
     "duration": 75,
     "type": "vidéo",
-    "views": 1355,
+    "views": 1411,
     "likes": 10,
     "comments": 1,
     "shares": null,
@@ -699,12 +701,12 @@
     "title": "Kolo Muani expulsé à Côme : le débat",
     "duration": 61,
     "type": "vidéo",
-    "views": 738,
+    "views": 742,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 4.6,
+    "watch": 4.5,
     "completion": 0.0065
    },
    {
@@ -713,7 +715,7 @@
     "title": "Le drama BONK en qualifications VALORANT",
     "duration": 65,
     "type": "vidéo",
-    "views": 1222,
+    "views": 1238,
     "likes": 17,
     "comments": 1,
     "shares": null,
@@ -727,13 +729,13 @@
     "title": "Kameto prévient son chat avant son retour au NRP",
     "duration": 63,
     "type": "vidéo",
-    "views": 1210,
-    "likes": 17,
+    "views": 1231,
+    "likes": 18,
     "comments": 0,
     "shares": 1,
     "saves": 2,
-    "watch": 13.2,
-    "completion": 0.0206
+    "watch": 13.1,
+    "completion": 0.0202
    },
    {
     "date": "2026-12-01T20:45:05Z",
@@ -741,7 +743,7 @@
     "title": "le prime en culture G",
     "duration": 62,
     "type": "vidéo",
-    "views": 708,
+    "views": 710,
     "likes": 10,
     "comments": 1,
     "shares": null,
@@ -750,26 +752,26 @@
     "completion": null
    },
    {
-    "date": "2026-12-02T11:31:00Z",
+    "date": "2026-12-02T11:31:08Z",
     "platform": "TikTok",
     "title": "Domingo fait le point sur ses projets",
     "duration": 63,
     "type": "vidéo",
-    "views": 5457,
+    "views": 5550,
     "likes": 32,
     "comments": 0,
     "shares": 1,
     "saves": 3,
     "watch": 14.5,
-    "completion": 0.0168
+    "completion": 0.0173
    },
    {
-    "date": "2026-12-02T11:35:00Z",
+    "date": "2026-12-02T11:35:02Z",
     "platform": "YouTube",
     "title": "Il a juste carry de fou le live",
     "duration": 73,
     "type": "vidéo",
-    "views": 961,
+    "views": 1180,
     "likes": 17,
     "comments": 1,
     "shares": null,
@@ -778,26 +780,26 @@
     "completion": null
    },
    {
-    "date": "2026-12-02T17:31:00Z",
+    "date": "2026-12-02T17:31:13Z",
     "platform": "TikTok",
     "title": "ZeratoR : AlphaCast découvre World of Warcraft",
     "duration": 64,
     "type": "vidéo",
-    "views": 49087,
-    "likes": 1714,
-    "comments": 6,
-    "shares": 239,
-    "saves": 108,
-    "watch": 33.8,
-    "completion": 0.0619
+    "views": 56883,
+    "likes": 2041,
+    "comments": 8,
+    "shares": 282,
+    "saves": 131,
+    "watch": 33.7,
+    "completion": 0.0624
    },
    {
-    "date": "2026-12-02T18:00:00Z",
+    "date": "2026-12-02T18:00:34Z",
     "platform": "YouTube",
     "title": "Règles de l'Arcom pour 2027",
     "duration": 72,
     "type": "vidéo",
-    "views": 1176,
+    "views": 1189,
     "likes": 24,
     "comments": 1,
     "shares": null,
@@ -806,27 +808,27 @@
     "completion": null
    },
    {
-    "date": "2026-12-02T20:31:00Z",
+    "date": "2026-12-02T20:31:03Z",
     "platform": "TikTok",
     "title": "Assemblée : la présidente reprend le gouvernement (essais nucléaires)",
     "duration": 61,
     "type": "vidéo",
-    "views": 800,
+    "views": 805,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 10.4,
-    "completion": 0.0132
+    "completion": 0.0143
    },
    {
-    "date": "2026-12-02T20:35:00Z",
+    "date": "2026-12-02T20:35:13Z",
     "platform": "YouTube",
     "title": "Assemblée : la présidente reprend le gouvernement (essais nucléaires)",
     "duration": 62,
     "type": "vidéo",
-    "views": 503,
-    "likes": 6,
+    "views": 1163,
+    "likes": 9,
     "comments": 1,
     "shares": null,
     "saves": null,
@@ -834,40 +836,40 @@
     "completion": null
    },
    {
-    "date": "2026-12-03T11:31:00Z",
+    "date": "2026-12-03T11:31:13Z",
     "platform": "TikTok",
     "title": "Samuel Étienne et sa revue de presse",
     "duration": 61,
     "type": "vidéo",
-    "views": 742,
+    "views": 754,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 8.5,
-    "completion": 0.0128
+    "watch": 8.6,
+    "completion": 0.0139
    },
    {
-    "date": "2026-12-03T11:35:00Z",
+    "date": "2026-12-03T11:35:17Z",
     "platform": "YouTube",
-    "title": "ZeratoR : AlphaCast découvre World of Warcraft",
+    "title": "Anecdote de live : AlphaCast découvre World of Warcraft, selon ZeratoR",
     "duration": 64,
     "type": "vidéo",
-    "views": 19022,
-    "likes": 136,
-    "comments": 3,
+    "views": 58085,
+    "likes": 300,
+    "comments": 39,
     "shares": null,
     "saves": null,
     "watch": null,
     "completion": null
    },
    {
-    "date": "2026-12-03T15:00:00Z",
+    "date": "2026-12-03T15:00:01Z",
     "platform": "YouTube",
     "title": "Arcom : Jean Massiet réagit à la ministre de la Culture",
     "duration": 65,
     "type": "vidéo",
-    "views": 1149,
+    "views": 1266,
     "likes": 8,
     "comments": 2,
     "shares": null,
@@ -876,27 +878,27 @@
     "completion": null
    },
    {
-    "date": "2026-12-03T17:31:00Z",
+    "date": "2026-12-03T17:31:49Z",
     "platform": "TikTok",
     "title": "Michou : deux boosters Pokémon, deux reprints",
     "duration": 64,
     "type": "vidéo",
-    "views": 708,
+    "views": 730,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 5.1,
-    "completion": 0.0027
+    "completion": 0.0026
    },
    {
-    "date": "2026-12-03T18:00:00Z",
+    "date": "2026-12-03T18:00:14Z",
     "platform": "YouTube",
     "title": "Domingo fait le point sur ses projets",
     "duration": 64,
     "type": "vidéo",
-    "views": 547,
-    "likes": 4,
+    "views": 1143,
+    "likes": 5,
     "comments": 1,
     "shares": null,
     "saves": null,
@@ -904,28 +906,126 @@
     "completion": null
    },
    {
-    "date": "2026-12-03T20:31:00Z",
+    "date": "2026-12-03T20:31:44Z",
     "platform": "TikTok",
     "title": "Débat : solaire ou nucléaire, Sardoche et BadMulch",
     "duration": 61,
     "type": "vidéo",
-    "views": 848,
+    "views": 927,
     "likes": 8,
     "comments": 0,
-    "shares": 0,
+    "shares": 2,
     "saves": 2,
-    "watch": 18.0,
-    "completion": 0.0366
+    "watch": 18.8,
+    "completion": 0.0412
    },
    {
-    "date": "2026-12-03T20:35:00Z",
+    "date": "2026-12-03T20:35:04Z",
     "platform": "YouTube",
     "title": "Débat : solaire ou nucléaire, Sardoche et BadMulch",
     "duration": 62,
     "type": "vidéo",
-    "views": 666,
+    "views": 1221,
     "likes": 1,
     "comments": 3,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-04T11:31:21Z",
+    "platform": "TikTok",
+    "title": "JDG : la blague du 30-11",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 6703,
+    "likes": 95,
+    "comments": 2,
+    "shares": 3,
+    "saves": 18,
+    "watch": 22.9,
+    "completion": 0.05
+   },
+   {
+    "date": "2026-12-04T11:35:14Z",
+    "platform": "YouTube",
+    "title": "Débat foot : l'OM peut-il viser la Ligue des champions ?",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 148,
+    "likes": 0,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-04T15:00:03Z",
+    "platform": "YouTube",
+    "title": "Coulisses : Samuel Étienne et sa revue de presse",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 196,
+    "likes": 0,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-04T17:31:27Z",
+    "platform": "TikTok",
+    "title": "Débat foot : l'OM peut-il viser la Ligue des champions ?",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 703,
+    "likes": 6,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 6.8,
+    "completion": 0.0147
+   },
+   {
+    "date": "2026-12-04T18:00:10Z",
+    "platform": "YouTube",
+    "title": "Extrait de live : Kameto prépare son retour au NRP en 2027",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 294,
+    "likes": 3,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-04T20:31:11Z",
+    "platform": "TikTok",
+    "title": "Débat : relance keynésienne ou bon sens ?",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 829,
+    "likes": 9,
+    "comments": 1,
+    "shares": 0,
+    "saves": 1,
+    "watch": 15.0,
+    "completion": 0.0159
+   },
+   {
+    "date": "2026-12-04T20:35:03Z",
+    "platform": "YouTube",
+    "title": "Débat : relance keynésienne ou bon sens ? Sardoche en live",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 944,
+    "likes": 4,
+    "comments": 1,
     "shares": null,
     "saves": null,
     "watch": null,
@@ -969,8 +1069,13 @@
     [
      "2026-12-03",
      1175
+    ],
+    [
+     "2026-12-04",
+     1182
     ]
    ]
-  }
+  },
+  "alerts": []
  }
 }
