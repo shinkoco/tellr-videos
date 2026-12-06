@@ -8,5 +8,11 @@
  "creneau_4": "15:30",
  "debut_test": "2026-12-06",
  "decision": "2026-12-09",
- "journal": []
+ "journal": [
+  {
+   "date": "2026-12-06",
+   "forts_trouves": 2,
+   "publies": 2
+  }
+ ]
 }

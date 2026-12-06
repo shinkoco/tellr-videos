@@ -87,7 +87,7 @@
   "title": "LeFrenchie assure reconnaître Willem Dafoe",
   "description": "En live à New York, LeFrenchie assure reconnaître Willem Dafoe.\n🎥 LeFrenchie en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #drole #twitch #lelive #shorts",
   "file": "clips/2026-11-28/tellr_lefrenchie_dafoe.mp4",
-  "youtube": null
+  "youtube": "périmé"
  },
  {
   "date": "2026-11-28",
@@ -96,7 +96,7 @@
   "title": "La gamelle qui filme les chats",
   "description": "LittleBigWhale montre les vidéos de la gamelle de ses chats.\n🎥 LittleBigWhale en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #insolite #twitch #lelive #shorts",
   "file": "clips/2026-11-28/tellr_littlebigwhale_chats.mp4",
-  "youtube": null
+  "youtube": "périmé"
  },
  {
   "date": "2026-11-28",
@@ -105,7 +105,7 @@
   "title": "Débrief PSG-Roma : l'entrée de Dembélé",
   "description": "Après le 2-2 contre la Roma, débrief en direct chez BruceGrannec.\n🎥 BruceGrannec en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#tellr #sport #twitch #lelive #shorts",
   "file": "clips/2026-11-28/tellr_debrief_psg_dembele.mp4",
-  "youtube": null
+  "youtube": "périmé"
  },
  {
   "date": "2026-11-29",
@@ -114,7 +114,7 @@
   "title": "La cascade de catch qui faisait le plus peur",
   "description": "En revoyant un show de catch en live, le récit de la cascade qui faisait le plus peur.\n🎥 MaximeBiaggi en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #TwitchClips #Catch",
   "file": "clips/2026-11-29/tellr_biaggi_catch.mp4",
-  "youtube": null
+  "youtube": "périmé"
  },
  {
   "date": "2026-11-29",
@@ -177,7 +177,7 @@
   "title": "Débat foot : Kolo Muani expulsé à Côme, quelle sanction ?",
   "description": "Débat foot : Kolo Muani expulsé contre Côme, quelle sanction ? On en parle chez BruceGrannec.\n🎥 BruceGrannec en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #KoloMuani #Football",
   "file": "clips/2026-12-01/tellr_brucegrannec_kolomuani.mp4",
-  "youtube": null
+  "youtube": "programmé 2026-12-06T15:00"
  },
  {
   "date": "2026-12-01",
@@ -286,5 +286,23 @@
   "description": "Réaction au classement Twitch FR 2026 : Domingo passe de la 14e à la 6e place.\n🎥 Domingo en live sur Twitch\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Domingo #TwitchFR",
   "file": "clips/2026-12-05/tellr_domingo_classement.mp4",
   "youtube": "programmé 2026-12-05T21:35"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "12:30",
+  "streamer": "overfl0w",
+  "title": "Récit tech : 0,5 seconde de trop et la faille XZ découverte dans Linux",
+  "description": "Récit tech : comment 0,5 seconde de trop a révélé une porte dérobée cachée dans Linux.\n🎥 overfl0w sur YouTube\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Cybersecurite #Linux",
+  "file": "clips/2026-12-06/tellr_overflow_xz.mp4",
+  "youtube": "programmé 2026-12-06T12:35"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:30",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : la France est-elle en récession ? L'explication en 1 minute",
+  "description": "Décryptage : la France est-elle en récession ? L'explication en une minute, d'après l'Insee.\n🎥 HugoDécrypte sur YouTube\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Insee #Economie",
+  "file": "clips/2026-12-06/tellr_hugo_recession.mp4",
+  "youtube": "programmé 2026-12-06T19:00"
  }
 ]
