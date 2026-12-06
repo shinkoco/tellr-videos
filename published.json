@@ -412,5 +412,43 @@
    "#TwitchFR",
    "#Domingo"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "streamer": "overfl0w",
+  "title": "Récit tech : 0,5 seconde de trop a révélé une porte dérobée dans Linux",
+  "source": "YouTube oKxozSfVeVI (Release sources) 193,8-252,4 s",
+  "file": "clips/2026-12-06/tellr_overflow_xz.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b14f187150ab70b615103c0",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#Decryptage",
+   "#Linux",
+   "#Cybersecurite",
+   "#CultureInternet"
+  ],
+  "format": "recit",
+  "force": "fort"
+ },
+ {
+  "date": "2026-12-06",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : la France en récession technique, d'après l'Insee",
+  "source": "YouTube n1ZRoGqi-l0 (Release sources) 63,6-134,4 s",
+  "file": "clips/2026-12-06/tellr_hugo_recession.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b14f18770fbae80abaf7be5",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#Actualite",
+   "#Decryptage",
+   "#Economie",
+   "#Insee"
+  ],
+  "format": "actu",
+  "force": "fort"
  }
 ]
