@@ -1,0 +1,254 @@
+{
+ "src": "oKxozSfVeVI.mp4",
+ "start": 193.82,
+ "end": 252.4,
+ "guest": "overfl0w",
+ "category": "Tech",
+ "hook": "Un fichier corrompu et illisible dans des tests, c'est attendu",
+ "context": "En mars 2024, un ingénieur découvre une porte dérobée cachée dans XZ, un outil open source de compression utilisé par Linux.",
+ "source": "overfl0w · YouTube",
+ "takeaway": "Une faille peut se cacher dans un fichier de test que personne ne questionne.",
+ "captions": [
+  [
+   0.0,
+   1.55,
+   "Alors naturellement, le premier"
+  ],
+  [
+   1.6,
+   2.69,
+   "réflexe c'est d'aller voir"
+  ],
+  [
+   2.74,
+   3.73,
+   "le code, voir ce"
+  ],
+  [
+   3.78,
+   4.61,
+   "qui se passe, la"
+  ],
+  [
+   4.66,
+   5.95,
+   "bibliothèque suspecte est un"
+  ],
+  [
+   6.0,
+   7.17,
+   "projet open source donc"
+  ],
+  [
+   7.22,
+   8.05,
+   "on peut tout voir"
+  ],
+  [
+   8.1,
+   9.21,
+   "sur GitHub."
+  ],
+  [
+   9.26,
+   9.97,
+   "Et si tu regardes"
+  ],
+  [
+   10.02,
+   10.97,
+   "ce qui se passe,"
+  ],
+  [
+   11.02,
+   12.59,
+   "tu verras, rien de"
+  ],
+  [
+   12.64,
+   14.33,
+   "*suspect.* A priori, le"
+  ],
+  [
+   14.38,
+   15.31,
+   "code est *nickel.*"
+  ],
+  [
+   15.36,
+   15.96,
+   "Mais est -ce que"
+  ],
+  [
+   15.86,
+   17.35,
+   "les distributions Linux récupèrent"
+  ],
+  [
+   17.4,
+   18.97,
+   "pour fabriquer cette bibliothèque?"
+  ],
+  [
+   19.02,
+   19.62,
+   "Ce n'est pas le"
+  ],
+  [
+   19.62,
+   20.85,
+   "code de GitHub, c'est"
+  ],
+  [
+   20.9,
+   22.01,
+   "son *archive.*"
+  ],
+  [
+   22.06,
+   23.47,
+   "Normalement, l'archive et le"
+  ],
+  [
+   23.52,
+   24.67,
+   "code GitHub devraient être"
+  ],
+  [
+   24.72,
+   26.45,
+   "équivalents. Mais cette fois,"
+  ],
+  [
+   26.5,
+   27.55,
+   "l'archive avait des lignes"
+  ],
+  [
+   27.6,
+   28.31,
+   "de plus que le"
+  ],
+  [
+   28.36,
+   29.39,
+   "code GitHub, à la"
+  ],
+  [
+   29.44,
+   31.09,
+   "ligne 63 d'un fichier"
+  ],
+  [
+   31.14,
+   32.39,
+   "permettant de faire de"
+  ],
+  [
+   32.44,
+   34.71,
+   "la *configuration* de compilation."
+  ],
+  [
+   34.76,
+   35.47,
+   "Dans un fichier donc"
+  ],
+  [
+   35.52,
+   37.01,
+   "qui est long, ennuyeux"
+  ],
+  [
+   37.06,
+   37.66,
+   "que tout le monde"
+  ],
+  [
+   37.66,
+   38.81,
+   "recopie et que personne"
+  ],
+  [
+   38.86,
+   39.99,
+   "ne relie, bref c'est"
+  ],
+  [
+   40.04,
+   41.69,
+   "l'endroit parfait pour cacher"
+  ],
+  [
+   41.74,
+   42.63,
+   "une petite ligne de"
+  ],
+  [
+   42.68,
+   43.53,
+   "code qui va se"
+  ],
+  [
+   43.58,
+   45.23,
+   "charger d'aller chercher un"
+  ],
+  [
+   45.28,
+   47.15,
+   "fichier élisible, un fichier"
+  ],
+  [
+   47.2,
+   48.63,
+   "*corrompu* qui se trouve"
+  ],
+  [
+   48.68,
+   49.37,
+   "dans la partie qui"
+  ],
+  [
+   49.42,
+   50.73,
+   "teste le code de"
+  ],
+  [
+   50.78,
+   52.71,
+   "compression de la bibliothèque."
+  ],
+  [
+   52.76,
+   53.69,
+   "Et c'est là que"
+  ],
+  [
+   53.74,
+   54.61,
+   "c'est *malin.*"
+  ],
+  [
+   54.66,
+   55.83,
+   "Un fichier *corrompu* et"
+  ],
+  [
+   55.88,
+   57.47,
+   "*illisible* dans des tests,"
+  ],
+  [
+   57.52,
+   58.12,
+   "c'est *attendu.*"
+  ],
+  [
+   58.16,
+   58.76,
+   "On"
+  ]
+ ],
+ "end_style": "E"
+}
