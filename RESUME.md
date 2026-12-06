@@ -48,3 +48,6 @@
 - Lundi 07/12 : inclure le relevé d'activité des abonnés (plateau 12h-22h, pics 15h-20h ; ne rien changer avant 2 semaines et 6 clips par créneau).
 ## Si échec
 - Ne jamais publier un contenu à moitié fini ; alerts si gros blocage, sinon notes.
+
+## Règles croissance (06/12 soir)
+- Seulement clash/débat/révélation/info à chaud/anecdote avec chute (3 clips/jour restent obligatoires). Actu des créateurs du jour d'abord (a_chaud). Accroche = enjeu mais vraie phrase prononcée, sans prise de position. Un seul clip politique/jour max, hashtags neutres. 61 s denses. Suite seulement si sujet neuf. Test « Partie 2 » sur 6 clips. Clip > 20 000 vues : 2-3 autres moments du même live sous 48 h. Bilan DIMANCHE dans les analyses du HUB (abonnés, 3 meilleurs clips). Détail : RUNBOOK « RÈGLES CROISSANCE ».
