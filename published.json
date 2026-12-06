@@ -450,5 +450,24 @@
   ],
   "format": "actu",
   "force": "fort"
+ },
+ {
+  "date": "2026-12-06",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : GTA VI génère 3,8 milliards de dollars le jour de sa sortie",
+  "source": "YouTube 7xSfbX3nbJQ (Release sources) 60,5-134,2 s",
+  "file": "clips/2026-12-06/tellr_hugo_gta6.mp4",
+  "slot": "21:30",
+  "zernio_post": null,
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#TwitchFrance",
+   "#ReactionActu",
+   "#JeuVideo",
+   "#GTA6"
+  ],
+  "format": "actu",
+  "force": "moyen"
  }
 ]
