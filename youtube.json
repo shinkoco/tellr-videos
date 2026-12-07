@@ -304,5 +304,32 @@
   "description": "Décryptage : la France est-elle en récession ? L'explication en une minute, d'après l'Insee.\n🎥 HugoDécrypte sur YouTube\nTELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite.\n#TELLR #Insee #Economie",
   "file": "clips/2026-12-06/tellr_hugo_recession.mp4",
   "youtube": "programmé 2026-12-06T19:00"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "12:30",
+  "streamer": "Samuel Étienne",
+  "title": "Réaction : Teddy Riner candidat à la présidentielle, Samuel Étienne réagit",
+  "description": "voir Zernio 6b16428944be10405c42fe75",
+  "file": "clips/2026-12-07/tellr_sam_riner.mp4",
+  "youtube": "programmé 2026-12-07T12:35"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "18:30",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : GTA VI, le plus grand lancement de l'histoire de PlayStation",
+  "description": "voir Zernio 6b16428a3992574b1c890290",
+  "file": "clips/2026-12-07/tellr_hugo_ps5.mp4",
+  "youtube": "programmé 2026-12-07T19:00"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "21:30",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : le mode en ligne de GTA VI attendu en 2027, selon Bloomberg",
+  "description": "voir Zernio 6b16428a24df1a2e7037ece5",
+  "file": "clips/2026-12-07/tellr_hugo_online.mp4",
+  "youtube": "programmé 2026-12-07T21:35"
  }
 ]

@@ -1,67 +1,73 @@
 {
- "updated": "2026-12-06T05:25:32Z",
+ "updated": "2026-12-07",
  "date_label": "Dimanche 6 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "TELLR",
   "headline": [
    "TELLR,",
-   "2 clips programmés."
+   "3 clips programmés."
   ],
-  "summary": "Récit tech overfl0w (faille XZ) à 12:30, HugoDécrypte sur la récession à 18:30. YouTube : 3 Shorts (12:35, 15:00, 19:00). Publication automatique.",
+  "summary": "Samuel Étienne (réaction à la candidature de Teddy Riner) à 12:30, HugoDécrypte sur GTA VI à 18:30 (record PlayStation) et à 21:30 (mode en ligne). YouTube : 3 Shorts (12:35, 19:00, 21:35). Publication automatique.",
   "today": [
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "overfl0w · la faille XZ révélée par 0,5 s",
+    "title": "Samuel Étienne · Teddy Riner candidat à la présidentielle",
     "status": "programmé"
    },
    {
     "time": "12:35",
     "platform": "YouTube",
-    "title": "overfl0w · la faille XZ révélée par 0,5 s",
-    "status": "programmé"
-   },
-   {
-    "time": "15:00",
-    "platform": "YouTube",
-    "title": "BruceGrannec · Kolo Muani expulsé à Côme",
+    "title": "Samuel Étienne · Teddy Riner candidat à la présidentielle",
     "status": "programmé"
    },
    {
     "time": "18:30",
     "platform": "TikTok",
-    "title": "HugoDécrypte · la France en récession",
+    "title": "HugoDécrypte · GTA VI, plus grand lancement de PlayStation",
     "status": "programmé"
    },
    {
     "time": "19:00",
     "platform": "YouTube",
-    "title": "HugoDécrypte · la France en récession",
+    "title": "HugoDécrypte · GTA VI, plus grand lancement de PlayStation",
+    "status": "programmé"
+   },
+   {
+    "time": "21:30",
+    "platform": "TikTok",
+    "title": "HugoDécrypte · le mode en ligne de GTA VI",
+    "status": "programmé"
+   },
+   {
+    "time": "21:35",
+    "platform": "YouTube",
+    "title": "HugoDécrypte · le mode en ligne de GTA VI",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
     "day": "Demain",
-    "text": "2 à 3 clips TikTok (12:30, 18:30, 21:30) selon les moments forts · jusqu'à 4 Shorts YouTube"
+    "text": "3 clips TikTok (12:30, 18:30, 21:30) · 3 Shorts YouTube ; priorité à l'actu des créateurs du jour"
    }
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
-   "followers": 1185,
+   "followers": 1181,
    "goal": 1000,
-   "followers_delta": 67,
-   "followers_note": "1 185 au relevé du 05/12, contre 1 118 le 28/11.",
-   "views_7d": 341382,
-   "views_prev_7d": 18282,
-   "avg_views": 12066,
+   "followers_delta": 56,
+   "followers_note": "1 181 au relevé du 06/12, contre 1 125 le 30/11 : +56 sur la semaine, mais -4 entre le 05 et le 06/12.",
+   "views_7d": 197049,
+   "views_prev_7d": 181357,
+   "avg_views": 4505,
    "avg_watch": 14.1,
-   "avg_note": "30 vidéos (25/11 au 04/12) ; Sardoche pèse l'essentiel. La période précédente commence au 25/11.",
+   "avg_note": "Vues reçues du 01 au 07/12 contre 24 au 30/11 (le clip Sardoche pèse l'essentiel de la période précédente). Moyenne par clip du 30/11 au 06/12 ; médiane autour de 800.",
    "yt_views_7d": 73116,
    "yt_views_prev_7d": 0,
    "yt_avg_views": 3701,
-   "yt_note": "YouTube : 9 abonnés au 05/12, 21 Shorts, 72 527 vues au total (chaîne)."
+   "yt_note": "YouTube : 10 abonnés au 06/12, 25 Shorts, 85 846 vues au total (chaîne), aucune erreur de limite."
   },
   "insights": {
    "groups_title": "Par streamer",
@@ -196,60 +202,77 @@
     }
    ],
    "takeaways": [
-    "Garder les récits et anecdotes : ZeratoR sur World of Warcraft atteint 56 883 vues sur TikTok et 58 085 sur YouTube ; Joueur du Grenier 6 703 sur TikTok.",
-    "Actu hors gaming contre gaming en réaction : un seul gros succès de chaque côté (Sardoche, ZeratoR) ; garder le mélange, pas de verdict.",
-    "Tester d'autres débats précis : les derniers (énergie, OM, économie) restent sous 1 000 vues sur TikTok.",
-    "Garder 12:30, 18:30 et 21:30 sans changement."
+    "Les 2 clips qui font presque toutes les vues sont des récits ou anecdotes avec chute (ZeratoR, Joueur du Grenier) : en priorité.",
+    "Les extraits HugoDécrypte et overfl0w du 06/12 restent sous 800 vues : les décryptages sans personnage ni tension ne décollent pas ; tester les débats et réactions de créateurs.",
+    "Abonnés : 1 181 au 06/12, en baisse de 4 sur la journée : publier 3 par jour sans baisser la qualité.",
+    "Garder 12:30, 18:30 et 21:30 sans changement (échantillon trop petit)."
    ],
    "top": [
     {
-     "title": "Sardoche · Débat avec BadMulch : les livres d'économie",
-     "views": 251676,
-     "detail": "12729 likes · 828 partages · 30,9 s regardées"
+     "title": "ZeratoR · AlphaCast découvre World of Warcraft",
+     "views": 57947,
+     "detail": "2072 likes · 288 partages · 33,7 s regardées · 13 abonnés"
     },
     {
-     "title": "ZeratoR · ZeratoR : AlphaCast découvre World of Warcraft",
-     "views": 56883,
-     "detail": "2041 likes · 282 partages · 33,7 s regardées"
+     "title": "Joueur du Grenier · la blague du 30-11",
+     "views": 11000,
+     "detail": "153 likes · 4 partages · 23,5 s regardées · 3 abonnés"
     },
     {
-     "title": "ZeratoR · Le drama BONK en qualifications VALORANT",
-     "views": 10103,
-     "detail": "104 likes · 6 partages · 24,9 s regardées"
+     "title": "Domingo · point sur ses projets",
+     "views": 5606,
+     "detail": "32 likes · 14,5 s regardées · 2 abonnés"
     }
    ]
   },
   "trend": {
    "labels": [
-    "29/11",
-    "30/11",
     "01/12",
     "02/12",
     "03/12",
     "04/12",
-    "05/12"
+    "05/12",
+    "06/12",
+    "07/12"
    ],
    "series": {
     "TikTok": [
-     3209,
-     154400,
      61190,
      40739,
      48251,
      28127,
-     2702
+     10992,
+     6800,
+     950
     ]
    }
   },
   "notes": [
-   "Clips du jour : 2 seulement (2 de format fort : un récit tech et une actu). Pas de 3e clip : aucun autre moment fort assez net, pas de clip faible pour remplir.",
-   "Les deux clips viennent de la Release « sources » (overfl0w, HugoDécrypte) ; sources Twitch du jour dominées par du gameplay ou des extraits sans contexte. Sources reçues : 4 ; utilisées : 2 (overfl0w, HugoDécrypte) ; en attente : 2 (HugoDécrypte GTA VI, Samuel Étienne sur la candidature de Teddy Riner, écartée car sujet politique).",
-   "Sujets sensibles : HugoDécrypte (récession, citation de l'Insee du 27/11 vérifiée par recherche web) ; hashtags neutres. Aucune image ou logo gênant repéré. Un bandeau de texte de la source apparaît brièvement dans le clip Hugo.",
-   "YouTube : 3 Shorts programmés (dont BruceGrannec du 01/12 encore à envoyer). 22 Shorts sans erreur ; maintien de la cadence.",
-   "Réponses : 0 TikTok, 0 YouTube (aucun commentaire sûr et non traité ; les fils du Short ZeratoR sont des débats).",
-   "Cadence : forts_trouves = 2 le 06/12 (publiés 2). Décision du 09/12 inchangée."
+   "Clips du jour : 3 (aucun de format fort net : Twitch du matin quasi vide, 3 clips « moyens » pour tenir la règle des 3). Samuel Étienne (réaction à la candidature de Teddy Riner, 9/11 : pas à chaud), HugoDécrypte GTA VI (record PlayStation, mode en ligne). Moments forts trouvés : 0. A chaud : 0.",
+   "Sujet politique du jour : 1 seul (Teddy Riner). Contexte vérifié par recherche web (annonce du 9 novembre, plusieurs médias) ; hashtags neutres. Quelques mots du sous-titrage supprimés car la transcription était douteuse (noms propres) ; mot grossier non sous-titré. Logo Twitch visible brièvement dans le clip Samuel Étienne.",
+   "Sources YouTube : reçues 2 (Samuel Étienne, HugoDécrypte), utilisées 3 clips, 2 épuisées ; 2 nouvelles en attente (Samuel Étienne GTA VI, Clément Viktorovitch sur Teddy Riner).",
+   "YouTube : 3 Shorts programmés, aucune erreur de limite sur les derniers jours.",
+   "Réponses : 0 TikTok, 0 YouTube (aucun commentaire sûr à traiter).",
+   "Cadence : forts_trouves = 0 le 07/12 (publiés 3). Décision du 09/12 inchangée : il faudra ≥ 4 forts les 06, 07 et 08/12, donc très probablement rester à 3."
   ],
   "analyses": [
+   {
+    "date": "2026-12-07",
+    "title": "Bilan de la semaine : audience concentrée sur 2 clips, abonnés +56",
+    "tag": "Bilan",
+    "summary": "Du 30/11 au 06/12, TikTok gagne 56 abonnés (1 125 à 1 181) mais en perd 4 le 06/12 ; 2 clips (ZeratoR, Joueur du Grenier) font l'essentiel des vues.",
+    "points": [
+     "Vues TikTok reçues : 197 049 du 01 au 07/12 contre 181 357 du 24 au 30/11 ; baisse nette depuis le 04/12 (6 800 le 06/12).",
+     "3 meilleurs clips de la semaine : ZeratoR WoW 57 947 vues (13 abonnés, 6,2 % vus en entier), Joueur du Grenier 11 000 vues (3 abonnés, 5,1 %), Domingo 5 606 vues (2 abonnés).",
+     "YouTube : 10 abonnés, 25 Shorts, 85 846 vues au total chaîne, aucune erreur de limite.",
+     "A chaud contre évergreen : pas encore de données (le suivi « a_chaud » ne démarre que le 06/12) ; test « Partie 2 » pas commencé (0 clip sur 6). Format et hashtags : moins de 6 clips par groupe, aucune conclusion."
+    ],
+    "decisions": [
+     "Garder : récits et anecdotes avec chute ; chercher chaque matin l'actu des créateurs du jour.",
+     "Tester : réactions et débats de créateurs plutôt que décryptages d'actu froide.",
+     "Ne rien changer aux créneaux."
+    ]
+   },
    {
     "date": "2026-12-04",
     "title": "Le récit World of Warcraft de ZeratoR perce sur les deux plateformes",
@@ -896,13 +919,13 @@
     "title": "Débat : solaire ou nucléaire, Sardoche et BadMulch",
     "duration": 61,
     "type": "vidéo",
-    "views": 929,
+    "views": 930,
     "likes": 8,
     "comments": 0,
     "shares": 2,
     "saves": 2,
-    "watch": 18.8,
-    "completion": 0.0411
+    "watch": 18.7,
+    "completion": 0.041
    },
    {
     "date": "2026-12-03T20:35:04Z",
@@ -966,7 +989,7 @@
     "title": "Débat foot : l'OM peut-il viser la Ligue des champions ?",
     "duration": 62,
     "type": "vidéo",
-    "views": 712,
+    "views": 714,
     "likes": 6,
     "comments": 0,
     "shares": 1,
@@ -1022,13 +1045,13 @@
     "title": "Réaction au classement Twitch FR 2026 : Domingo passe de la 14e à la 6e place.",
     "duration": 63,
     "type": "vidéo",
-    "views": 1263,
-    "likes": 14,
+    "views": 4306,
+    "likes": 25,
     "comments": 0,
     "shares": 1,
-    "saves": 0,
-    "watch": 14.8,
-    "completion": 0.0114
+    "saves": 1,
+    "watch": 17.9,
+    "completion": 0.0158
    },
    {
     "date": "2026-12-05T17:31:10Z",
@@ -1036,13 +1059,13 @@
     "title": "Coulisses de live : comment Étoiles a annoncé son direct dans le tourbus d'Orelsan.",
     "duration": 72,
     "type": "vidéo",
-    "views": 694,
-    "likes": 2,
+    "views": 716,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 13.2,
-    "completion": 0.0121
+    "completion": 0.0117
    },
    {
     "date": "2026-12-05T11:30:44Z",
@@ -1050,13 +1073,363 @@
     "title": "Extrait de live : Kameto arrive avec de nouvelles lunettes et son chat s'amuse.",
     "duration": 61,
     "type": "vidéo",
-    "views": 745,
+    "views": 747,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 6.2,
+    "watch": 6.1,
     "completion": 0.0063
+   },
+   {
+    "date": "2026-12-06T20:30:55Z",
+    "platform": "TikTok",
+    "title": "Décryptage : GTA VI a généré 3,8 milliards de dollars le jour de sa sortie 🎮",
+    "duration": 77,
+    "type": "vidéo",
+    "views": 711,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 9.9,
+    "completion": 0.016
+   },
+   {
+    "date": "2026-12-06T17:30:56Z",
+    "platform": "TikTok",
+    "title": "Décryptage : la France est-elle en récession ? L'explication en une minute, d'après l'Insee 📉",
+    "duration": 74,
+    "type": "vidéo",
+    "views": 671,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 8.0,
+    "completion": 0.0098
+   },
+   {
+    "date": "2026-12-06T11:31:19Z",
+    "platform": "TikTok",
+    "title": "Récit tech : comment 0,5 seconde de trop a révélé une porte dérobée cachée dans Linux 🔍",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 675,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 8.8,
+    "completion": 0.0151
+   },
+   {
+    "date": "2026-12-04T20:31:11Z",
+    "platform": "TikTok",
+    "title": "Débat : « bon sens » ou théorie économique ? Sardoche et BadMulch en live.",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 915,
+    "likes": 10,
+    "comments": 1,
+    "shares": 0,
+    "saves": 1,
+    "watch": 15.2,
+    "completion": 0.0174
+   },
+   {
+    "date": "2026-12-04T11:31:21Z",
+    "platform": "TikTok",
+    "title": "Anecdote de live : Joueur du Grenier explique d'où vient la blague du « 30-11 ».",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 11000,
+    "likes": 153,
+    "comments": 7,
+    "shares": 4,
+    "saves": 27,
+    "watch": 23.5,
+    "completion": 0.0505
+   },
+   {
+    "date": "2026-12-03T17:31:49Z",
+    "platform": "TikTok",
+    "title": "Extrait de live : Michou ouvre des boosters Pokémon et tombe sur deux reprints.",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 734,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 5.1,
+    "completion": 0.0026
+   },
+   {
+    "date": "2026-12-03T11:31:13Z",
+    "platform": "TikTok",
+    "title": "Coulisses de la revue de presse : Samuel Étienne explique pourquoi il ne la rate pas.",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 760,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 8.5,
+    "completion": 0.0138
+   },
+   {
+    "date": "2026-12-02T20:31:03Z",
+    "platform": "TikTok",
+    "title": "Réaction à l'actu : la présidente de l'Assemblée reprend le gouvernement, en plein débat sur les essais nucléaires.",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 808,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 10.5,
+    "completion": 0.0142
+   },
+   {
+    "date": "2026-12-02T17:31:13Z",
+    "platform": "TikTok",
+    "title": "Anecdote de live : ZeratoR raconte comment AlphaCast s'est plongé dans World of Warcraft.",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 57947,
+    "likes": 2072,
+    "comments": 10,
+    "shares": 288,
+    "saves": 132,
+    "watch": 33.7,
+    "completion": 0.062
+   },
+   {
+    "date": "2026-12-02T11:31:08Z",
+    "platform": "TikTok",
+    "title": "Extrait de live : Domingo fait le point sur ses projets et son envie de streamer.",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 5606,
+    "likes": 32,
+    "comments": 0,
+    "shares": 1,
+    "saves": 2,
+    "watch": 14.5,
+    "completion": 0.0171
+   },
+   {
+    "date": "2026-12-01T20:31:06Z",
+    "platform": "TikTok",
+    "title": "Extrait de live : Kameto prévient son chat avant son retour au NRP en 2027.",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 1238,
+    "likes": 18,
+    "comments": 0,
+    "shares": 1,
+    "saves": 2,
+    "watch": 13.1,
+    "completion": 0.0201
+   },
+   {
+    "date": "2026-12-01T17:31:36Z",
+    "platform": "TikTok",
+    "title": "Débat foot : Kolo Muani expulsé contre Côme, quelle sanction ? On en parle chez BruceGrannec.",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 744,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 4.6,
+    "completion": 0.0065
+   },
+   {
+    "date": "2026-12-01T11:31:31Z",
+    "platform": "TikTok",
+    "title": "Réaction rugby : le XV de France gagne à 13 contre 15, Rivenzi n'en revient pas.",
+    "duration": 74,
+    "type": "vidéo",
+    "views": 1208,
+    "likes": 39,
+    "comments": 0,
+    "shares": 3,
+    "saves": 1,
+    "watch": 13.6,
+    "completion": 0.0118
+   },
+   {
+    "date": "2026-11-30T20:30:58Z",
+    "platform": "TikTok",
+    "title": "À l'Assemblée, la ministre de la Culture répond sur l'Arcom : Jean Massiet réagit en direct.",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 2453,
+    "likes": 43,
+    "comments": 0,
+    "shares": 1,
+    "saves": 8,
+    "watch": 18.8,
+    "completion": 0.0368
+   },
+   {
+    "date": "2026-11-30T17:31:11Z",
+    "platform": "TikTok",
+    "title": "En pleine partie, Anyme glisse et se retrouve en grand écart sans le vouloir.",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 770,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 3.3,
+    "completion": 0
+   },
+   {
+    "date": "2026-11-30T11:30:49Z",
+    "platform": "TikTok",
+    "title": "Depuis la Floride, JLTomy voit décoller en vrai une fusée Falcon 9… et le son arrive après.",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 957,
+    "likes": 11,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "watch": 8.1,
+    "completion": 0.006
+   },
+   {
+    "date": "2026-11-29T20:31:07Z",
+    "platform": "TikTok",
+    "title": "Débat en live entre Sardoche et BadMulch sur le programme de Mélenchon : la discussion bascule sur les livres d'économie.",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 254522,
+    "likes": 12879,
+    "comments": 288,
+    "shares": 835,
+    "saves": 1400,
+    "watch": 30.9,
+    "completion": 0.0938
+   },
+   {
+    "date": "2026-11-29T17:31:10Z",
+    "platform": "TikTok",
+    "title": "Michou ouvre des boosters Pokémon en live… et tout explose quand Dracaufeu sort.",
+    "duration": 65,
+    "type": "vidéo",
+    "views": 864,
+    "likes": 10,
+    "comments": 1,
+    "shares": 1,
+    "saves": 0,
+    "watch": 11.6,
+    "completion": 0.0098
+   },
+   {
+    "date": "2026-11-29T11:31:27Z",
+    "platform": "TikTok",
+    "title": "En revoyant un show de catch en live, le récit de la cascade qui faisait le plus peur.",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 791,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "watch": 8.5,
+    "completion": 0.0084
+   },
+   {
+    "date": "2026-11-28T20:31:09Z",
+    "platform": "TikTok",
+    "title": "Après PSG-Roma (2-2), le débrief en direct insiste sur la différence faite par l'entrée de Dembélé ⚽",
+    "duration": 61,
+    "type": "vidéo",
+    "views": 849,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "watch": 5.0,
+    "completion": 0.0033
+   },
+   {
+    "date": "2026-11-28T17:31:03Z",
+    "platform": "TikTok",
+    "title": "La gamelle connectée de LittleBigWhale filme les chats qui viennent manger, et les images valent le détour 🐱",
+    "duration": 62,
+    "type": "vidéo",
+    "views": 776,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "watch": 6.2,
+    "completion": 0.0047
+   },
+   {
+    "date": "2026-11-28T11:31:29Z",
+    "platform": "TikTok",
+    "title": "En plein live à New York, LeFrenchie s'interrompt : il assure avoir reconnu Willem Dafoe dans la rue 👀",
+    "duration": 63,
+    "type": "vidéo",
+    "views": 748,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.3,
+    "completion": 0.0124
+   },
+   {
+    "date": "2026-11-27T20:31:23Z",
+    "platform": "TikTok",
+    "title": "Après leurs 25 heures de live, retour sur ce que change un animateur comme PA 🎙️",
+    "duration": 73,
+    "type": "vidéo",
+    "views": 7021,
+    "likes": 158,
+    "comments": 0,
+    "shares": 3,
+    "saves": 5,
+    "watch": 25.2,
+    "completion": 0.029
+   },
+   {
+    "date": "2026-11-27T17:31:24Z",
+    "platform": "TikTok",
+    "title": "Présidentielle 2027 : Jean Massiet raconte comment il a découvert les règles de l'Arcom pour les créateurs et explique pourquoi il ne les respectera pas 🗳️",
+    "duration": 72,
+    "type": "vidéo",
+    "views": 3685,
+    "likes": 116,
+    "comments": 0,
+    "shares": 2,
+    "saves": 6,
+    "watch": 24.6,
+    "completion": 0.0374
+   },
+   {
+    "date": "2026-11-27T11:32:11Z",
+    "platform": "TikTok",
+    "title": "Joueur du Grenier cherche comment désactiver une alerte en plein live, et le réglage se cache bien 😅",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 252,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "watch": 12.0,
+    "completion": 0.0314
    }
   ],
   "followers_history": {
@@ -1104,6 +1477,10 @@
     [
      "2026-12-05",
      1185
+    ],
+    [
+     "2026-12-06",
+     1181
     ]
    ]
   },

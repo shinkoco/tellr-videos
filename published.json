@@ -469,5 +469,65 @@
   ],
   "format": "actu",
   "force": "moyen"
+ },
+ {
+  "date": "2026-12-07",
+  "streamer": "Samuel Étienne",
+  "title": "Réaction : Teddy Riner candidat à la présidentielle, Samuel Étienne réagit",
+  "source": "YouTube a5yZvep8aPU (Release sources) 44,5-112,3 s",
+  "file": "clips/2026-12-07/tellr_sam_riner.mp4",
+  "slot": "12:30",
+  "zernio_post": "6b1642783992574b1c89023a",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#ExtraitDeLive",
+   "#Societe",
+   "#Politique",
+   "#TeddyRiner"
+  ],
+  "format": "actu",
+  "force": "moyen",
+  "a_chaud": false
+ },
+ {
+  "date": "2026-12-07",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : GTA VI, le plus grand lancement de l'histoire de PlayStation",
+  "source": "YouTube 7xSfbX3nbJQ (Release sources) 150,8-216,2 s",
+  "file": "clips/2026-12-07/tellr_hugo_ps5.mp4",
+  "slot": "18:30",
+  "zernio_post": "6b1642793992574b1c89023f",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#CultureInternet",
+   "#Actualite",
+   "#PlayStation",
+   "#GTA6"
+  ],
+  "format": "info",
+  "force": "moyen",
+  "a_chaud": false
+ },
+ {
+  "date": "2026-12-07",
+  "streamer": "HugoDécrypte",
+  "title": "Décryptage : le mode en ligne de GTA VI attendu en 2027, selon Bloomberg",
+  "source": "YouTube 7xSfbX3nbJQ (Release sources) 216,2-285,5 s",
+  "file": "clips/2026-12-07/tellr_hugo_online.mp4",
+  "slot": "21:30",
+  "zernio_post": "6b16427944be10405c42fe36",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#ExtraitDeLive",
+   "#Decryptage",
+   "#JeuxVideo",
+   "#GTA6"
+  ],
+  "format": "actu",
+  "force": "moyen",
+  "a_chaud": false
  }
 ]
