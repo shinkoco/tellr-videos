@@ -54,3 +54,6 @@
 
 ## Rotation des heures (07/12, dès le 08/12)
 - Fini 12:30/18:30/21:30 : 1 clip par fenêtre A 11:00-13:30, B 15:30-18:30, C 20:00-22:45, heure aléatoire, minute non ronde, ≠ veille/avant-veille (45 min), 2 h d'écart, 1 jour/4 une fenêtre test (cadence.json « rotation »). Noter « heure » dans published.json, journal dans cadence.json. Shorts YouTube = heure TikTok +5 à 40 min. Analyse par plage d'heures le lundi (6 clips mini).
+
+## Diversité des créateurs (07/12)
+- Max 1 clip/créateur/jour et 2 sur 7 jours (hors hit > 20 000 vues) ; jamais 2 clips du jour d'une même vidéo ; pas le même créateur sur 2 créneaux d'affilée. Piocher aussi sur YouTube (recherche yt-dlp) et Twitch chez d'AUTRES créateurs ; todo.txt : 4 créateurs différents par lot, 2 lignes max du même.

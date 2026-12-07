@@ -214,3 +214,9 @@ Mathieu se demandait s'il fallait publier 6 à 8 fois par jour. Réponse retenue
 - Enregistre dans published.json « heure » (HH:MM Paris) pour chaque clip, et ajoute {date, heures:[...]} à `rotation.journal_heures` de cadence.json.
 - ANALYSE : le bilan du lundi compare les vues et abonnés par plage d'heures (matin, midi, après-midi, soir, tard) ; ne conclure qu'à partir de 6 clips par plage ; on garde les plages au-dessus de 130 % de la moyenne, et on les tire plus souvent (mais on continue à varier).
 - Posts déjà programmés avant le 08/12 : on n'y touche pas.
+
+## DIVERSITÉ DES CRÉATEURS (décidée par Mathieu le 07/12/2026 — fait foi)
+- Constat : 4 clips HugoDécrypte sur les 15 derniers, dont 3 à la suite (06/12 soir, 07/12 soir x2 tirés de la MÊME vidéo). Trop répétitif pour le public et pour TikTok.
+- RÈGLES : (1) 1 clip par créateur et par jour au maximum ; (2) 2 clips par créateur sur 7 jours glissants au maximum (hors hit > 20 000 vues, règle 8 des RÈGLES CROISSANCE) ; (3) jamais deux clips du jour issus de la même vidéo source ; (4) jamais le même créateur dans deux créneaux consécutifs ; (5) 1 extrait par vidéo source de la Release et par jour.
+- ON A LE DROIT DE PIOCHER SUR YOUTUBE (et sur Twitch) : élargis toujours à d'AUTRES créateurs avant de reprendre le même. Les sources YouTube viennent de la Release « sources » ET de la recherche sans téléchargement (yt-dlp --flat-playlist) pour remplir sources/todo.txt avec des créateurs VARIÉS : au moins 4 créateurs différents par lot, jamais plus de 2 lignes du même créateur en attente.
+- Contrôle avant montage : lis les 7 derniers jours de published.json (champ streamer) ; un créateur qui a déjà atteint le plafond est écarté. Écris dans `notes` du HUB le nombre de créateurs distincts du jour.
