@@ -1,10 +1,5 @@
 {
  "par_jour": 3,
- "creneaux": [
-  "12:30",
-  "18:30",
-  "21:30"
- ],
  "creneau_4": "15:30",
  "debut_test": "2026-12-06",
  "decision": "2026-12-09",
@@ -21,5 +16,32 @@
    "publies": 3,
    "note": "aucun moment fort net (Twitch du matin vide, sources YouTube en réserve) ; 3 clips moyens pour tenir la règle des 3"
   }
- ]
+ ],
+ "creneaux_ancien": [
+  "12:30",
+  "18:30",
+  "21:30"
+ ],
+ "rotation": {
+  "depuis": "2026-12-08",
+  "fenetres": {
+   "A": "11:00-13:30",
+   "B": "15:30-18:30",
+   "C": "20:00-22:45"
+  },
+  "fenetres_test": [
+   "08:00-10:00",
+   "14:00-15:30",
+   "22:45-23:30"
+  ],
+  "regles": [
+   "3 clips par jour : un par fenêtre A, B, C ; heure précise tirée au hasard dans la fenêtre, minute NON ronde (pas de :00 :15 :30 :45)",
+   "jamais la même heure (à 45 min près) que la veille ni que l'avant-veille pour une même fenêtre",
+   "au moins 2 h entre deux clips du jour",
+   "1 jour sur 4, remplacer une fenêtre par une fenêtre_test pour tester d'autres moments",
+   "4e clip éventuel (09/12) : heure libre entre 14:00 et 17:00 en respectant l'écart de 2 h",
+   "noter dans published.json 'heure' (HH:MM Paris) de chaque clip et tenir le journal ci-dessous"
+  ],
+  "journal_heures": []
+ }
 }

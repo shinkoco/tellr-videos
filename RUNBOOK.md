@@ -203,3 +203,14 @@ Mathieu se demandait s'il fallait publier 6 à 8 fois par jour. Réponse retenue
 - 7. « PARTIE 2 » : TEST sur 6 clips seulement (clips à fort enjeu coupés en 2 épisodes, fin « Partie 2 sur mon compte »), mesurer abonnés gagnés par clip contre la moyenne, conclure à 6 clips, pas avant.
 - 8. HIT : si un clip dépasse 20 000 vues, extrait dans les 48 h 2 ou 3 autres moments du même live (sans recouvrement, sujets différents) et monte-les à la place des moins forts du jour ; note-le dans `notes`.
 - 9. BILAN DU DIMANCHE (analyses du HUB, en plus du bilan du lundi) : abonnés gagnés sur la semaine, les 3 meilleurs clips (vues, abonnés gagnés « follows » via analytics_get_analytics, visionnage complet), abonnés par clip a_chaud contre évergreen, résultat du test « Partie 2 » ; jamais de chiffre inventé.
+
+## ROTATION DES HEURES DE PUBLICATION (décidée par Mathieu le 07/12/2026 — fait foi, remplace les heures fixes 12:30 / 18:30 / 21:30 À PARTIR DU 08/12)
+- Pourquoi : montrer que la chaîne n'est pas un robot (pas toujours la même heure) et tester plein d'heures différentes pour toucher plus de monde.
+- Cadence.json (clé `rotation`) donne 3 FENÊTRES : A 11:00-13:30, B 15:30-18:30, C 20:00-22:45 (Paris). Chaque jour : 1 clip par fenêtre, heure précise TIRÉE AU HASARD dans la fenêtre, minute NON ronde (jamais :00, :15, :30, :45).
+- Jamais la même heure (à 45 min près) que la veille ni l'avant-veille pour une même fenêtre ; au moins 2 h entre deux clips du jour.
+- 1 jour sur 4, remplace une fenêtre par une `fenetres_test` (08:00-10:00, 14:00-15:30, 22:45-23:30) pour tester des moments inhabituels.
+- 4e clip (si décidé le 09/12) : heure libre entre 14:00 et 17:00, même écart de 2 h. Les 3 clips par jour restent obligatoires.
+- Les Shorts YouTube suivent : heure du clip TikTok + 5 à 40 min (jamais la même heure qu'hier non plus), toujours dans la limite de 24 h glissantes déjà décrite.
+- Enregistre dans published.json « heure » (HH:MM Paris) pour chaque clip, et ajoute {date, heures:[...]} à `rotation.journal_heures` de cadence.json.
+- ANALYSE : le bilan du lundi compare les vues et abonnés par plage d'heures (matin, midi, après-midi, soir, tard) ; ne conclure qu'à partir de 6 clips par plage ; on garde les plages au-dessus de 130 % de la moyenne, et on les tire plus souvent (mais on continue à varier).
+- Posts déjà programmés avant le 08/12 : on n'y touche pas.
