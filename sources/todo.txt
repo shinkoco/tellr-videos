@@ -4,5 +4,14 @@
 # Préférer un EXTRAIT (début et fin en secondes, 10 min maximum, d'après les chapitres) : la Release est publique.
 # « auto | auto » (vidéo entière, 25 min max) seulement sans chapitres et pour une vidéo de 15 min maximum.
 # 10 lignes en attente au maximum. Twitch reste la source principale.
-CcUfQr56zbE | https://www.youtube.com/watch?v=CcUfQr56zbE | 0 | 600
-K-cWixjW6F4 | https://www.youtube.com/watch?v=K-cWixjW6F4 | 0 | 600
+# 08/12 (Mathieu : gaming/divertissement/humour) : fenêtres de 9 min choisies sur la heatmap « Les plus revus » quand elle existe ; estimées pour Squeezie (CnMLdZ_ql0U) et Kameto (lEjqxwj0lps) : la tâche cherche le meilleur moment dans l'extrait.
+5Ki7Ijdpuw4 | https://www.youtube.com/watch?v=5Ki7Ijdpuw4 | 330 | 870
+zrVyz2CqTSs | https://www.youtube.com/watch?v=zrVyz2CqTSs | 540 | 1080
+fTJ90DUgtSU | https://www.youtube.com/watch?v=fTJ90DUgtSU | 2640 | 3180
+kSnnnjykai0 | https://www.youtube.com/watch?v=kSnnnjykai0 | 4440 | 4980
+t5kiStQM2ls | https://www.youtube.com/watch?v=t5kiStQM2ls | 2280 | 2820
+MrdSJF1xOLI | https://www.youtube.com/watch?v=MrdSJF1xOLI | 390 | 930
+L38q9KHfQgY | https://www.youtube.com/watch?v=L38q9KHfQgY | 11640 | 12180
+CnMLdZ_ql0U | https://www.youtube.com/watch?v=CnMLdZ_ql0U | 600 | 1200
+lEjqxwj0lps | https://www.youtube.com/watch?v=lEjqxwj0lps | 300 | 900
+neEkjJzU8Ik | https://www.youtube.com/watch?v=neEkjJzU8Ik | auto | auto
