@@ -61,5 +61,5 @@
 ## LIGNE ÉDITORIALE (08/12, décision Mathieu : PRIORITAIRE)
 - But : écraser la concurrence avec les MEILLEURS moments Twitch/YouTube : clash, anecdote, réaction. INTERDIT « actu moyen » / info neutre / extrait de journal. Actu seulement si fort ET a_chaud, max 1/jour.
 - Sur 3 clips : au moins 2 Twitch ou YouTube gaming/divertissement/humour (Squeezie, Inoxtag, Michou, Kameto, Domingo, Joueur du Grenier, Amixem, Gotaga, Locklear, Sardoche, Ponce, Maghla…). Hugo/Samuel/Viktorovitch : 1 max/jour.
-- todo.txt : au moins 6 lignes sur 10 en gaming/divertissement/humour/clash.
+- Pool de créateurs : POOL_CREATEURS.md (rangs A/B d'abord, C à éviter, D = actu 1 max/jour). todo.txt : au moins 6 lignes sur 10 en gaming/divertissement/humour/clash.
 - Encart A (bulle compacte + contrôle visage) en place depuis le 08/12 dans make_tellr.py ; suivre ses résultats sur 6 clips.
