@@ -1,0 +1,171 @@
+{
+ "src": "chess.mp4",
+ "start": 3.0,
+ "end": 59.9,
+ "crop": [
+  0,
+  0,
+  405,
+  720
+ ],
+ "guest": "Chess.com FR",
+ "category": "Échecs",
+ "hook": "C'est un complot anti-Gukesh",
+ "context": "En pleine partie de Gukesh, champion du monde d'échecs, le bruit du public fait réagir les commentateurs.",
+ "source": "Chess.com FR · Twitch",
+ "captions": [
+  [
+   4.74,
+   5.82,
+   "C'est pas illogique. Il y"
+  ],
+  [
+   5.86,
+   6.5,
+   "a des gens qui gênent."
+  ],
+  [
+   6.54,
+   6.84,
+   "Il y a des gens"
+  ],
+  [
+   6.88,
+   8.5,
+   "qui gênent Gukesh au balcon."
+  ],
+  [
+   8.54,
+   8.98,
+   "Il y a des gens"
+  ],
+  [
+   9.02,
+   9.92,
+   "qui font du *bruit* mesdames"
+  ],
+  [
+   9.96,
+   11.88,
+   "et messieurs. Oh, t'as vu"
+  ],
+  [
+   11.92,
+   13.3,
+   "le regard que Gukesh a"
+  ],
+  [
+   13.34,
+   15.02,
+   "jeté les mecs. Vous venez"
+  ],
+  [
+   15.06,
+   15.98,
+   "voir un... Non mais il"
+  ],
+  [
+   16.02,
+   16.9,
+   "faut arrêter. Vous venez voir"
+  ],
+  [
+   16.94,
+   17.86,
+   "un tournoi d'échecs. Là,"
+  ],
+  [
+   17.9,
+   20.82,
+   "non mais faites attention monsieur."
+  ],
+  [
+   20.86,
+   22.1,
+   "Faut pas me gêner Gukesh."
+  ],
+  [
+   22.14,
+   23.96,
+   "Regarde. Ya, oh là là"
+  ],
+  [
+   24.0,
+   25.02,
+   "là là là là. Est"
+  ],
+  [
+   25.06,
+   25.76,
+   "-ce que c'est le moment"
+  ],
+  [
+   25.8,
+   26.52,
+   "où ils ont fait sortir"
+  ],
+  [
+   26.56,
+   29.3,
+   "Gukesh de sa partie ?"
+  ],
+  [
+   29.34,
+   32.84,
+   "Messieurs. Ce jeu réclame du"
+  ],
+  [
+   33.78,
+   36.2,
+   "*silence* et de la concentration."
+  ],
+  [
+   36.24,
+   37.06,
+   "Est-ce que le public"
+  ],
+  [
+   37.1,
+   38.2,
+   "n'est pas *soudoyé* pour"
+  ],
+  [
+   38.24,
+   39.46,
+   "faire perdre Gukesh mesdames et"
+  ],
+  [
+   39.5,
+   43.0,
+   "messieurs ? C'est un *complot*"
+  ],
+  [
+   43.26,
+   46.76,
+   "anti Gukesh. Ah, ça a"
+  ],
+  [
+   52.36,
+   53.28,
+   "clairement gêné Gukesh dans sa"
+  ],
+  [
+   53.32,
+   56.82,
+   "*concentration* ici, les amis."
+  ]
+ ],
+ "zooms": [
+  [
+   14.0,
+   17.5
+  ],
+  [
+   42.0,
+   46.0
+  ]
+ ],
+ "takeaway": "Aux échecs, le silence fait partie du jeu : un simple bruit peut casser la concentration d'un champion.",
+ "hook_secs": 3.0,
+ "end_secs": 3.5
+}

@@ -1,0 +1,172 @@
+{
+ "src": "jm.mp4",
+ "start": 0.0,
+ "end": 48.7,
+ "crop": [
+  968,
+  0,
+  523,
+  930
+ ],
+ "guest": "Jean Massiet",
+ "category": "Société",
+ "hook": "Un droit, ça ne se mérite pas, cher ami. Ça s'exerce.",
+ "context": "En live, Jean Massiet répond à son chat sur l'idée d'un vote par Internet et la place des personnes âgées.",
+ "source": "Jean Massiet · Twitch",
+ "captions": [
+  [
+   0.0,
+   0.66,
+   "vous l'aurez bien compris, je"
+  ],
+  [
+   0.7,
+   2.6,
+   "ne suis pas favorable à"
+  ],
+  [
+   2.64,
+   4.26,
+   "exclure les *personnes âgées* du"
+  ],
+  [
+   4.3,
+   5.86,
+   "vote. Et effectivement, si tu"
+  ],
+  [
+   5.9,
+   6.64,
+   "crées un système de vote"
+  ],
+  [
+   6.68,
+   7.44,
+   "par *Internet* du jour au"
+  ],
+  [
+   7.48,
+   8.78,
+   "lendemain, tu te trouves avec"
+  ],
+  [
+   8.82,
+   10.54,
+   "un déséquilibre de la possibilité"
+  ],
+  [
+   10.58,
+   12.62,
+   "de s'exprimer en excluant toutes"
+  ],
+  [
+   12.66,
+   13.8,
+   "les personnes, notamment les personnes"
+  ],
+  [
+   13.84,
+   14.68,
+   "âgées qui ne sont pas"
+  ],
+  [
+   14.72,
+   15.52,
+   "à l'aise avec un téléphone"
+  ],
+  [
+   15.56,
+   16.42,
+   "portable. Il y en a"
+  ],
+  [
+   16.46,
+   17.44,
+   "plein dans notre pays, il"
+  ],
+  [
+   17.48,
+   17.98,
+   "y a des millions de"
+  ],
+  [
+   18.02,
+   19.3,
+   "gens qui ne vivent pas"
+  ],
+  [
+   19.34,
+   21.56,
+   "avec l'outil informatique. Et ces"
+  ],
+  [
+   21.6,
+   22.2,
+   "gens-là, il faut en"
+  ],
+  [
+   22.24,
+   23.16,
+   "tenir compte. On ne peut"
+  ],
+  [
+   23.2,
+   25.38,
+   "pas les *exclure* du vote."
+  ],
+  [
+   25.42,
+   26.72,
+   "Ce serait *anti-démocratique*, pour"
+  ],
+  [
+   26.76,
+   27.7,
+   "le coup. Donc il faut"
+  ],
+  [
+   27.74,
+   29.3,
+   "imaginer un système qui permet"
+  ],
+  [
+   29.34,
+   30.02,
+   "à ces personnes-là de"
+  ],
+  [
+   30.06,
+   33.56,
+   "continuer à exprimer leur vote."
+  ],
+  [
+   43.74,
+   44.62,
+   "Mérite-t-elle de voter"
+  ],
+  [
+   44.66,
+   46.02,
+   "? Un droit, ça ne"
+  ],
+  [
+   46.06,
+   47.52,
+   "se *mérite* pas, cher ami."
+  ],
+  [
+   47.56,
+   48.7,
+   "Ça *s'exerce*."
+  ]
+ ],
+ "zooms": [
+  [
+   40.0,
+   48.0
+  ]
+ ],
+ "takeaway": "Changer le vote, c'est d'abord se demander qui en serait exclu.",
+ "hook_secs": 6.0,
+ "end_secs": 8.0
+}
