@@ -57,3 +57,9 @@
 
 ## Diversité des créateurs (07/12)
 - Max 1 clip/créateur/jour et 2 sur 7 jours (hors hit > 20 000 vues) ; jamais 2 clips du jour d'une même vidéo ; pas le même créateur sur 2 créneaux d'affilée. Piocher aussi sur YouTube (recherche yt-dlp) et Twitch chez d'AUTRES créateurs ; todo.txt : 4 créateurs différents par lot, 2 lignes max du même.
+
+## LIGNE ÉDITORIALE (08/12, décision Mathieu : PRIORITAIRE)
+- But : écraser la concurrence avec les MEILLEURS moments Twitch/YouTube : clash, anecdote, réaction. INTERDIT « actu moyen » / info neutre / extrait de journal. Actu seulement si fort ET a_chaud, max 1/jour.
+- Sur 3 clips : au moins 2 Twitch ou YouTube gaming/divertissement/humour (Squeezie, Inoxtag, Michou, Kameto, Domingo, Joueur du Grenier, Amixem, Gotaga, Locklear, Sardoche, Ponce, Maghla…). Hugo/Samuel/Viktorovitch : 1 max/jour.
+- todo.txt : au moins 6 lignes sur 10 en gaming/divertissement/humour/clash.
+- Encart (bulle d'accroche) : plus petit, jamais sur un visage (voir RUNBOOK).
