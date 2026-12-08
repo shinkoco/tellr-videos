@@ -224,4 +224,4 @@ Mathieu se demandait s'il fallait publier 6 à 8 fois par jour. Réponse retenue
 
 ## LIGNE ÉDITORIALE (08/12, décision Mathieu)
 Retour au clash / anecdote / réaction : les « actu moyen » (Hugo, Samuel, journal) sont INTERDITS. Actu seulement si fort et a_chaud, 1/jour max. Au moins 2 clips sur 3 en Twitch ou YouTube gaming/divertissement/humour ; Hugo/Samuel/Viktorovitch 1 max/jour au total. todo.txt : 6 lignes sur 10 minimum en gaming/divertissement/humour/clash. Cause du dérapage des 06-07/12 : « 3 minimum » + diversité + Release remplie surtout de chaînes d'actu → complétions faibles.
-ENCART : bulle d'accroche réduite (2-3 lignes, ~35 % de la hauteur actuelle) avec contrôle visage (mediapipe) : si recouvrement, repositionner ou réduire. Maquettes envoyées à Mathieu le 08/12, en attente de son choix A/B/C.
+ENCART : bulle d'accroche réduite (2-3 lignes, ~35 % de la hauteur actuelle) avec contrôle visage (mediapipe) : si recouvrement, repositionner ou réduire. Option A choisie par Mathieu le 08/12 et en place dans make_tellr.py (YuNet : tools/models/yunet.onnx ; message « ALERTE » si un visage reste recouvert, à vérifier). Résultats à comparer sur 6 clips.

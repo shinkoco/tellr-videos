@@ -87,35 +87,66 @@ def badge_img(size, slogan=False):
     return bub
 
 
-def hook_png(spec, path):
-    """Accroche : la phrase choc dans une grande bulle orange, dans la zone de sécurité."""
+def face_boxes(frame_png):
+    """Visages détectés (YuNet) sur une image 1080x1920 : liste de (x, y, w, h). Vide si modèle absent."""
+    try:
+        import cv2
+        mp = os.path.join(os.path.dirname(__file__), "models", "yunet.onnx")
+        im = cv2.resize(cv2.imread(frame_png), (W, H))
+        det = cv2.FaceDetectorYN.create(mp, "", (W, H), 0.6)
+        r = det.detect(im)[1]
+        return [tuple(map(int, f[:4])) for f in r] if r is not None else []
+    except Exception as e:
+        print("face_boxes indisponible :", e)
+        return []
+
+
+def _hook_layout(d, spec, size, maxlines, bw, top):
+    pad = 50
+    quote = "«\u00a0" + spec["hook"] + "\u00a0»"
+    fq = font("Black", size)
+    lines = wrap(d, quote, fq, bw - 2 * pad - 20)
+    lh = int(size * 1.1)
+    bh = int((46 + 44 + len(lines) * lh + 40) / 0.76)
+    return fq, lines, lh, bh, pad, len(lines) <= maxlines
+
+
+def hook_png(spec, path, faces=()):
+    """Accroche (encart A, 08/12) : bulle orange compacte (2-3 lignes) en haut à gauche + badge TellR.
+    Contrôle visage : si la bulle touche un visage détecté, on réduit puis on la remonte ; sinon alerte."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    bx, bw = SAFE_L, SAFE_R - SAFE_L
-    pad = 70
-    quote = "«\u00a0" + spec["hook"] + "\u00a0»"
-    for size in (84, 76, 68, 60, 54):
-        fq = font("Black", size)
-        lines = wrap(d, quote, fq, bw - 2 * pad - 40)
-        if len(lines) <= 4:
+    bx, bw = SAFE_L, 640
+    best = None
+    for top in (SAFE_T - 60, SAFE_T - 120, SAFE_T - 180):
+        for size, ml in ((60, 3), (54, 3), (48, 3), (44, 3)):
+            fq, lines, lh, bh, pad, ok = _hook_layout(d, spec, size, ml, bw, top)
+            if not ok:
+                continue
+            hit = any(not (bx + bw < fx or bx > fx + fw or top + bh < fy or top > fy + fh) for fx, fy, fw, fh in faces)
+            if not hit:
+                best = (fq, lines, lh, bh, pad, top); break
+            if best is None:
+                best = (fq, lines, lh, bh, pad, top)
+        if best and not any(not (bx + bw < fx or bx > fx + fw or best[5] + best[3] < fy or best[5] > fy + fh) for fx, fy, fw, fh in faces):
             break
-    lh = int(size * 1.12)
-    body_h = 64 + 58 + len(lines) * lh + 56
-    bh = int(body_h / 0.76)          # la pointe occupe le bas de la bulle
-    img.alpha_composite(bubble_img(bw, bh, OR), (bx, SAFE_T))
-    y = SAFE_T + 64
-    fn = font("Bold", 36)
+    fq, lines, lh, bh, pad, top = best
+    if any(not (bx + bw < fx or bx > fx + fw or top + bh < fy or top > fy + fh) for fx, fy, fw, fh in faces):
+        print("ALERTE : la bulle d'accroche recouvre un visage (clip à vérifier)")
+    img.alpha_composite(bubble_img(bw, bh, OR), (bx, top))
+    y = top + 46
+    fn = font("Bold", 30)
     name = spec["guest"].upper()
     d.text((bx + pad, y), name, font=fn, fill=CR)
     cat = spec.get("category", "")
     if cat:
-        x = bx + pad + d.textlength(name + "  ·  ", font=fn)
         d.text((bx + pad + d.textlength(name, font=fn), y), "  ·  ", font=fn, fill=CR)
-        d.text((x, y), cat.upper(), font=fn, fill=INK)
-    y += 58
+        d.text((bx + pad + d.textlength(name + "  ·  ", font=fn), y), cat.upper(), font=fn, fill=INK)
+    y += 44
     for l in lines:
         d.text((bx + pad, y), l, font=fq, fill=CR)
         y += lh
+    img.alpha_composite(badge_img(120), (SAFE_R - 120, top + 20))
     img.save(path)
 
 
@@ -220,7 +251,9 @@ def main(spec_path, out):
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-ac", "2", base])
 
     # 2) calques
-    hook_png(spec, os.path.join(tmp, "hook.png"))
+    fr = os.path.join(tmp, "f1.png")
+    run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", base, "-frames:v", "1", fr])
+    hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(fr))
     tag_png(spec, os.path.join(tmp, "tag.png"))
     inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png")], [], "0:v"
     slide = f"if(lt(t,{hook_s}),0,-(t-{hook_s})*2600)"
