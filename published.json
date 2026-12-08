@@ -529,5 +529,68 @@
   "format": "actu",
   "force": "moyen",
   "a_chaud": false
+ },
+ {
+  "date": "2026-12-08",
+  "heure": "11:38",
+  "streamer": "Chess.com FR",
+  "title": "Extrait de live : le public déconcentre Gukesh, champion du monde d'échecs",
+  "source": "Twitch clip SincereQuaintGalagoDogFace-dPhvZXMed_6M-YaP",
+  "file": "clips/2026-12-08/tellr_chess_gukesh.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#MomentDeLive",
+   "#Insolite",
+   "#Echecs",
+   "#Gukesh"
+  ],
+  "format": "drole",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b17972513d33a5801ea0390",
+  "url": null
+ },
+ {
+  "date": "2026-12-08",
+  "heure": "16:23",
+  "streamer": "Jean Massiet",
+  "title": "Débat : vote par Internet, Jean Massiet défend le vote des personnes âgées",
+  "source": "Twitch clip AdventurousImportantVultureANELE-Z46ldzT9almhfkUS",
+  "file": "clips/2026-12-08/tellr_massiet_vote.mp4",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#MomentDeLive",
+   "#Actualite",
+   "#Societe",
+   "#DroitDeVote"
+  ],
+  "format": "debat",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b17972566d37927c83255d3",
+  "url": null
+ },
+ {
+  "date": "2026-12-08",
+  "heure": "20:14",
+  "streamer": "Clément Viktorovitch",
+  "title": "Réaction : Viktorovitch analyse la rhétorique de Teddy Riner candidat",
+  "source": "YouTube K-cWixjW6F4 (Release sources) 295-368,6 s",
+  "file": "clips/2026-12-08/tellr_vik_riner.mp4",
+  "type": "actu",
+  "hashtags": [
+   "#TELLR",
+   "#MomentDeLive",
+   "#DebatDeSociete",
+   "#Politique",
+   "#TeddyRiner"
+  ],
+  "format": "debat",
+  "force": "fort",
+  "a_chaud": false,
+  "zernio_tiktok": "6b17972632acf28cda7535bc",
+  "url": null
  }
 ]

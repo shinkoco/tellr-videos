@@ -15,6 +15,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net (Twitch du matin vide, sources YouTube en réserve) ; 3 clips moyens pour tenir la règle des 3"
+  },
+  {
+   "date": "2026-12-08",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 seul moment fort (Viktorovitch) ; Twitch du jour pauvre (VOD réservées aux abonnés, clips trop courts ou sans chute) ; 2 clips moyens pour tenir la règle des 3"
   }
  ],
  "creneaux_ancien": [
@@ -42,6 +48,20 @@
    "4e clip éventuel (09/12) : heure libre entre 14:00 et 17:00 en respectant l'écart de 2 h",
    "noter dans published.json 'heure' (HH:MM Paris) de chaque clip et tenir le journal ci-dessous"
   ],
-  "journal_heures": []
+  "journal_heures": [
+   {
+    "date": "2026-12-08",
+    "heures": [
+     "11:38",
+     "16:23",
+     "20:14"
+    ],
+    "youtube": [
+     "11:59",
+     "16:51",
+     "20:33"
+    ]
+   }
+  ]
  }
 }

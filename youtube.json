@@ -331,5 +331,32 @@
   "description": "voir Zernio 6b16428a24df1a2e7037ece5",
   "file": "clips/2026-12-07/tellr_hugo_online.mp4",
   "youtube": "programmé 2026-12-07T21:35"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "11:59",
+  "streamer": "Chess.com FR",
+  "title": "Extrait de live : le public déconcentre Gukesh, champion du monde d'échecs",
+  "description": "voir Zernio 6b17973366d37927c8325609",
+  "file": "clips/2026-12-08/tellr_chess_gukesh.mp4",
+  "youtube": "programmé 2026-12-08T11:59"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "16:51",
+  "streamer": "Jean Massiet",
+  "title": "Débat : vote par Internet, Jean Massiet défend le vote des personnes âgées",
+  "description": "voir Zernio 6b17973466d37927c832560e",
+  "file": "clips/2026-12-08/tellr_massiet_vote.mp4",
+  "youtube": "programmé 2026-12-08T16:51"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "20:33",
+  "streamer": "Clément Viktorovitch",
+  "title": "Réaction : Viktorovitch analyse la rhétorique de Teddy Riner candidat",
+  "description": "voir Zernio 6b17973466d37927c8325613",
+  "file": "clips/2026-12-08/tellr_vik_riner.mp4",
+  "youtube": "programmé 2026-12-08T20:33"
  }
 ]
