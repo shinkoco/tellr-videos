@@ -1,49 +1,46 @@
 {
- "updated": "2026-12-08T06:40:00+01:00",
+ "updated": "2026-12-09",
  "date_label": "mardi 8 décembre",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": [
-   "TELLR,",
-   "3 clips programmés."
-  ],
-  "summary": "Chess.com FR (Gukesh déconcentré par le public) à 11:38, Jean Massiet (vote par Internet) à 16:23, Clément Viktorovitch (rhétorique de Teddy Riner) à 20:14. YouTube : 3 Shorts (11:59, 16:51, 20:33). Heures tirées selon la nouvelle rotation.",
+  "headline": "3 clips TikTok et 3 Shorts programmés (Locklear, Maghla, MichouOff)",
+  "summary": "Clips gaming/divertissement issus de la Release sources, format drôle et récit.",
   "today": [
    {
-    "time": "11:38",
+    "time": "12:59",
     "platform": "TikTok",
-    "title": "Chess.com FR · Gukesh déconcentré par le public",
+    "title": "Locklear · Extrait de vidéo : Locklear et la limonade suspecte dans Shi",
     "status": "programmé"
    },
    {
-    "time": "11:59",
+    "time": "13:15",
     "platform": "YouTube",
-    "title": "Chess.com FR · Gukesh déconcentré par le public",
+    "title": "Locklear · Extrait de vidéo : Locklear et la limonade suspecte dans Shi",
     "status": "programmé"
    },
    {
-    "time": "16:23",
+    "time": "18:16",
     "platform": "TikTok",
-    "title": "Jean Massiet · le vote par Internet",
+    "title": "Maghla · Histoire racontée : une nuit glauque dans un château Airbnb ",
     "status": "programmé"
    },
    {
-    "time": "16:51",
+    "time": "18:26",
     "platform": "YouTube",
-    "title": "Jean Massiet · le vote par Internet",
+    "title": "Maghla · Histoire racontée : une nuit glauque dans un château Airbnb ",
     "status": "programmé"
    },
    {
-    "time": "20:14",
+    "time": "22:23",
     "platform": "TikTok",
-    "title": "Viktorovitch · la rhétorique de Teddy Riner",
+    "title": "MichouOff · Extrait de vidéo : le cadeau piégé de MichouOff, du papier t",
     "status": "programmé"
    },
    {
-    "time": "20:33",
+    "time": "22:51",
     "platform": "YouTube",
-    "title": "Viktorovitch · la rhétorique de Teddy Riner",
+    "title": "MichouOff · Extrait de vidéo : le cadeau piégé de MichouOff, du papier t",
     "status": "programmé"
    }
   ],
@@ -248,13 +245,9 @@
    }
   },
   "notes": [
-   "Clips du jour : 3, dont 1 de format fort (Viktorovitch, débat/analyse) et 2 moyens (échecs Gukesh, Jean Massiet). Moments forts trouvés : 1. Raison : les VOD Twitch des clips du jour (Joyca, Gotaga, Domingo, Jean Massiet) sont réservées aux abonnés, impossible de rallonger ; le reste était trop court, sans chute ou déjà sous-titré. A chaud : 0.",
-   "Rotation des heures (1er jour) : TikTok 11:38, 16:23, 20:14 ; Shorts 11:59, 16:51, 20:33. Pas de fenêtre test aujourd'hui.",
-   "Sujet politique du jour : 1 (Viktorovitch sur la vidéo de candidature de Teddy Riner, citation exacte, hashtags neutres ; même sujet que le 07/12 mais angle neuf : l'analyse rhétorique). Le clip Jean Massiet est un débat de société (vote par Internet), non partisan.",
-   "Clip Jean Massiet : 57 s seulement (clip Twitch de 48 s, VOD fermée) et un temps mort d'environ 10 s quand il lit son chat ; exception à la règle des 61 s pour tenir les 3 clips.",
-   "Sources YouTube : 2 reçues ; Viktorovitch (K-cWixjW6F4) utilisée, Samuel Étienne sur GTA VI (CcUfQr56zbE) écartée car dépassée et sujet déjà saturé ; les deux passent dans done.txt. todo.txt non réalimenté ce matin (à faire au prochain passage).",
-   "Réponses : 0 TikTok, 0 YouTube (non traitées ce passage).",
-   "Demande modeste : si tu peux, ajoute 2 ou 3 vidéos de débats de créateurs à la Release, Twitch du matin reste pauvre."
+   "Clips du jour : 3 (Michou cadeau piégé fort, Maghla récit fort, Locklear moyen). Moments forts trouvés : 2. Twitch non exploré (sources YouTube de la Release utilisées).",
+   "Heures tirées : 12:59, 18:16, 22:23 (Shorts 13:15, 18:26, 22:51). Sources YouTube : 10 reçues, 3 utilisées, 7 en attente (Anyme, Gotaga, Domingo, Amixem, Squeezie, Kameto, Fat Giorno).",
+   "Cadence : forts_trouves 2, 1, 0 sur les 3 derniers jours donc par_jour reste à 3. Réponses aux commentaires et stats détaillées non faites ce passage (lenteur du rendu). Cadrage 16:9 : crops recalés en 1080p."
   ],
   "analyses": [
    {

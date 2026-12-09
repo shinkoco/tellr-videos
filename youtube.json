@@ -358,5 +358,32 @@
   "description": "voir Zernio 6b17973466d37927c8325613",
   "file": "clips/2026-12-08/tellr_vik_riner.mp4",
   "youtube": "programmé 2026-12-08T20:33"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "13:15",
+  "streamer": "Locklear",
+  "title": "Extrait de vidéo : Locklear et la limonade suspecte dans Shift at Midnight",
+  "description": "voir Zernio 6b18ecf6c4aa0e70cec8fc3d",
+  "file": "clips/2026-12-09/tellr_locklear.mp4",
+  "youtube": "programmé 2026-12-09T13:15"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "18:26",
+  "streamer": "Maghla",
+  "title": "Histoire racontée : une nuit glauque dans un château Airbnb en Normandie",
+  "description": "voir Zernio 6b18ecf7c4aa0e70cec8fc42",
+  "file": "clips/2026-12-09/tellr_maghla.mp4",
+  "youtube": "programmé 2026-12-09T18:26"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "22:51",
+  "streamer": "MichouOff",
+  "title": "Extrait de vidéo : le cadeau piégé de MichouOff, du papier toilette puis le numéro 12",
+  "description": "voir Zernio 6b18ecf7c4aa0e70cec8fc4a",
+  "file": "clips/2026-12-09/tellr_michou.mp4",
+  "youtube": "programmé 2026-12-09T22:51"
  }
 ]

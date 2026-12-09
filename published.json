@@ -592,5 +592,68 @@
   "a_chaud": false,
   "zernio_tiktok": "6b17972632acf28cda7535bc",
   "url": null
+ },
+ {
+  "date": "2026-12-09",
+  "heure": "12:59",
+  "streamer": "Locklear",
+  "title": "Extrait de vidéo : Locklear et la limonade suspecte dans Shift at Midnight",
+  "source": "YouTube MrdSJF1xOLI 405-478,5 s (Release sources)",
+  "file": "clips/2026-12-09/tellr_locklear.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#CultureInternet",
+   "#MomentDrole",
+   "#Insolite",
+   "#GamingFR"
+  ],
+  "format": "drole",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b18ece3c1e27c2353816674",
+  "url": null
+ },
+ {
+  "date": "2026-12-09",
+  "heure": "18:16",
+  "streamer": "Maghla",
+  "title": "Histoire racontée : une nuit glauque dans un château Airbnb en Normandie",
+  "source": "YouTube kSnnnjykai0 208-276,5 s (Release sources)",
+  "file": "clips/2026-12-09/tellr_maghla.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#CultureInternet",
+   "#MomentDrole",
+   "#Insolite",
+   "#Airbnb"
+  ],
+  "format": "recit",
+  "force": "fort",
+  "a_chaud": false,
+  "zernio_tiktok": "6b18ece5c1e27c235381667d",
+  "url": null
+ },
+ {
+  "date": "2026-12-09",
+  "heure": "22:23",
+  "streamer": "MichouOff",
+  "title": "Extrait de vidéo : le cadeau piégé de MichouOff, du papier toilette puis le numéro 12",
+  "source": "YouTube 5Ki7Ijdpuw4 395-466 s (Release sources)",
+  "file": "clips/2026-12-09/tellr_michou.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#CultureInternet",
+   "#MomentDrole",
+   "#Insolite",
+   "#Noel"
+  ],
+  "format": "drole",
+  "force": "fort",
+  "a_chaud": false,
+  "zernio_tiktok": "6b18ece7c4aa0e70cec8fc11",
+  "url": null
  }
 ]
