@@ -146,7 +146,9 @@ def hook_png(spec, path, faces=()):
     for l in lines:
         d.text((bx + pad, y), l, font=fq, fill=CR)
         y += lh
-    img.alpha_composite(badge_img(120), (SAFE_R - 120, top + 20))
+    # logo TellR dans la bulle, aligné à droite sur la ligne du nom (option A, 09/12)
+    wm = wordmark_img(110, CR)
+    img.alpha_composite(wm, (bx + bw - pad - wm.width, top + 40))
     img.save(path)
 
 
