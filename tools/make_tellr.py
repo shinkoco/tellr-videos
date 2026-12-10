@@ -87,18 +87,24 @@ def badge_img(size, slogan=False):
     return bub
 
 
-def face_boxes(frame_png):
-    """Visages détectés (YuNet) sur une image 1080x1920 : liste de (x, y, w, h). Vide si modèle absent."""
+def face_boxes(frame_pngs):
+    """Visages détectés (YuNet, seuil 0,5) sur une ou plusieurs images : liste de (x, y, w, h) en 1080x1920."""
+    if isinstance(frame_pngs, str):
+        frame_pngs = [frame_pngs]
+    out = []
     try:
         import cv2
         mp = os.path.join(os.path.dirname(__file__), "models", "yunet.onnx")
-        im = cv2.resize(cv2.imread(frame_png), (W, H))
-        det = cv2.FaceDetectorYN.create(mp, "", (W, H), 0.6)
-        r = det.detect(im)[1]
-        return [tuple(map(int, f[:4])) for f in r] if r is not None else []
+        det = cv2.FaceDetectorYN.create(mp, "", (W, H), 0.5)
+        for fp in frame_pngs:
+            if not os.path.exists(fp):
+                continue
+            r = det.detect(cv2.resize(cv2.imread(fp), (W, H)))[1]
+            if r is not None:
+                out += [tuple(map(int, f[:4])) for f in r]
     except Exception as e:
-        print("face_boxes indisponible :", e)
-        return []
+        print("ALERTE : contrôle visage indisponible :", e)
+    return out
 
 
 def _hook_layout(d, spec, size, maxlines, bw, top):
@@ -112,29 +118,46 @@ def _hook_layout(d, spec, size, maxlines, bw, top):
 
 
 def hook_png(spec, path, faces=()):
-    """Accroche (encart A, 08/12) : bulle orange compacte (2-3 lignes) en haut à gauche + badge TellR.
-    Contrôle visage : si la bulle touche un visage détecté, on réduit puis on la remonte ; sinon alerte."""
+    """Accroche (encart A) : bulle orange compacte (2-3 lignes) en haut à gauche, logo TellR dans la bulle.
+    Contrôle visage (10/12) : on essaie le haut (3 hauteurs, 4 tailles de texte) ; si un visage gêne, la bulle passe
+    SOUS le visage (pointe vers le haut) au-dessus des sous-titres ; sinon alerte."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     bx, bw = SAFE_L, 640
-    best = None
+    M = 24  # marge autour des visages
+    faces = [f for f in faces if f[1] < 1300]
+    def hits(top, bh):
+        return any(not (bx + bw < fx - M or bx > fx + fw + M or top + bh < fy - M or top > fy + fh + M) for fx, fy, fw, fh in faces)
+    cands = []
     for top in (SAFE_T - 60, SAFE_T - 120, SAFE_T - 180):
-        for size, ml in ((60, 3), (54, 3), (48, 3), (44, 3)):
-            fq, lines, lh, bh, pad, ok = _hook_layout(d, spec, size, ml, bw, top)
-            if not ok:
-                continue
-            hit = any(not (bx + bw < fx or bx > fx + fw or top + bh < fy or top > fy + fh) for fx, fy, fw, fh in faces)
-            if not hit:
-                best = (fq, lines, lh, bh, pad, top); break
-            if best is None:
-                best = (fq, lines, lh, bh, pad, top)
-        if best and not any(not (bx + bw < fx or bx > fx + fw or best[5] + best[3] < fy or best[5] > fy + fh) for fx, fy, fw, fh in faces):
-            break
-    fq, lines, lh, bh, pad, top = best
-    if any(not (bx + bw < fx or bx > fx + fw or top + bh < fy or top > fy + fh) for fx, fy, fw, fh in faces):
+        for size in (60, 54, 48, 44):
+            cands.append((top, size, False))
+    if faces:
+        below = max(fy + fh for fx, fy, fw, fh in faces) + M + 6
+        for size in (60, 54, 48, 44):
+            cands.append((below, size, True))
+    cap_top = 1260  # les sous-titres commencent vers y=1300
+    best = fallback = None
+    for top, size, flip in cands:
+        fq, lines, lh, bh, pad, ok = _hook_layout(d, spec, size, 3, bw, top)
+        if not ok:
+            continue
+        if fallback is None:
+            fallback = (fq, lines, lh, bh, pad, top, flip)
+        if flip and top + bh > cap_top:
+            continue
+        if not hits(top, bh):
+            best = (fq, lines, lh, bh, pad, top, flip); break
+    if best is None:
         print("ALERTE : la bulle d'accroche recouvre un visage (clip à vérifier)")
-    img.alpha_composite(bubble_img(bw, bh, OR), (bx, top))
-    y = top + 46
+        best = fallback
+    fq, lines, lh, bh, pad, top, flip = best
+    tail = int(bh * 0.21) if flip else 0
+    bub = bubble_img(bw, bh, OR)
+    if flip:
+        bub = bub.transpose(Image.FLIP_TOP_BOTTOM)
+    img.alpha_composite(bub, (bx, top))
+    y = top + 46 + tail
     fn = font("Bold", 30)
     name = spec["guest"].upper()
     d.text((bx + pad, y), name, font=fn, fill=CR)
@@ -148,7 +171,7 @@ def hook_png(spec, path, faces=()):
         y += lh
     # logo TellR dans la bulle, aligné à droite sur la ligne du nom (option A, 09/12)
     wm = wordmark_img(110, CR)
-    img.alpha_composite(wm, (bx + bw - pad - wm.width, top + 40))
+    img.alpha_composite(wm, (bx + bw - pad - wm.width, top + 40 + tail))
     img.save(path)
 
 
@@ -253,9 +276,12 @@ def main(spec_path, out):
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-ac", "2", base])
 
     # 2) calques
-    fr = os.path.join(tmp, "f1.png")
-    run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", base, "-frames:v", "1", fr])
-    hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(fr))
+    frs = []
+    for k, t in enumerate((0.4, 1.4, 2.6)):
+        fr = os.path.join(tmp, f"f{k}.png")
+        run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", base, "-frames:v", "1", fr])
+        frs.append(fr)
+    hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))
     tag_png(spec, os.path.join(tmp, "tag.png"))
     inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png")], [], "0:v"
     slide = f"if(lt(t,{hook_s}),0,-(t-{hook_s})*2600)"

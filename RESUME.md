@@ -63,3 +63,4 @@
 - Sur 3 clips : au moins 2 Twitch ou YouTube gaming/divertissement/humour (Squeezie, Inoxtag, Michou, Kameto, Domingo, Joueur du Grenier, Amixem, Gotaga, Locklear, Sardoche, Ponce, Maghla…). Hugo/Samuel/Viktorovitch : 1 max/jour.
 - Pool de créateurs : POOL_CREATEURS.md (rangs A/B d'abord, C à éviter, D = actu 1 max/jour). todo.txt : au moins 6 lignes sur 10 en gaming/divertissement/humour/clash.
 - Encart A (bulle compacte + logo TellR DANS la bulle, plus de badge séparé en haut à droite, décision 09/12 + contrôle visage) en place depuis le 08/12 dans make_tellr.py ; suivre ses résultats sur 6 clips.
+- Avant de programmer : regarder l'image à 1 s de chaque clip. Bulle sur un visage ou « ALERTE » dans make_tellr.py = refaire (hook plus court), jamais publier.
