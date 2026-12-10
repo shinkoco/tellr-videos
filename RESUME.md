@@ -64,3 +64,5 @@
 - Pool de créateurs : POOL_CREATEURS.md (rangs A/B d'abord, C à éviter, D = actu 1 max/jour). todo.txt : au moins 6 lignes sur 10 en gaming/divertissement/humour/clash.
 - Encart A (bulle compacte + logo TellR DANS la bulle, plus de badge séparé en haut à droite, décision 09/12 + contrôle visage) en place depuis le 08/12 dans make_tellr.py ; suivre ses résultats sur 6 clips.
 - Avant de programmer : regarder l'image à 1 s de chaque clip. Bulle sur un visage ou « ALERTE » dans make_tellr.py = refaire (hook plus court), jamais publier.
+- Hashtags (10/12) : TOUJOURS --streamer "#Createur" dans tools/hashtags.py (5 TikTok en tout dont celui du créateur). Voir HASHTAGS.md.
+- Accroche (10/12, Mathieu) : 8 mots MAX (~45 caractères), lisible en vignette ; bulle plus large + gros texte (make_tellr.py le fait). Ex. « T'avais fait exprès de la casser. » et non la phrase entière.

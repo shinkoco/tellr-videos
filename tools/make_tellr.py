@@ -87,6 +87,9 @@ def badge_img(size, slogan=False):
     return bub
 
 
+HOOK_SIZES = tuple(int(x) for x in os.environ.get('HOOK_SIZES', '76,70,64,58').split(','))
+
+
 def face_boxes(frame_pngs):
     """Visages détectés (YuNet, seuil 0,5) sur une ou plusieurs images : liste de (x, y, w, h) en 1080x1920."""
     if isinstance(frame_pngs, str):
@@ -123,31 +126,34 @@ def hook_png(spec, path, faces=()):
     SOUS le visage (pointe vers le haut) au-dessus des sous-titres ; sinon alerte."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    bx, bw = SAFE_L, 640
+    bx, bw = SAFE_L, int(os.environ.get('HOOK_BW', 700))
     M = 24  # marge autour des visages
     faces = [f for f in faces if f[1] < 1300]
     def hits(top, bh):
         return any(not (bx + bw < fx - M or bx > fx + fw + M or top + bh < fy - M or top > fy + fh + M) for fx, fy, fw, fh in faces)
     cands = []
     for top in (SAFE_T - 60,):  # JAMAIS plus haut : la barre de recherche TikTok occupe y<240
-        for size in (60, 54, 48, 44):
+        for size in HOOK_SIZES:
             cands.append((top, size, False))
     if faces:
         below = max(fy + fh for fx, fy, fw, fh in faces) + M + 6
-        for size in (60, 54, 48, 44):
+        for size in HOOK_SIZES:
             cands.append((below, size, True))
     cap_top = 1260  # les sous-titres commencent vers y=1300
     best = fallback = None
-    for top, size, flip in cands:
-        fq, lines, lh, bh, pad, ok = _hook_layout(d, spec, size, 3, bw, top)
-        if not ok:
-            continue
-        if fallback is None:
-            fallback = (fq, lines, lh, bh, pad, top, flip)
-        if flip and top + bh > cap_top:
-            continue
-        if not hits(top, bh):
-            best = (fq, lines, lh, bh, pad, top, flip); break
+    for ml in (3, 6):  # 3 lignes max ; si le hook est trop long on tolère 6 (à éviter : hook court = bulle lisible)
+        for top, size, flip in cands:
+            fq, lines, lh, bh, pad, ok = _hook_layout(d, spec, size, ml, bw, top)
+            if not ok:
+                continue
+            if fallback is None:
+                fallback = (fq, lines, lh, bh, pad, top, flip)
+            if flip and top + bh > cap_top:
+                continue
+            if not hits(top, bh):
+                best = (fq, lines, lh, bh, pad, top, flip); break
+        if best or fallback:
+            break
     if best is None:
         print("ALERTE : la bulle d'accroche recouvre un visage (clip à vérifier)")
         best = fallback

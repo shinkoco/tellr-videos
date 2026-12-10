@@ -57,7 +57,7 @@ BASES = {
 }
 
 
-def pick(kind, index, theme, specific):
+def pick(kind, index, theme, specific, streamer=None):
     warns, chosen, roles = [], [], {}
 
     def add(tag, role):
@@ -75,6 +75,9 @@ def pick(kind, index, theme, specific):
         return True
 
     add(BRAND, "marque")
+    if streamer:  # hashtag du créateur de la vidéo (18h24 le 10/12, Mathieu) : accroît la portée des recherches
+        if add(streamer, "streamer") is False:
+            warns.append(f"{streamer} ignoré (doublon ou même famille)")
     for t in specific:
         if add(t, "specifique") is False:
             warns.append(f"{t} ignoré (doublon ou même famille qu'un autre)")
@@ -99,11 +102,11 @@ def pick(kind, index, theme, specific):
         if len(chosen) >= 5:
             break
         add(t, "complement")
-    order = {"marque": 0, "identite": 1, "type": 2, "complement": 3, "theme": 4, "specifique": 5}
+    order = {"marque": 0, "streamer": 1, "specifique": 2, "type": 3, "identite": 4, "theme": 5, "complement": 6}
     tiktok = sorted(chosen, key=lambda t: order[roles[t]])[:5]
-    # YouTube : 3 hashtags = marque + sujet (spécifique, sinon thème) + type
+    # YouTube : 3 hashtags = marque + créateur + sujet (spécifique, sinon thème) + type
     yt = [BRAND]
-    for t in [x for x in chosen if roles[x] == "specifique"] + [x for x in chosen if roles[x] == "theme"] + \
+    for t in [x for x in chosen if roles[x] == "streamer"] + [x for x in chosen if roles[x] == "specifique"] + [x for x in chosen if roles[x] == "theme"] + \
              [x for x in chosen if roles[x] == "type"] + [x for x in chosen if roles[x] == "identite"]:
         if t not in yt and len(yt) < 3:
             yt.append(t)
@@ -117,6 +120,7 @@ if __name__ == "__main__":
     ap.add_argument("--type", required=True, choices=["actu", "divertissement", "createurs"])
     ap.add_argument("--theme", action="append", default=[], help="hashtag thématique réellement présent dans la vidéo")
     ap.add_argument("--specific", action="append", default=[], help="hashtag du sujet précis (personne, événement)")
+    ap.add_argument("--streamer", default=None, help="hashtag du créateur/streamer de la vidéo, ex. #Squeezie (nom de sa chaîne, CamelCase, sans accent)")
     ap.add_argument("--index", type=int, default=None)
     a = ap.parse_args()
     idx = a.index
@@ -125,5 +129,5 @@ if __name__ == "__main__":
             idx = len(json.load(open(os.path.join(os.path.dirname(__file__), "..", "published.json"))))
         except Exception:
             idx = 0
-    json.dump(pick(a.type, idx, a.theme, a.specific), sys.stdout, ensure_ascii=False)
+    json.dump(pick(a.type, idx, a.theme, a.specific, a.streamer), sys.stdout, ensure_ascii=False)
     print()

@@ -22,8 +22,8 @@ Remplace la rotation de 10 combinaisons du 28/11. Sources : étude de Mathieu du
 
 ## Comment choisir (à chaque clip)
 1. Classer le clip : actu (revue de presse, analyse, débat, réaction à l'actu), divertissement (drôle, insolite, anecdote) ou createurs (créateurs, argent, business).
-2. Lancer : `python3 tools/hashtags.py --type <actu|divertissement|createurs> [--theme "#Football"] [--specific "#PSG"]` (options répétables). La sortie donne les 5 hashtags TikTok et les 3 hashtags YouTube, déjà contrôlés (famille de mots, interdits, doublons). L'indice de rotation est le nombre de clips de published.json.
-3. TikTok = #TELLR + identité (base A) + type (base B, C ou D) + thème + spécifique. YouTube = #TELLR + sujet (spécifique ou thème) + type.
+2. Lancer : `python3 tools/hashtags.py --type <actu|divertissement|createurs> --streamer "#NomDuCreateur" [--theme "#Football"] [--specific "#PSG"]` (theme et specific répétables). La sortie donne les 5 hashtags TikTok et les 3 hashtags YouTube, déjà contrôlés (famille de mots, interdits, doublons). L'indice de rotation est le nombre de clips de published.json.
+3. RÈGLE DU 10/12 (Mathieu) : TOUJOURS le hashtag du créateur/streamer dont vient le clip (--streamer), pour attraper les recherches sur son nom : #Squeezie #Michou #Amixem #Anyme #Domingo #Locklear #Gotaga #Kameto #HugoDecrypte… (nom de sa chaîne, CamelCase, sans accent, jamais inventé : s'il n'existe pas ou est douteux, vérifier dans l'app). 5 hashtags TikTok EN TOUT : #TELLR + créateur + spécifique/type + identité/thème. YouTube (3) = #TELLR + créateur + sujet ou type. Exception sensible : sur un clip politique ou une accusation, pas de hashtag d'une personne visée, seulement celui de la chaîne source.
 4. Relire : remplacer un hashtag qui ne colle pas au sujet, puis relancer. #TELLR reste toujours.
 
 ## Mesure (pour recentrer et percer dans la niche)
