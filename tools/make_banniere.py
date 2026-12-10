@@ -13,16 +13,27 @@ def lockup(width,icon,txt,hole):
     png=cairosvg.svg2png(bytestring=s.encode(),output_width=width*3)
     im=Image.open(io.BytesIO(png)).convert('RGBA'); im=im.crop(im.getbbox())
     return im.resize((width,int(im.height*width/im.width)),Image.LANCZOS)
-def banner(bg,icon,txt,hole,s1,s2,x=SX):
+def bub(img,x,y,w,h,fill): img.alpha_composite(M.bubble_img(w,h,fill),(x,y))
+def quote(img,x,y,w,text,fill,col,size=48):
+    d=ImageDraw.Draw(img); f=M.font('Black',size)
+    lines=M.wrap(d,'« '+text+' »',f,w-110); lh=int(size*1.12)
+    bh=int((60+len(lines)*lh+30)/0.76); bub(img,x,y,w,bh,fill)
+    yy=y+56
+    for l in lines: d.text((x+55,yy),l,font=f,fill=col); yy+=lh
+def banner(bg,icon,txt,hole,s1,s2,qs,x=SX):
     im=Image.new('RGBA',(W,H),bg); d=ImageDraw.Draw(im)
     lk=lockup(640,icon,txt,hole)
     y=SY+4; im.alpha_composite(lk,(x,y)); y+=lk.height+40
     d.text((x+2,y),"Le live, raconté.",font=M.font('Black',84),fill=s1); y+=112
     d.text((x+2,y),"L'actu vue par les créateurs, en 90 sec.",font=M.font('Bold',44),fill=s2)
+    for t,qx,qy,qw,sz in qs: quote(im,qx,qy,qw,t,qs_fill[bg],qs_col[bg],sz)
     return im
-def A(): return banner(OR,CR,CR,OR,CR,INK)
-def B(): return banner(CR,OR,INK,CR,INK,OR)
-def C(): return banner(INK,OR,CR,INK,CR,OR)
+QA=[("Je suis en train de mourir.",1500,130,560,52),("C'est juste du papier toilette.",2090,850,440,46),("T'avais fait exprès de la casser.",60,1000,540,46)]
+QC=[("T'avais fait exprès de la casser.",1500,110,520,46),("Je suis en train de mourir.",2065,520,470,44),("Il y a un souci : Alpha.",1560,1000,520,46),("C'est resté, c'est devenu le 30-11.",60,980,520,46),("T'as pas un livre d'économie à me citer ?",90,110,520,46)]
+qs_fill={OR:INK,CR:OR,INK:OR}; qs_col={OR:CR,CR:CR,INK:CR}
+def A(): return banner(OR,CR,CR,OR,CR,INK,QA)
+def B(): return banner(CR,OR,INK,CR,INK,OR,QA)
+def C(): return banner(INK,OR,CR,INK,CR,OR,QC)
 if __name__=='__main__':
     out={}
     for n,fn in (('A',A),('B',B),('C',C)):
