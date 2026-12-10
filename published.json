@@ -655,5 +655,71 @@
   "a_chaud": false,
   "zernio_tiktok": "6b18ece7c4aa0e70cec8fc11",
   "url": null
+ },
+ {
+  "date": "2026-12-10",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "14:37",
+  "streamer": "Anyme023",
+  "title": "Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule au pire moment",
+  "source": "YouTube fTJ90DUgtSU 2957-3022 s (Release sources)",
+  "file": "clips/2026-12-10/tellr_anyme.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#ClipStreamer",
+   "#FouRire",
+   "#Fail",
+   "#Anyme"
+  ],
+  "format": "drole",
+  "force": "fort",
+  "zernio_tiktok": "6b1a3b58f8a840def99150a1",
+  "zernio_youtube": "6b1a3b706e14fafd6ae05512"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "17:19",
+  "streamer": "Amixem",
+  "title": "Extrait de vidéo : chez Amixem, il vise le championnat du monde de finger skate… et Ana Godefroy s'en mêle",
+  "source": "YouTube zrVyz2CqTSs 1002,5-1073,5 s (Release sources)",
+  "file": "clips/2026-12-10/tellr_amixem.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#ClipStreamer",
+   "#FouRire",
+   "#Fail",
+   "#FingerSkate"
+  ],
+  "format": "drole",
+  "force": "moyen",
+  "zernio_tiktok": "6b1a3b6176d73bfc6f2bae65",
+  "zernio_youtube": "6b1a3b71ea5bf3506b6be6b7"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "21:26",
+  "streamer": "Squeezie",
+  "title": "Extrait de vidéo : chez Squeezie, l'imposteur du ballon piégé craque à deux secondes de la fin",
+  "source": "YouTube CnMLdZ_ql0U 1028-1089,6 s (Release sources)",
+  "file": "clips/2026-12-10/tellr_squeezie.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#ClipStreamer",
+   "#FouRire",
+   "#Insolite",
+   "#Squeezie"
+  ],
+  "format": "drole",
+  "force": "fort",
+  "zernio_tiktok": "6b1a3b62c013a80847a9ee1b",
+  "zernio_youtube": "6b1a3b73b7adacd9a3c9f135"
  }
 ]

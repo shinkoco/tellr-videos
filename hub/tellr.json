@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-09",
- "date_label": "mardi 8 décembre",
+ "updated": "2026-12-10T06:45:00+01:00",
+ "date_label": "jeudi 10 décembre",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "3 clips TikTok et 3 Shorts programmés (Locklear, Maghla, MichouOff)",
-  "summary": "Clips gaming/divertissement issus de la Release sources, format drôle et récit.",
+  "headline": "10/12 : 3 clips drôles programmés (Anyme023, Amixem, Squeezie)",
+  "summary": "3 TikTok (14:37, 17:19, 21:26) et 3 Shorts YouTube (14:58, 17:41, 21:44) programmés, tous tirés des sources YouTube de la Release.",
   "today": [
    {
-    "time": "12:59",
+    "time": "14:37",
     "platform": "TikTok",
-    "title": "Locklear · Extrait de vidéo : Locklear et la limonade suspecte dans Shi",
+    "title": "Anyme023 · Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule",
     "status": "programmé"
    },
    {
-    "time": "13:15",
+    "time": "14:58",
     "platform": "YouTube",
-    "title": "Locklear · Extrait de vidéo : Locklear et la limonade suspecte dans Shi",
+    "title": "Anyme023 · Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule",
     "status": "programmé"
    },
    {
-    "time": "18:16",
+    "time": "17:19",
     "platform": "TikTok",
-    "title": "Maghla · Histoire racontée : une nuit glauque dans un château Airbnb ",
+    "title": "Amixem · Extrait de vidéo : le finger skate chez Amixem",
     "status": "programmé"
    },
    {
-    "time": "18:26",
+    "time": "17:41",
     "platform": "YouTube",
-    "title": "Maghla · Histoire racontée : une nuit glauque dans un château Airbnb ",
+    "title": "Amixem · Extrait de vidéo : le finger skate chez Amixem",
     "status": "programmé"
    },
    {
-    "time": "22:23",
+    "time": "21:26",
     "platform": "TikTok",
-    "title": "MichouOff · Extrait de vidéo : le cadeau piégé de MichouOff, du papier t",
+    "title": "Squeezie · Extrait de vidéo : l'imposteur du ballon piégé chez Squeezie",
     "status": "programmé"
    },
    {
-    "time": "22:51",
+    "time": "21:44",
     "platform": "YouTube",
-    "title": "MichouOff · Extrait de vidéo : le cadeau piégé de MichouOff, du papier t",
+    "title": "Squeezie · Extrait de vidéo : l'imposteur du ballon piégé chez Squeezie",
     "status": "programmé"
    }
   ],
@@ -52,10 +52,10 @@
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
-   "followers": 1185,
+   "followers": 1187,
    "goal": 1000,
-   "followers_delta": 67,
-   "followers_note": "1 185 au relevé du 07/12, contre 1 118 le 28/11 (+60 depuis le 30/11) ; croissance lente (+4 entre le 06 et le 07/12).",
+   "followers_delta": 28,
+   "followers_note": "1 187 au relevé du 09/12 (+28 sur 7 jours, contre 1 159 le 02/12) ; YouTube : 14 abonnés.",
    "views_7d": 197049,
    "views_prev_7d": 181357,
    "avg_views": 4505,
@@ -245,9 +245,13 @@
    }
   },
   "notes": [
-   "Clips du jour : 3 (Michou cadeau piégé fort, Maghla récit fort, Locklear moyen). Moments forts trouvés : 2. Twitch non exploré (sources YouTube de la Release utilisées).",
-   "Heures tirées : 12:59, 18:16, 22:23 (Shorts 13:15, 18:26, 22:51). Sources YouTube : 10 reçues, 3 utilisées, 7 en attente (Anyme, Gotaga, Domingo, Amixem, Squeezie, Kameto, Fat Giorno).",
-   "Cadence : forts_trouves 2, 1, 0 sur les 3 derniers jours donc par_jour reste à 3. Réponses aux commentaires et stats détaillées non faites ce passage (lenteur du rendu). Cadrage 16:9 : crops recalés en 1080p."
+   "Format fort du jour : 2 clips sur 3 (Anyme023, Squeezie) ; Amixem = moyen. Moments forts trouvés : 2 (Twitch du jour : clips de 30 à 60 s sans chute, Domingo et JLTomy écartés).",
+   "Aucun clip « à chaud » aujourd'hui : pas d'actu de créateur exploitable dans le top Twitch de la nuit.",
+   "Rotation : fenêtre A entièrement bloquée par la règle des 45 min (11:38 et 12:59 les jours précédents), remplacée par la fenêtre test 14:00-15:30. Heures tirées : 14:37, 17:19, 21:26 ; Shorts 14:58, 17:41, 21:44.",
+   "Sources YouTube : 3 utilisées (Anyme023 fTJ90DUgtSU, Amixem zrVyz2CqTSs, Squeezie CnMLdZ_ql0U), encore exploitables pour d'autres extraits ; 4 en réserve non ouvertes (Domingo, Gotaga, Kameto, Fat Giorno écarté : chaîne de clips) ; 2 demandes ajoutées à todo.txt (Locklear, Théorus).",
+   "YouTube : les 6 Shorts des 08 et 09/12 sont publiés sans erreur ; 3 Shorts programmés aujourd'hui. Le Short ZeratoR du 03/12 dépasse 71 000 vues sur YouTube.",
+   "Réponses : 0 TikTok, 0 YouTube (aucun nouveau commentaire éligible sur les 48 dernières heures).",
+   "Mot grossier coupé des sous-titres dans le clip Amixem (« j'ai fait de la m… »), audio d'origine conservé."
   ],
   "analyses": [
    {
@@ -619,13 +623,13 @@
     "title": "Décryptage : le mode en ligne de GTA VI pas encore annoncé, mais attendu en 2027 selon Blo",
     "duration": null,
     "type": "vidéo",
-    "views": 650,
-    "likes": 3,
+    "views": 691,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
-    "completion": 0.0249
+    "watch": 12.7,
+    "completion": 0.0314
    },
    {
     "date": "2026-12-07T17:31:08.000Z",
@@ -633,13 +637,13 @@
     "title": "Décryptage : GTA VI, le plus grand lancement de l'histoire de PlayStation, selon Sony 🎮 🎥 ",
     "duration": null,
     "type": "vidéo",
-    "views": 720,
+    "views": 736,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
-    "completion": 0.028
+    "watch": 8.4,
+    "completion": 0.0285
    },
    {
     "date": "2026-12-07T11:31:32.000Z",
@@ -647,13 +651,13 @@
     "title": "Réaction : Teddy Riner candidat à la présidentielle, Samuel Étienne réagit à l'annonce 🥋 🎥",
     "duration": null,
     "type": "vidéo",
-    "views": 691,
+    "views": 702,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
-    "completion": 0.024
+    "watch": 8.9,
+    "completion": 0.025
    },
    {
     "date": "2026-12-06T20:30:55.000Z",
@@ -661,13 +665,13 @@
     "title": "Décryptage : GTA VI a généré 3,8 milliards de dollars le jour de sa sortie 🎮 🎥 HugoDécrypt",
     "duration": null,
     "type": "vidéo",
-    "views": 727,
+    "views": 732,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
-    "completion": 0.0153
+    "watch": 9.7,
+    "completion": 0.0151
    },
    {
     "date": "2026-12-06T17:30:56.000Z",
@@ -675,13 +679,13 @@
     "title": "Décryptage : la France est-elle en récession ? L'explication en une minute, d'après l'Inse",
     "duration": null,
     "type": "vidéo",
-    "views": 685,
-    "likes": 3,
+    "views": 698,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
-    "completion": 0.0109
+    "watch": 8.1,
+    "completion": 0.0107
    },
    {
     "date": "2026-12-06T11:31:19.000Z",
@@ -694,7 +698,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
+    "watch": 8.8,
     "completion": 0.0151
    },
    {
@@ -703,13 +707,13 @@
     "title": "Réaction au classement Twitch FR 2026 : Domingo passe de la 14e à la 6e place. 🎥 Domingo e",
     "duration": null,
     "type": "vidéo",
-    "views": 4347,
+    "views": 4369,
     "likes": 26,
     "comments": 0,
     "shares": 1,
     "saves": 1,
-    "watch": null,
-    "completion": 0.0159
+    "watch": 17.9,
+    "completion": 0.016
    },
    {
     "date": "2026-12-05T17:31:10.000Z",
@@ -717,13 +721,13 @@
     "title": "Coulisses de live : comment Étoiles a annoncé son direct dans le tourbus d'Orelsan. 🎥 Étoi",
     "duration": null,
     "type": "vidéo",
-    "views": 722,
+    "views": 728,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
-    "completion": 0.0117
+    "watch": 13.2,
+    "completion": 0.0129
    },
    {
     "date": "2026-12-05T11:30:44.000Z",
@@ -731,12 +735,12 @@
     "title": "Extrait de live : Kameto arrive avec de nouvelles lunettes et son chat s'amuse. 🎥 Kameto e",
     "duration": null,
     "type": "vidéo",
-    "views": 747,
+    "views": 748,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
+    "watch": 6.1,
     "completion": 0.0063
    },
    {
@@ -745,13 +749,13 @@
     "title": "Débat : « bon sens » ou théorie économique ? Sardoche et BadMulch en live. 🎥 Sardoche en l",
     "duration": null,
     "type": "vidéo",
-    "views": 916,
-    "likes": 10,
+    "views": 926,
+    "likes": 11,
     "comments": 1,
-    "shares": 0,
+    "shares": 1,
     "saves": 1,
-    "watch": null,
-    "completion": 0.0173
+    "watch": 15.1,
+    "completion": 0.0171
    },
    {
     "date": "2026-12-04T17:31:27.000Z",
@@ -759,13 +763,13 @@
     "title": "Débat foot : l'OM peut-il viser la Ligue des champions ? Le débrief chez BruceGrannec. 🎥 B",
     "duration": null,
     "type": "vidéo",
-    "views": 714,
+    "views": 731,
     "likes": 6,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
-    "completion": 0.0145
+    "watch": 6.8,
+    "completion": 0.0142
    },
    {
     "date": "2026-12-04T11:31:21.000Z",
@@ -773,13 +777,13 @@
     "title": "Anecdote de live : Joueur du Grenier explique d'où vient la blague du « 30-11 ». 🎥 Joueur ",
     "duration": null,
     "type": "vidéo",
-    "views": 11084,
+    "views": 11167,
     "likes": 154,
     "comments": 7,
     "shares": 4,
     "saves": 27,
-    "watch": null,
-    "completion": 0.0507
+    "watch": 23.4,
+    "completion": 0.0509
    },
    {
     "date": "2026-12-03T20:31:44.000Z",
@@ -787,13 +791,13 @@
     "title": "Débat : solaire ou nucléaire, l'échange en live entre Sardoche et BadMulch. 🎥 Sardoche en ",
     "duration": null,
     "type": "vidéo",
-    "views": 931,
-    "likes": 8,
+    "views": 932,
+    "likes": 9,
     "comments": 0,
     "shares": 2,
     "saves": 2,
-    "watch": null,
-    "completion": 0.041
+    "watch": 18.8,
+    "completion": 0.0409
    },
    {
     "date": "2026-12-03T17:31:49.000Z",
@@ -801,12 +805,12 @@
     "title": "Extrait de live : Michou ouvre des boosters Pokémon et tombe sur deux reprints. 🎥 Michou e",
     "duration": null,
     "type": "vidéo",
-    "views": 736,
+    "views": 739,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
+    "watch": 5.0,
     "completion": 0.0026
    },
    {
@@ -820,7 +824,7 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
+    "watch": 8.5,
     "completion": 0.0138
    },
    {
@@ -834,7 +838,7 @@
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
+    "watch": 10.5,
     "completion": 0.0142
    },
    {
@@ -843,12 +847,12 @@
     "title": "Anecdote de live : ZeratoR raconte comment AlphaCast s'est plongé dans World of Warcraft. ",
     "duration": null,
     "type": "vidéo",
-    "views": 58113,
-    "likes": 2075,
+    "views": 58293,
+    "likes": 2077,
     "comments": 10,
-    "shares": 288,
+    "shares": 289,
     "saves": 132,
-    "watch": null,
+    "watch": 33.6,
     "completion": 0.062
    },
    {
@@ -857,12 +861,12 @@
     "title": "Extrait de live : Domingo fait le point sur ses projets et son envie de streamer. 🎥 Doming",
     "duration": null,
     "type": "vidéo",
-    "views": 5616,
-    "likes": 32,
+    "views": 5631,
+    "likes": 33,
     "comments": 0,
     "shares": 1,
     "saves": 2,
-    "watch": null,
+    "watch": 14.5,
     "completion": 0.0171
    },
    {
@@ -871,12 +875,12 @@
     "title": "Extrait de live : Kameto prévient son chat avant son retour au NRP en 2027. 🎥 Kameto en li",
     "duration": null,
     "type": "vidéo",
-    "views": 1240,
+    "views": 1243,
     "likes": 18,
     "comments": 0,
     "shares": 1,
     "saves": 2,
-    "watch": null,
+    "watch": 12.5,
     "completion": 0.02
    },
    {
@@ -885,12 +889,12 @@
     "title": "Débat foot : Kolo Muani expulsé contre Côme, quelle sanction ? On en parle chez BruceGrann",
     "duration": null,
     "type": "vidéo",
-    "views": 744,
+    "views": 746,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": null,
+    "watch": 4.6,
     "completion": 0.0065
    },
    {
@@ -899,12 +903,12 @@
     "title": "Réaction rugby : le XV de France gagne à 13 contre 15, Rivenzi n'en revient pas. 🎥 Rivenzi",
     "duration": null,
     "type": "vidéo",
-    "views": 1212,
+    "views": 1215,
     "likes": 38,
     "comments": 0,
-    "shares": 4,
+    "shares": 5,
     "saves": 1,
-    "watch": null,
+    "watch": 13.6,
     "completion": 0.0117
    },
    {
@@ -913,12 +917,12 @@
     "title": "À l'Assemblée, la ministre de la Culture répond sur l'Arcom : Jean Massiet réagit en direc",
     "duration": null,
     "type": "vidéo",
-    "views": 2456,
+    "views": 2459,
     "likes": 43,
     "comments": 0,
     "shares": 1,
     "saves": 8,
-    "watch": null,
+    "watch": 17.7,
     "completion": 0.0368
    },
    {
@@ -932,7 +936,7 @@
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": null,
+    "watch": 3.1,
     "completion": 0
    },
    {
@@ -946,7 +950,7 @@
     "comments": 0,
     "shares": 2,
     "saves": 0,
-    "watch": null,
+    "watch": 7.7,
     "completion": 0.006
    },
    {
@@ -1032,6 +1036,90 @@
     "saves": 0,
     "watch": null,
     "completion": 0.0124
+   },
+   {
+    "date": "2026-12-09T21:23:48.000Z",
+    "platform": "TikTok",
+    "title": "Extrait de vidéo : le cadeau piégé de MichouOff, du papier toilette puis le numéro 12 🎥 Mi",
+    "duration": 75,
+    "type": "vidéo",
+    "views": 707,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 6.8,
+    "completion": 0.012
+   },
+   {
+    "date": "2026-12-09T17:16:40.000Z",
+    "platform": "TikTok",
+    "title": "Histoire racontée : une nuit glauque dans un château loué sur Airbnb en Normandie 🎥 Maghla",
+    "duration": 72,
+    "type": "vidéo",
+    "views": 691,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.2,
+    "completion": 0.0121
+   },
+   {
+    "date": "2026-12-09T11:59:43.000Z",
+    "platform": "TikTok",
+    "title": "Extrait de vidéo : Locklear et la limonade suspecte dans Shift at Midnight 🎥 Locklear sur ",
+    "duration": 77,
+    "type": "vidéo",
+    "views": 678,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "watch": 9.7,
+    "completion": 0.0082
+   },
+   {
+    "date": "2026-12-08T19:14:45.000Z",
+    "platform": "TikTok",
+    "title": "Réaction : Clément Viktorovitch analyse la rhétorique de la candidature de Teddy Riner 🎙️ ",
+    "duration": 77,
+    "type": "vidéo",
+    "views": 703,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 2,
+    "watch": 15.2,
+    "completion": 0.0411
+   },
+   {
+    "date": "2026-12-08T15:23:45.000Z",
+    "platform": "TikTok",
+    "title": "Débat de société : faut-il passer au vote par Internet ? Jean Massiet répond à son chat 🗳️",
+    "duration": 57,
+    "type": "vidéo",
+    "views": 2293,
+    "likes": 16,
+    "comments": 1,
+    "shares": 1,
+    "saves": 1,
+    "watch": 15.3,
+    "completion": 0.0194
+   },
+   {
+    "date": "2026-12-08T10:38:42.000Z",
+    "platform": "TikTok",
+    "title": "Extrait de live : pendant une partie de Gukesh, champion du monde d'échecs, le public fait",
+    "duration": 60,
+    "type": "vidéo",
+    "views": 4870,
+    "likes": 149,
+    "comments": 4,
+    "shares": 18,
+    "saves": 9,
+    "watch": 17.2,
+    "completion": 0.0307
    }
   ],
   "followers_history": {
@@ -1075,6 +1163,10 @@
     [
      "2026-12-07",
      1185
+    ],
+    [
+     "2026-12-09",
+     1187
     ]
    ]
   },

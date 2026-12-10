@@ -27,6 +27,12 @@
    "forts_trouves": 2,
    "publies": 3,
    "note": "décision 09/12 : forts_trouves 2,0,1 sur 06-08/12 donc par_jour reste 3"
+  },
+  {
+   "date": "2026-12-10",
+   "forts_trouves": 2,
+   "publies": 3,
+   "note": "2 forts (Anyme023, Squeezie) + 1 moyen (Amixem) ; Twitch du jour sans moment fort (clips courts)"
   }
  ],
  "creneaux_ancien": [
@@ -80,6 +86,20 @@
      "18:26",
      "22:51"
     ]
+   },
+   {
+    "date": "2026-12-10",
+    "heures": [
+     "14:37",
+     "17:19",
+     "21:26"
+    ],
+    "youtube": [
+     "14:58",
+     "17:41",
+     "21:44"
+    ],
+    "note": "fenêtre A remplacée par la fenêtre test 14:00-15:30 (A entièrement bloquée par la règle des 45 min)"
    }
   ]
  }
