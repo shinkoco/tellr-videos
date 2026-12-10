@@ -1,63 +1,36 @@
-import sys; sys.path.insert(0,'/home/claude/tellr-videos/tools')
-import make_tellr as M
+# Bannières YouTube TELLR (2560x1440) — logo officiel + slogan d'origine, tout ferré à gauche
+import re, io, cairosvg
 from PIL import Image, ImageDraw
+import make_tellr as M
 W,H=2560,1440
 SX,SY,SW,SH=507,508,1546,423   # zone visible sur tous les appareils
-OR,CR,INK=M.OR,M.CR,M.INKH
-def rgb(h): return h
-def bub(img,x,y,w,h,fill,flip=False):
-    b=M.bubble_img(w,h,fill)
-    img.alpha_composite(b,(x,y))
-def quote(img,x,y,w,text,fill,col,size=64,who=None):
-    d=ImageDraw.Draw(img); f=M.font('Black',size)
-    lines=M.wrap(d,'« '+text+' »',f,w-110); lh=int(size*1.12)
-    bh=int((60+len(lines)*lh+(60 if who else 30))/0.76)
-    bub(img,x,y,w,bh,fill)
-    yy=y+56
-    if who:
-        d.text((x+55,yy),who.upper(),font=M.font('Bold',30),fill=INK if fill==OR else CR); yy+=52
-    for l in lines: d.text((x+55,yy),l,font=f,fill=col); yy+=lh
-    return bh
-def A():  # fond orange, logo crème ferré à gauche, bulles sur les côtés
-    im=Image.new('RGBA',(W,H),OR); d=ImageDraw.Draw(im)
-    wm=M.wordmark_img(560,CR); im.alpha_composite(wm,(SX,SY+10))
-    y=SY+10+wm.height+34
-    d.text((SX+4,y),"Le live, raconté.",font=M.font('Black',76),fill=CR)
-    d.text((SX+4,y+100),"Les meilleurs moments des lives et de YouTube, chaque jour.",font=M.font('Medium',36),fill=INK)
-    quote(im,1500,130,560,"Je suis en train de mourir.",INK,CR,52)
-    quote(im,2090,850,440,"C'est juste du papier toilette.",INK,CR,46)
-    quote(im,60,1000,540,"T'avais fait exprès de la casser.",INK,CR,46)
+OR,CR,INK='#EF4A23','#FFF6EC','#1A1A1A'
+SRC=open('brand/lk_1_horizontal_FFF6EC.svg').read()
+SRC=re.sub(r'<rect[^>]*/>','',SRC,count=1)
+def lockup(width,icon,txt,hole):
+    s=SRC.replace('fill="#EF4A23"','fill="@I"').replace('fill="#FFF6EC"','fill="@H"').replace('fill="#1A1A1A"','fill="@T"')
+    s=s.replace('@I',icon).replace('@H',hole).replace('@T',txt)
+    png=cairosvg.svg2png(bytestring=s.encode(),output_width=width*3)
+    im=Image.open(io.BytesIO(png)).convert('RGBA'); im=im.crop(im.getbbox())
+    return im.resize((width,int(im.height*width/im.width)),Image.LANCZOS)
+def banner(bg,icon,txt,hole,s1,s2,x=SX):
+    im=Image.new('RGBA',(W,H),bg); d=ImageDraw.Draw(im)
+    lk=lockup(640,icon,txt,hole)
+    y=SY+4; im.alpha_composite(lk,(x,y)); y+=lk.height+40
+    d.text((x+2,y),"Le live, raconté.",font=M.font('Black',84),fill=s1); y+=112
+    d.text((x+2,y),"L'actu vue par les créateurs, en 90 sec.",font=M.font('Bold',44),fill=s2)
     return im
-def B():  # fond crème, grande bulle orange (marque) à gauche
-    im=Image.new('RGBA',(W,H),CR); d=ImageDraw.Draw(im)
-    bub(im,SX-30,SY-20,620,400,OR)
-    wm=M.wordmark_img(440,CR); im.alpha_composite(wm,(SX+50,SY+40))
-    d.text((SX+54,SY+40+wm.height+24),"Le live, raconté.",font=M.font('Black',44),fill=CR)
-    x=SX+660
-    d.text((x,SY+30),"Chaque jour,",font=M.font('Black',64),fill=INK)
-    d.text((x,SY+112),"les meilleurs moments",font=M.font('Black',64),fill=INK)
-    d.text((x,SY+194),"des lives et de YouTube.",font=M.font('Black',64),fill=OR)
-    quote(im,1500,120,560,"Je suis en train de mourir.",OR,CR,50)
-    quote(im,2090,900,440,"C'est juste du papier toilette.",OR,CR,44)
-    quote(im,60,980,540,"T'avais fait exprès de la casser.",OR,CR,44)
-    return im
-def C():  # fond noir, logo orange, bulles orange comme la grille TikTok
-    im=Image.new('RGBA',(W,H),INK); d=ImageDraw.Draw(im)
-    wm=M.wordmark_img(560,OR); im.alpha_composite(wm,(SX,SY+10))
-    y=SY+10+wm.height+34
-    d.text((SX+4,y),"Le live, raconté.",font=M.font('Black',76),fill=CR)
-    d.text((SX+4,y+100),"Clash · anecdotes · réactions",font=M.font('Bold',40),fill=OR)
-    for t,x,y in (("T'avais fait exprès de la casser.",1500,110),("Je suis en train de mourir.",2090,520),("Il y a un souci : Alpha.",1560,1000),("C'est resté, c'est devenu le 30-11.",60,980),("T'as pas un livre d'économie à me citer ?",90,110)):
-        quote(im,x,y,520,t,OR,CR,46)
-    return im
-outs={}
-for n,fn in (('A',A),('B',B),('C',C)):
-    im=fn(); im.convert('RGB').save(f'/tmp/ban/tellr_banniere_{n}.png'); outs[n]=im
-# aperçu avec la zone de sécurité (pointillés) + simulation mobile
-sheet=Image.new('RGB',(1280*3+40,720+560),(30,30,30))
-for i,(n,im) in enumerate(outs.items()):
-    p=im.convert('RGB').resize((1280,720)); d=ImageDraw.Draw(p)
-    d.rectangle([SX/2,SY/2,(SX+SW)/2,(SY+SH)/2],outline=(255,255,0),width=3)
-    sheet.paste(p,(i*1300,0))
-    m=im.convert('RGB').crop((SX,SY,SX+SW,SY+SH)).resize((1280,int(1280*SH/SW))); sheet.paste(m,(i*1300,740))
-sheet.resize((sheet.width//2,sheet.height//2)).save('/tmp/ban/apercu.png')
+def A(): return banner(OR,CR,CR,OR,CR,INK)
+def B(): return banner(CR,OR,INK,CR,INK,OR)
+def C(): return banner(INK,OR,CR,INK,CR,OR)
+if __name__=='__main__':
+    out={}
+    for n,fn in (('A',A),('B',B),('C',C)):
+        im=fn(); im.convert('RGB').save(f'brand/youtube/tellr_banniere_{n}.png'); out[n]=im
+    sheet=Image.new('RGB',(1280*3+40,720+560),(30,30,30))
+    for i,(n,im) in enumerate(out.items()):
+        p=im.convert('RGB').resize((1280,720)); d=ImageDraw.Draw(p)
+        d.rectangle([SX/2,SY/2,(SX+SW)/2,(SY+SH)/2],outline=(255,255,0),width=3)
+        sheet.paste(p,(i*1300,0))
+        m=im.convert('RGB').crop((SX,SY,SX+SW,SY+SH)).resize((1280,int(1280*SH/SW))); sheet.paste(m,(i*1300,740))
+    sheet.resize((sheet.width//2,sheet.height//2)).save('/tmp/ban/apercu.png')
