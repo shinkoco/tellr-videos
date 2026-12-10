@@ -171,7 +171,7 @@ def hook_png(spec, path, faces=()):
         y += lh
     # logo TellR dans la bulle, aligné à droite sur la ligne du nom (option A, 09/12)
     wm = wordmark_img(110, CR)
-    img.alpha_composite(wm, (bx + bw - pad - wm.width, top + 40 + tail))
+    img.alpha_composite(wm, (bx + bw - pad - wm.width - (70 if flip else 0), top + 40 + tail + (14 if flip else 0)))
     img.save(path)
 
 
