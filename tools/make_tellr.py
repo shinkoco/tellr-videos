@@ -119,7 +119,7 @@ def _hook_layout(d, spec, size, maxlines, bw, top):
 
 def hook_png(spec, path, faces=()):
     """Accroche (encart A) : bulle orange compacte (2-3 lignes) en haut à gauche, logo TellR dans la bulle.
-    Contrôle visage (10/12) : on essaie le haut (3 hauteurs, 4 tailles de texte) ; si un visage gêne, la bulle passe
+    Contrôle visage (10/12) : on essaie le haut (y=240, marge de sécurité TikTok, 4 tailles de texte) ; si un visage gêne, la bulle passe
     SOUS le visage (pointe vers le haut) au-dessus des sous-titres ; sinon alerte."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -129,7 +129,7 @@ def hook_png(spec, path, faces=()):
     def hits(top, bh):
         return any(not (bx + bw < fx - M or bx > fx + fw + M or top + bh < fy - M or top > fy + fh + M) for fx, fy, fw, fh in faces)
     cands = []
-    for top in (SAFE_T - 60, SAFE_T - 120, SAFE_T - 180):
+    for top in (SAFE_T - 60,):  # JAMAIS plus haut : la barre de recherche TikTok occupe y<240
         for size in (60, 54, 48, 44):
             cands.append((top, size, False))
     if faces:
@@ -169,9 +169,6 @@ def hook_png(spec, path, faces=()):
     for l in lines:
         d.text((bx + pad, y), l, font=fq, fill=CR)
         y += lh
-    # logo TellR dans la bulle, aligné à droite sur la ligne du nom (option A, 09/12)
-    wm = wordmark_img(110, CR)
-    img.alpha_composite(wm, (bx + bw - pad - wm.width - (70 if flip else 0), top + 40 + tail + (14 if flip else 0)))
     img.save(path)
 
 
@@ -195,15 +192,21 @@ def caption_png(text, path):
 
 
 def tag_png(spec, path):
-    """Pendant le clip : badge TellR en haut à droite + crédit du streamer en haut à gauche."""
+    """Après l'accroche : crédit de la source en haut à gauche (le badge TellR est dans badge.png, visible tout le clip)."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    img.alpha_composite(badge_img(140), (SAFE_R - 140, SAFE_T))
     d = ImageDraw.Draw(img)
     src = spec.get("source", spec["guest"])
     f = font("Bold", 32)
     tw = d.textlength(src, font=f)
     d.rounded_rectangle([SAFE_L, SAFE_T + 10, SAFE_L + tw + 44, SAFE_T + 66], 28, fill=(0, 0, 0, 140))
     d.text((SAFE_L + 22, SAFE_T + 18), src, font=f, fill=(255, 255, 255))
+    img.save(path)
+
+
+def badge_png(path):
+    """Petit badge TellR en haut à droite, visible dès la 1re seconde (décision 10/12)."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    img.alpha_composite(badge_img(140), (SAFE_R - 140, SAFE_T))
     img.save(path)
 
 
@@ -283,17 +286,19 @@ def main(spec_path, out):
         frs.append(fr)
     hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))
     tag_png(spec, os.path.join(tmp, "tag.png"))
-    inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png")], [], "0:v"
+    badge_png(os.path.join(tmp, "badge.png"))
+    inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png"), "-i", os.path.join(tmp, "badge.png")], [], "0:v"
     slide = f"if(lt(t,{hook_s}),0,-(t-{hook_s})*2600)"
     filt.append(f"[{last}][1:v]overlay=0:'{slide}':enable='lt(t,{hook_s + 0.5})'[v1]"); last = "v1"
     filt.append(f"[{last}][2:v]overlay=0:0:enable='gte(t,{hook_s})'[v2]"); last = "v2"
+    filt.append(f"[{last}][3:v]overlay=0:0[v3]"); last = "v3"
     caps = sorted(spec.get("captions", []), key=lambda c: c[0])
     caps = [[a, min(b, caps[i + 1][0] - 0.02) if i + 1 < len(caps) else b, t] for i, (a, b, t) in enumerate(caps)]
     for i, (a, b, text) in enumerate(caps):
         p = os.path.join(tmp, f"c{i}.png")
         caption_png(text, p)
         inputs += ["-i", p]
-        idx = 3 + i
+        idx = 4 + i
         filt.append(f"[{last}][{idx}:v]overlay=0:{spec.get('caption_y',1300)}:enable='between(t,{a},{b})'[c{i}]"); last = f"c{i}"
     clip = os.path.join(tmp, "clip.mp4")
     run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt), "-map", f"[{last}]", "-map", "0:a",

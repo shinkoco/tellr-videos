@@ -230,3 +230,5 @@ CONTRÔLE VISAGE v2 (10/12, après retour de Mathieu : bulle sur le visage de Ma
 
 ## À PLANIFIER : migration Zernio API v1 -> v2 (annonce du 10/12)
 La v1 reste supportée jusqu au 07/03/2027. Plan : migrer en janvier 2027 (même clé, même données), une chaîne test d abord, vérifier qu un clip se programme, puis les autres. Serveur MCP v2 : https://mcp.zernio.com/v2/mcp. Rien à faire avant.
+
+MARGES DE SÉCURITÉ (10/12, Mathieu) : la bulle d accroche ne monte JAMAIS au-dessus de y=240 (barre de recherche TikTok). Logo TellR retiré de la grande bulle ; petit badge TellR en haut à droite visible dès la 1re seconde et tout le clip.
