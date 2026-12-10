@@ -227,3 +227,6 @@ Retour au clash / anecdote / réaction : les « actu moyen » (Hugo, Samuel, jou
 ENCART : bulle d'accroche réduite (2-3 lignes, ~35 % de la hauteur actuelle) avec contrôle visage (mediapipe) : si recouvrement, repositionner ou réduire. Option A choisie par Mathieu le 08/12 et en place dans make_tellr.py (YuNet : tools/models/yunet.onnx ; message « ALERTE » si un visage reste recouvert, à vérifier). Résultats à comparer sur 6 clips.
 
 CONTRÔLE VISAGE v2 (10/12, après retour de Mathieu : bulle sur le visage de Maghla/Amixem) : 3 images (0,4 / 1,4 / 2,6 s), seuil YuNet 0,5, marge 24 px ; si le haut est occupé, la bulle passe SOUS le visage (pointe vers le haut) au-dessus des sous-titres. Un message « ALERTE » dans la sortie de make_tellr.py = bulle sur un visage ou détecteur absent : ne PAS publier tel quel, raccourcir le hook et relancer. Limite connue : visage très penché/yeux fermés parfois non détecté → toujours regarder l'image à 1 s avant de programmer.
+
+## À PLANIFIER : migration Zernio API v1 -> v2 (annonce du 10/12)
+La v1 reste supportée jusqu au 07/03/2027. Plan : migrer en janvier 2027 (même clé, même données), une chaîne test d abord, vérifier qu un clip se programme, puis les autres. Serveur MCP v2 : https://mcp.zernio.com/v2/mcp. Rien à faire avant.
