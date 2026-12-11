@@ -721,5 +721,71 @@
   "force": "fort",
   "zernio_tiktok": "6b1a3b62c013a80847a9ee1b",
   "zernio_youtube": "6b1a3b73b7adacd9a3c9f135"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "11:22",
+  "streamer": "Kameto",
+  "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
+  "source": "YouTube lEjqxwj0lps 462-523,5 s (Release sources, recomposé visage en bas)",
+  "file": "clips/2026-12-11/tellr_kameto.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Kameto",
+   "#GTA6",
+   "#AnecdoteDeStreamer",
+   "#TwitchFR"
+  ],
+  "format": "actu",
+  "force": "moyen",
+  "zernio_tiktok": "6b1b8f367b0ffcc917dd25fb",
+  "zernio_youtube": "6b1b8f4b72054a714e4ad2eb"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "16:08",
+  "streamer": "Gotaga",
+  "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
+  "source": "YouTube L38q9KHfQgY 11726-11792 s (Release sources)",
+  "file": "clips/2026-12-11/tellr_gotaga.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Gotaga",
+   "#AnecdoteDeStreamer",
+   "#TwitchFR",
+   "#Fortnite"
+  ],
+  "format": "recit",
+  "force": "moyen",
+  "zernio_tiktok": "6b1b8f47a5ae336e1d5ac0cc",
+  "zernio_youtube": "6b1b8f4d3dd6ae62b3556fd3"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "20:27",
+  "streamer": "Domingo",
+  "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
+  "source": "YouTube t5kiStQM2ls 2449,5-2511,6 s (Release sources)",
+  "file": "clips/2026-12-11/tellr_domingo.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Domingo",
+   "#AnecdoteDeStreamer",
+   "#TwitchFR",
+   "#MomentDrole"
+  ],
+  "format": "debat",
+  "force": "fort",
+  "zernio_tiktok": "6b1b8f4972054a714e4ad2da",
+  "zernio_youtube": "6b1b8f4e3dd6ae62b3556fdb"
  }
 ]

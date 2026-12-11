@@ -4,43 +4,43 @@
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "10/12 : 3 clips drôles programmés (Anyme023, Amixem, Squeezie)",
-  "summary": "3 TikTok (14:37, 17:19, 21:26) et 3 Shorts YouTube (14:58, 17:41, 21:44) programmés, tous tirés des sources YouTube de la Release.",
+  "headline": "11/12 : 3 clips programmés (Kameto, Gotaga, Domingo)",
+  "summary": "3 TikTok et 3 Shorts programmés en rotation (11:22, 16:08, 20:27) ; sources YouTube de la Release.",
   "today": [
    {
-    "time": "14:37",
+    "time": "11:22",
     "platform": "TikTok",
-    "title": "Anyme023 · Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule",
+    "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
     "status": "programmé"
    },
    {
-    "time": "14:58",
+    "time": "11:49",
     "platform": "YouTube",
-    "title": "Anyme023 · Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule",
+    "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
     "status": "programmé"
    },
    {
-    "time": "17:19",
+    "time": "16:08",
     "platform": "TikTok",
-    "title": "Amixem · Extrait de vidéo : le finger skate chez Amixem",
+    "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
     "status": "programmé"
    },
    {
-    "time": "17:41",
+    "time": "16:31",
     "platform": "YouTube",
-    "title": "Amixem · Extrait de vidéo : le finger skate chez Amixem",
+    "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
     "status": "programmé"
    },
    {
-    "time": "21:26",
+    "time": "20:27",
     "platform": "TikTok",
-    "title": "Squeezie · Extrait de vidéo : l'imposteur du ballon piégé chez Squeezie",
+    "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
     "status": "programmé"
    },
    {
-    "time": "21:44",
+    "time": "20:52",
     "platform": "YouTube",
-    "title": "Squeezie · Extrait de vidéo : l'imposteur du ballon piégé chez Squeezie",
+    "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
     "status": "programmé"
    }
   ],
@@ -245,13 +245,15 @@
    }
   },
   "notes": [
-   "Format fort du jour : 2 clips sur 3 (Anyme023, Squeezie) ; Amixem = moyen. Moments forts trouvés : 2 (Twitch du jour : clips de 30 à 60 s sans chute, Domingo et JLTomy écartés).",
-   "Aucun clip « à chaud » aujourd'hui : pas d'actu de créateur exploitable dans le top Twitch de la nuit.",
-   "Rotation : fenêtre A entièrement bloquée par la règle des 45 min (11:38 et 12:59 les jours précédents), remplacée par la fenêtre test 14:00-15:30. Heures tirées : 14:37, 17:19, 21:26 ; Shorts 14:58, 17:41, 21:44.",
-   "Sources YouTube : 3 utilisées (Anyme023 fTJ90DUgtSU, Amixem zrVyz2CqTSs, Squeezie CnMLdZ_ql0U), encore exploitables pour d'autres extraits ; 4 en réserve non ouvertes (Domingo, Gotaga, Kameto, Fat Giorno écarté : chaîne de clips) ; 2 demandes ajoutées à todo.txt (Locklear, Théorus).",
-   "YouTube : les 6 Shorts des 08 et 09/12 sont publiés sans erreur ; 3 Shorts programmés aujourd'hui. Le Short ZeratoR du 03/12 dépasse 71 000 vues sur YouTube.",
-   "Réponses : 0 TikTok, 0 YouTube (aucun nouveau commentaire éligible sur les 48 dernières heures).",
-   "Mot grossier coupé des sous-titres dans le clip Amixem (« j'ai fait de la m… »), audio d'origine conservé."
+   "Heures tirées (rotation) : TikTok 11:22, 16:08, 20:27 ; Shorts 11:49, 16:31, 20:52.",
+   "Format fort : 1 sur 3 (Domingo, clash d'équipe) ; moments forts trouvés : 1. Twitch du jour = clips de moins de 60 s, Release YouTube seule source ; Gotaga et Kameto pris comme meilleurs candidats restants (règle des 3).",
+   "Aucun clip à chaud aujourd'hui.",
+   "Kameto : mise en page recomposée (jeu en haut, caméra en bas) pour que la bulle ne cache pas son visage.",
+   "Domingo : propos grossier « je vais vous niquer » gardé tel quel dans les sous-titres (citation fidèle).",
+   "Sources YouTube : 3 utilisées (Gotaga, Domingo, Kameto) ; Fat Giorno écartée (compte de clips) et Théorus écartée (inaudible) ; restent Locklear pBEGQpeh2a0 et d'autres passages des sources du jour. Recherche de nouvelles sources : uniquement des comptes de clips, rien ajouté à todo.txt.",
+   "Shorts du 10/12 : 3 publiés sans erreur.",
+   "Réponses : 0 TikTok, 0 YouTube (pas de passage sur les commentaires ce matin).",
+   "Stats (growth, videos) non rafraîchies ce passage."
   ],
   "analyses": [
    {

@@ -33,6 +33,12 @@
    "forts_trouves": 2,
    "publies": 3,
    "note": "2 forts (Anyme023, Squeezie) + 1 moyen (Amixem) ; Twitch du jour sans moment fort (clips courts)"
+  },
+  {
+   "date": "2026-12-11",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 fort (Domingo) + 2 moyens (Gotaga, Kameto) ; Twitch du jour sans moment long, Release YouTube seule source exploitable"
   }
  ],
  "creneaux_ancien": [
@@ -100,6 +106,19 @@
      "21:44"
     ],
     "note": "fenêtre A remplacée par la fenêtre test 14:00-15:30 (A entièrement bloquée par la règle des 45 min)"
+   },
+   {
+    "date": "2026-12-11",
+    "heures": [
+     "11:22",
+     "16:08",
+     "20:27"
+    ],
+    "youtube": [
+     "11:49",
+     "16:31",
+     "20:52"
+    ]
    }
   ]
  }
