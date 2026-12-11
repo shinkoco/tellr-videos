@@ -1,0 +1,116 @@
+{
+ "src": "/home/claude/src/t5kiStQM2ls.mp4",
+ "start": 169.5,
+ "end": 231.6,
+ "crop": [
+  0,
+  0,
+  608,
+  1080
+ ],
+ "guest": "Domingo",
+ "category": "Humour",
+ "hook": "Ils foutent quoi, les mecs du chantier ?",
+ "context": "Domingo et ses amis bâtissent une pyramide dans un jeu de gestion. Les briques n'avancent pas, et chacun accuse l'autre.",
+ "source": "Domingo · YouTube",
+ "takeaway": "Dans une équipe, accuser les autres va plus vite que de vérifier qui travaille vraiment.",
+ "captions": [
+  [
+   0.4,
+   2.8,
+   "Ils ne posent pas assez de *briques*"
+  ],
+  [
+   3.9,
+   4.4,
+   "*Quoi* ?"
+  ],
+  [
+   4.4,
+   8.7,
+   "On peut poser *30 par 30* avec le chariot"
+  ],
+  [
+   13.1,
+   15.3,
+   "Mais les gars, *3-4 heures* !"
+  ],
+  [
+   15.3,
+   18.5,
+   "Trois poseurs, ils en brûlent *pas une*"
+  ],
+  [
+   22.6,
+   25.5,
+   "Frérot, qu'est-ce que tu nous *racontes* ?"
+  ],
+  [
+   25.5,
+   27.2,
+   "J'en pose *24* !"
+  ],
+  [
+   27.2,
+   30.2,
+   "Une vraie *entreprise*, on accuse des mecs"
+  ],
+  [
+   30.5,
+   32.3,
+   "Ils foutent quoi, les mecs du *chantier* ?"
+  ],
+  [
+   32.3,
+   33.2,
+   "C'est les gars du *bureau*"
+  ],
+  [
+   34.5,
+   37.1,
+   "*Dépensez* pas, s'il vous plaît"
+  ],
+  [
+   39.5,
+   43.2,
+   "On va prendre la *roue*. C'est 500."
+  ],
+  [
+   47.3,
+   49.6,
+   "Vous avez *dépensé*, je vais vous niquer !"
+  ],
+  [
+   49.6,
+   53.6,
+   "T'as acheté *70 balles* !"
+  ],
+  [
+   53.6,
+   57.1,
+   "On parle au *présent*"
+  ],
+  [
+   57.1,
+   57.8,
+   "T'as *raison*"
+  ],
+  [
+   57.8,
+   60.2,
+   "Les gars, on parle au *présent*"
+  ],
+  [
+   60.2,
+   62.1,
+   "Ah non, attends, *frère*"
+  ]
+ ],
+ "zooms": [
+  [
+   27.2,
+   32.3
+  ]
+ ],
+ "caption_y": 1000
+}

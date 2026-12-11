@@ -1,0 +1,79 @@
+{
+ "src": "/home/claude/src/kameto_v.mp4",
+ "start": 2.0,
+ "end": 63.5,
+ "guest": "Kameto",
+ "category": "Jeu vidéo",
+ "hook": "Il faut juste pas y penser aux 30 FPS.",
+ "context": "En live, Kameto découvre GTA VI sur console et règle les options avec les conseils de son chat.",
+ "source": "Kameto · YouTube",
+ "takeaway": "Sur console, un nouveau jeu se règle souvent : le chat aide à trouver les bonnes options.",
+ "captions": [
+  [
+   2.0,
+   3.6,
+   "Le jeu est vraiment *beau*"
+  ],
+  [
+   3.6,
+   6.0,
+   "Quand il va sortir sur *PC*"
+  ],
+  [
+   6.0,
+   9.6,
+   "ça va être *n'importe quoi*, frère"
+  ],
+  [
+   9.6,
+   11.2,
+   "Enlève le flou *cinétique*"
+  ],
+  [
+   11.2,
+   13.5,
+   "Il y a des *options* à changer"
+  ],
+  [
+   14.0,
+   17.5,
+   "Si il y en a d'autres, *dites-moi*"
+  ],
+  [
+   17.5,
+   20.4,
+   "Soyez *sûrs* de vos options"
+  ],
+  [
+   21.0,
+   22.9,
+   "Intensité du flou *cinétique*"
+  ],
+  [
+   28.8,
+   31.5,
+   "Je le mets à *1* au lieu de 3"
+  ],
+  [
+   41.3,
+   42.8,
+   "Non, mais *0*"
+  ],
+  [
+   43.1,
+   46.2,
+   "Vous avez l'air d'être *sûrs*, je mets 0"
+  ],
+  [
+   48.4,
+   51.1,
+   "Le jeu est sorti il y a *10 minutes*"
+  ],
+  [
+   52.1,
+   54.6,
+   "Pour ceux qui ont mis des *VPN*"
+  ]
+ ],
+ "caption_y": 1020
+}
