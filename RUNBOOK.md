@@ -234,3 +234,5 @@ La v1 reste supportée jusqu au 07/03/2027. Plan : migrer en janvier 2027 (même
 MARGES DE SÉCURITÉ (10/12, Mathieu) : la bulle d accroche ne monte JAMAIS au-dessus de y=240 (barre de recherche TikTok). Logo TellR retiré de la grande bulle ; petit badge TellR en haut à droite visible dès la 1re seconde et tout le clip.
 
 ACCROCHE LISIBLE EN VIGNETTE (10/12) : hook de 8 mots max ; bulle 700 px de large, texte 76 à 58 px (HOOK_SIZES/HOOK_BW dans make_tellr.py). La grille TikTok doit se lire sans ouvrir la vidéo. HASHTAG CRÉATEUR : --streamer obligatoire (voir HASHTAGS.md).
+
+BADGE TELLR (11/12, Mathieu) : pendant l'accroche (3 s) = SEULEMENT la bulle d'accroche, jamais le badge TellR collé à la bulle. Le badge TellR apparaît en haut à droite dès que la bulle est partie (3,5 s) et reste jusqu'à la fin (annule la règle « visible dès la 1re seconde » du 10/12).

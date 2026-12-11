@@ -66,3 +66,5 @@
 - Avant de programmer : regarder l'image à 1 s de chaque clip. Bulle sur un visage ou « ALERTE » dans make_tellr.py = refaire (hook plus court), jamais publier.
 - Hashtags (10/12) : TOUJOURS --streamer "#Createur" dans tools/hashtags.py (5 TikTok en tout dont celui du créateur). Voir HASHTAGS.md.
 - Accroche (10/12, Mathieu) : 8 mots MAX (~45 caractères), lisible en vignette ; bulle plus large + gros texte (make_tellr.py le fait). Ex. « T'avais fait exprès de la casser. » et non la phrase entière.
+
+BADGE TELLR (11/12, Mathieu) : pendant l'accroche (3 s) = SEULEMENT la bulle d'accroche, jamais le badge TellR collé à la bulle. Le badge TellR apparaît en haut à droite dès que la bulle est partie (3,5 s) et reste jusqu'à la fin (annule la règle « visible dès la 1re seconde » du 10/12).

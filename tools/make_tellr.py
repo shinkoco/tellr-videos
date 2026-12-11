@@ -210,7 +210,7 @@ def tag_png(spec, path):
 
 
 def badge_png(path):
-    """Petit badge TellR en haut à droite, visible dès la 1re seconde (décision 10/12)."""
+    """Petit badge TellR en haut à droite, visible APRÈS l'accroche, jusqu'à la fin (décision 11/12)."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     img.alpha_composite(badge_img(140), (SAFE_R - 140, SAFE_T))
     img.save(path)
@@ -297,7 +297,7 @@ def main(spec_path, out):
     slide = f"if(lt(t,{hook_s}),0,-(t-{hook_s})*2600)"
     filt.append(f"[{last}][1:v]overlay=0:'{slide}':enable='lt(t,{hook_s + 0.5})'[v1]"); last = "v1"
     filt.append(f"[{last}][2:v]overlay=0:0:enable='gte(t,{hook_s})'[v2]"); last = "v2"
-    filt.append(f"[{last}][3:v]overlay=0:0[v3]"); last = "v3"
+    filt.append(f"[{last}][3:v]overlay=0:0:enable='gte(t,{hook_s + 0.5})'[v3]"); last = "v3"
     caps = sorted(spec.get("captions", []), key=lambda c: c[0])
     caps = [[a, min(b, caps[i + 1][0] - 0.02) if i + 1 < len(caps) else b, t] for i, (a, b, t) in enumerate(caps)]
     for i, (a, b, text) in enumerate(caps):
