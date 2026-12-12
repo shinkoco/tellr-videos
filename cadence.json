@@ -39,6 +39,12 @@
    "forts_trouves": 1,
    "publies": 3,
    "note": "1 fort (Domingo) + 2 moyens (Gotaga, Kameto) ; Twitch du jour sans moment long, Release YouTube seule source exploitable"
+  },
+  {
+   "date": "2026-12-12",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 fort (Squeezie, bluff entre invités) + 2 moyens (Locklear, Amixem) ; Twitch du jour sans moment long, Release YouTube seule source exploitable"
   }
  ],
  "creneaux_ancien": [
@@ -118,6 +124,19 @@
      "11:49",
      "16:31",
      "20:52"
+    ]
+   },
+   {
+    "date": "2026-12-12",
+    "heures": [
+     "12:51",
+     "18:11",
+     "22:34"
+    ],
+    "youtube": [
+     "13:14",
+     "18:38",
+     "23:02"
     ]
    }
   ]

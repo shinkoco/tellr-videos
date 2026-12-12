@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-10T06:45:00+01:00",
+ "updated": "2026-12-12T06:50:00+01:00",
  "date_label": "jeudi 10 décembre",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "11/12 : 3 clips programmés (Kameto, Gotaga, Domingo)",
-  "summary": "3 TikTok et 3 Shorts programmés en rotation (11:22, 16:08, 20:27) ; sources YouTube de la Release.",
+  "headline": "3 clips programmés aujourd'hui (Locklear, Amixem, Squeezie)",
+  "summary": "12/12 : 3 TikTok (12:51, 18:11, 22:34) et 3 Shorts YouTube (13:14, 18:38, 23:02) programmés, tous en divertissement ; 1 clip de format fort.",
   "today": [
    {
-    "time": "11:22",
+    "time": "12:51",
     "platform": "TikTok",
-    "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
+    "title": "Extrait de vidéo : Locklear et ses amis avancent en équipe dans « Fart Together »… et c'est le chaos.",
     "status": "programmé"
    },
    {
-    "time": "11:49",
+    "time": "13:14",
     "platform": "YouTube",
-    "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
+    "title": "Extrait de vidéo : Locklear et ses amis avancent en équipe dans « Fart Together »… et c'est le chaos.",
     "status": "programmé"
    },
    {
-    "time": "16:08",
+    "time": "18:11",
     "platform": "TikTok",
-    "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
+    "title": "Extrait de vidéo : chez Amixem, une candidate annonce au jury qu'elle reviendra dans quelques heures.",
     "status": "programmé"
    },
    {
-    "time": "16:31",
+    "time": "18:38",
     "platform": "YouTube",
-    "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
+    "title": "Extrait de vidéo : chez Amixem, une candidate annonce au jury qu'elle reviendra dans quelques heures.",
     "status": "programmé"
    },
    {
-    "time": "20:27",
+    "time": "22:34",
     "platform": "TikTok",
-    "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
+    "title": "Extrait de vidéo : chez Squeezie, « Qui aura l'objet piégé ? » tourne au bluff général.",
     "status": "programmé"
    },
    {
-    "time": "20:52",
+    "time": "23:02",
     "platform": "YouTube",
-    "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
+    "title": "Extrait de vidéo : chez Squeezie, « Qui aura l'objet piégé ? » tourne au bluff général.",
     "status": "programmé"
    }
   ],
@@ -52,10 +52,10 @@
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
-   "followers": 1187,
+   "followers": 1188,
    "goal": 1000,
-   "followers_delta": 28,
-   "followers_note": "1 187 au relevé du 09/12 (+28 sur 7 jours, contre 1 159 le 02/12) ; YouTube : 14 abonnés.",
+   "followers_delta": 6,
+   "followers_note": "1 188 au relevé du 11/12 (+6 sur 7 jours, contre 1 182 le 04/12).",
    "views_7d": 197049,
    "views_prev_7d": 181357,
    "avg_views": 4505,
@@ -245,15 +245,11 @@
    }
   },
   "notes": [
-   "Heures tirées (rotation) : TikTok 11:22, 16:08, 20:27 ; Shorts 11:49, 16:31, 20:52.",
-   "Format fort : 1 sur 3 (Domingo, clash d'équipe) ; moments forts trouvés : 1. Twitch du jour = clips de moins de 60 s, Release YouTube seule source ; Gotaga et Kameto pris comme meilleurs candidats restants (règle des 3).",
-   "Aucun clip à chaud aujourd'hui.",
-   "Kameto : mise en page recomposée (jeu en haut, caméra en bas) pour que la bulle ne cache pas son visage.",
-   "Domingo : propos grossier « je vais vous niquer » gardé tel quel dans les sous-titres (citation fidèle).",
-   "Sources YouTube : 3 utilisées (Gotaga, Domingo, Kameto) ; Fat Giorno écartée (compte de clips) et Théorus écartée (inaudible) ; restent Locklear pBEGQpeh2a0 et d'autres passages des sources du jour. Recherche de nouvelles sources : uniquement des comptes de clips, rien ajouté à todo.txt.",
-   "Shorts du 10/12 : 3 publiés sans erreur.",
-   "Réponses : 0 TikTok, 0 YouTube (pas de passage sur les commentaires ce matin).",
-   "Stats (growth, videos) non rafraîchies ce passage."
+   "Heures tirées (rotation) : TikTok 12:51, 18:11, 22:34 ; Shorts 13:14, 18:38, 23:02 (fenêtres A, B, C ; contraintes des 45 min de la veille et de l'avant-veille respectées).",
+   "Format fort : 1 sur 3 (Squeezie, bluff entre invités) ; moments forts trouvés : 1. Twitch du jour = clips de moins de 60 s, Release YouTube seule source ; Locklear et Amixem pris comme meilleurs candidats restants (règle des 3), Amixem en plans larges, sous-titres Whisper partiels.",
+   "Contrôle visuel : bulle d'accroche très proche du front de Squeezie (alerte automatique), accroche raccourcie ; Amixem accroche changée pour éviter les lunettes d'une jurée.",
+   "Sources YouTube : 3 extraits utilisés (Locklear, Amixem, Squeezie), ajoutés à done.txt ; todo.txt garde 12 lignes en attente (aucun ajout).",
+   "Aucun clip à chaud aujourd'hui. Réponses aux commentaires : non traitées sur ce passage. Statistiques détaillées (videos, insights, trend) non rafraîchies ; abonnés TikTok 1 188 au 11/12 (+6 sur 7 jours)."
   ],
   "analyses": [
    {
@@ -1169,6 +1165,14 @@
     [
      "2026-12-09",
      1187
+    ],
+    [
+     "2026-12-10",
+     1187
+    ],
+    [
+     "2026-12-11",
+     1188
     ]
    ]
   },

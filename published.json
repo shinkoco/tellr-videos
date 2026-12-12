@@ -787,5 +787,71 @@
   "force": "fort",
   "zernio_tiktok": "6b1b8f4972054a714e4ad2da",
   "zernio_youtube": "6b1b8f4e3dd6ae62b3556fdb"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "12:51",
+  "streamer": "Locklear",
+  "title": "Extrait de vidéo : Locklear et ses amis avancent en équipe dans « Fart Together »… et c'est le chaos.",
+  "source": "YouTube pBEGQpeh2a0 9,7-67,7 s (Release sources)",
+  "file": "clips/2026-12-12/tellr_locklear.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Locklear",
+   "#SequenceCulte",
+   "#TwitchFrance",
+   "#JeuxVideo"
+  ],
+  "format": "drole",
+  "force": "moyen",
+  "zernio_tiktok": "6b1cde81f14463e160db68f4",
+  "zernio_youtube": "6b1cde92b930ec47a4eedcce"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "18:11",
+  "streamer": "Amixem",
+  "title": "Extrait de vidéo : chez Amixem, une candidate annonce au jury qu'elle reviendra dans quelques heures.",
+  "source": "YouTube zrVyz2CqTSs 30-88 s (Release sources)",
+  "file": "clips/2026-12-12/tellr_amixem.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Amixem",
+   "#SequenceCulte",
+   "#TwitchFrance",
+   "#FouRire"
+  ],
+  "format": "drole",
+  "force": "moyen",
+  "zernio_tiktok": "6b1cde83d4ff866dfd91e835",
+  "zernio_youtube": "6b1cde929f4e25379dee5b2b"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "22:34",
+  "streamer": "Squeezie",
+  "title": "Extrait de vidéo : chez Squeezie, « Qui aura l'objet piégé ? » tourne au bluff général.",
+  "source": "YouTube CnMLdZ_ql0U 2-60 s (Release sources)",
+  "file": "clips/2026-12-12/tellr_squeezie.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Squeezie",
+   "#SequenceCulte",
+   "#TwitchFrance",
+   "#FouRire"
+  ],
+  "format": "debat",
+  "force": "fort",
+  "zernio_tiktok": "6b1cde86d4ff866dfd91e842",
+  "zernio_youtube": "6b1cde93d4ff866dfd91e863"
  }
 ]
