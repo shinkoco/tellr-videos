@@ -45,6 +45,12 @@
    "forts_trouves": 1,
    "publies": 3,
    "note": "1 fort (Squeezie, bluff entre invités) + 2 moyens (Locklear, Amixem) ; Twitch du jour sans moment long, Release YouTube seule source exploitable"
+  },
+  {
+   "date": "2026-12-13",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 fort (Gotaga, l'addition) + 2 moyens (Joyca, Anyme) ; clips Twitch du jour courts"
   }
  ],
  "creneaux_ancien": [
@@ -138,6 +144,20 @@
      "18:38",
      "23:02"
     ]
+   },
+   {
+    "date": "2026-12-13",
+    "heures": [
+     "09:38",
+     "17:11",
+     "21:37"
+    ],
+    "youtube": [
+     "09:57",
+     "17:34",
+     "22:04"
+    ],
+    "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
    }
   ]
  }

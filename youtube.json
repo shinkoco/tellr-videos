@@ -466,5 +466,32 @@
   "description": "voir Zernio 6b1cde93d4ff866dfd91e863",
   "file": "clips/2026-12-12/tellr_squeezie.mp4",
   "youtube": "programmé 2026-12-12T23:02"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "09:57",
+  "streamer": "Anyme023",
+  "title": "Extrait de live : chez Anyme023, la pyramide de gobelets face à Swan.",
+  "description": "voir Zernio 6b1e38011e5d246afac5c75d",
+  "file": "clips/2026-12-13/tellr_anyme.mp4",
+  "youtube": "programmé 2026-12-13T09:57"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "17:34",
+  "streamer": "Joyca",
+  "title": "Réaction : Joyca parle de Maxime Biaggi, « ça va être mon sac de boxe ».",
+  "description": "voir Zernio 6b1e38019e2f4fa5e914a7f3",
+  "file": "clips/2026-12-13/tellr_joyca.mp4",
+  "youtube": "programmé 2026-12-13T17:34"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "22:04",
+  "streamer": "Gotaga",
+  "title": "Extrait de live : l'addition du Masterkill chez Gotaga, plus de 13 000 euros.",
+  "description": "voir Zernio 6b1e380294f425bc3a8d0892",
+  "file": "clips/2026-12-13/tellr_gotaga.mp4",
+  "youtube": "programmé 2026-12-13T22:04"
  }
 ]
