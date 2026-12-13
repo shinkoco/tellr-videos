@@ -42,18 +42,17 @@ def families(tag):
 
 
 BASES = {
-    # Base A : identité (toujours 1 en TikTok). Les tags marqués ? n'ont pas de volume vérifié : à mesurer.
-    "identite": ["#TwitchFR", "#StreamerFR", "#CultureInternet", "#TwitchFrance", "#ExtraitDeLive",
-                 "#ClipStreamer", "#ActualiteWeb", "#MomentDeLive"],
+    # 13/12/2026 (Mathieu : « nuls et non recherchés ») : on ne garde que des mots que les gens TAPENT vraiment
+    # dans la recherche. Les formules inventées (#AnecdoteDeStreamer, #PerleDuLive, #SequenceCulte, #ExtraitDeLive,
+    # #MomentDeLive, #ClipStreamer, #ActualiteWeb, #BuzzInternet...) sont retirées.
+    # Base A : identité (toujours 1 en TikTok)
+    "identite": ["#Twitch", "#TwitchFR", "#Streamer", "#Gaming", "#TwitchFrance"],
     # Base B : actualité et débats
-    "actu": ["#Actualite", "#Decryptage", "#Debat", "#ReactionActu", "#Societe", "#ActuStreaming",
-             "#BuzzInternet", "#DebatDeSociete"],
-    # Base C : divertissement et moments insolites
-    "divertissement": ["#MomentDrole", "#Insolite", "#SequenceCulte", "#FouRire",
-                       "#Fail", "#PerleDuLive", "#AnecdoteDeStreamer"],
+    "actu": ["#Actualite", "#Info", "#Decryptage", "#Debat", "#Societe"],
+    # Base C : divertissement et insolite (mots courts, très cherchés)
+    "divertissement": ["#Drole", "#Humour", "#Lol", "#Memes", "#Fail", "#Rire"],
     # Base D : créateurs, influence, argent
-    "createurs": ["#CreateursFrancais", "#EconomieDesCreateurs", "#CreateurDeContenu", "#Entrepreneuriat",
-                  "#Influenceur", "#BusinessEnLigne"],
+    "createurs": ["#Youtubeur", "#Streamer", "#CreateurDeContenu", "#Entrepreneuriat", "#Influenceur"],
 }
 
 
