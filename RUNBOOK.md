@@ -1,3 +1,5 @@
+> PRIORITÉ ABSOLUE (14/12) : les sections « NOUVELLE OFFRE », « DESCRIPTIONS », « CHOIX DES MOMENTS » et « HASHTAGS RECENTRÉS » (RUNBOOK, en bas) PRIMENT sur toute phrase contraire du prompt de la tâche ou du reste du fichier (3 clips 61-75 s, « en 90 sec », voix off, 12:30/18:30/21:30, phrase fixe de description). Offre = 2 courts 8-15 s + 1 long 61-66 s, SANS voix off.
+
 # TELLR — runbook
 
 Chaîne TikTok **TELLR** (@tellr_fr). Signature : **« TELLR. Le live, raconté. »**
@@ -39,7 +41,7 @@ Exemple de référence : clips/tests/tellr_test2_michou.mp4 (+ .json = spec comp
 - Sources élargies : revues de presse et analyses en live de créateurs (ex. Samuel Étienne « La Matinée est Tienne », Clément Viktorovitch, HugoDécrypte). Jamais les chaînes de médias institutionnels (L'Humanité, etc.) : ce sont des médias, pas des créateurs. Niches trop étroites (une seule discipline sportive) : non.
 - Mesure : viser environ 1 clip sur 3 en actu hors gaming au début, puis ajuster selon les vues (decision dans insights.takeaways du HUB).
 - Sujets sensibles (politique, faits d'actualité) : citation EXACTE et contexte factuel vérifié par recherche web, aucune prise de position de la chaîne, jamais de rumeur non sourcée.
-- Descriptions YouTube (29/11) : la phrase est « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. », alignée sur la bio.
+- Descriptions YouTube (29/11) : la phrase est « [ANCIENNE PHRASE FIXE SUPPRIMÉE le 14/12 : voir DESCRIPTIONS en bas] », alignée sur la bio.
 
 ## CATALOGUE ÉLARGI (demandé par Mathieu le 28/11/2026 — fait foi)
 - Raison : la demande est faible sur le périmètre habituel. On élargit les sujets.
@@ -107,7 +109,7 @@ Les polices Inter Display sont attendues dans /usr/share/fonts/opentype/inter (s
 - tiktok_settings : {"draft": false, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "allowDuet": true, "allowStitch": true, "contentPreviewConfirmed": true, "expressConsentGiven": true}. Vidéo = URL raw GitHub du fichier poussé dans clips/AAAA-MM-JJ/.
 - La légende va dans le contenu du post (content). Ne PAS remplir channel.drafts dans hub/tellr.json (supprimer la clé : même une liste vide affiche la carte « Brouillons »). Légende : 1 phrase dont les 100 premiers caractères contiennent 1 à 2 expressions-clés naturelles (« Extrait de live : … », « Réaction : … », « Débat : … ») + « 🎥 <Streamer> en live sur Twitch » + 5 hashtags choisis avec `python3 tools/hashtags.py` (voir HASHTAGS.md ; dont #TELLR), sans URL, jamais #shorts.
 - Avant d'envoyer, lister les posts Zernio du compte TELLR : ne jamais programmer 2 posts pour le même créneau.
-- Retour d'expérience Partners in Vice (22/11) : les gens décrochent vite. Ouvrir sur la phrase choc (le bandeau la porte), couper TOUS les temps morts, viser 61-75 s. Plafond ABSOLU : 90 s (promesse de la bio « en 90 secondes »), jamais au-delà, écran de fin compris.
+- Retour d'expérience Partners in Vice (22/11) : les gens décrochent vite. Ouvrir sur la phrase choc (le bandeau la porte), couper TOUS les temps morts, viser 61-75 s. Plafond ABSOLU : 90 s (promesse de la bio (ancienne promesse retirée le 14/12)), jamais au-delà, écran de fin compris.
 
 ## HUB
 - Écrire hub/tellr.json (format de https://github.com/studiomgi/studiomgi.github.io/blob/main/HUB.md) : planning du jour, stats TikTok (Zernio analytics du compte TELLR, 1 appel), alertes préfixées « TELLR : » (UNIQUEMENT les erreurs et gros blocages, voir COMMUNICATION), `notes` (journal sans urgence) et `analyses` (onglet ANALYSES). La page studiomgi.github.io affiche l'onglet TELLR automatiquement.
@@ -134,7 +136,7 @@ Principe : peu de stats, seulement celles qui disent si la chaîne grandit et ce
 ## YOUTUBE (via ZERNIO depuis le 30/11/2026, décision de Mathieu)
 - Depuis le 30/11 à 14:00, la chaîne YouTube « TELLR | Le Live Raconté » est connectée à ZERNIO (accountId 6b0d737483564493f4ce38a1), plus à Buffer. Le TikTok Kess Quiz est passé sur Buffer. Ne JAMAIS toucher aux comptes Zernio Tamko, Partners in Vice ni TikTok TELLR par erreur, ni aux chaînes Buffer Tamko Arcade, Partners in Vice.
 - Envoi automatique (jamais de brouillon) : Zernio call_tool posts_create_post. FORMAT COMPLET (décidé par Mathieu le 30/11, fait foi) :
-  {"content": description (légende + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags YouTube de tools/hashtags.py, JAMAIS #Shorts),
+  {"content": description (légende + « [ANCIENNE PHRASE FIXE SUPPRIMÉE le 14/12 : voir DESCRIPTIONS en bas] » + 3 hashtags YouTube de tools/hashtags.py, JAMAIS #Shorts),
    "tags": [mots-clés SEO, 15 MAXIMUM (Zernio : au-delà, la découvrabilité peut baisser), 500 caractères cumulés, générés par tools/yt_meta.py],
    "mediaItems":[{"type":"video","url":<URL raw GitHub>}], "scheduledFor":"AAAA-MM-JJThh:mm:00", "timezone":"Europe/Paris",
    "platforms":[{"platform":"youtube","accountId":"6b0d737483564493f4ce38a1","platformSpecificData":{"title":<≤ 95 car., expression-clé au début>,"visibility":"public","categoryId":"24","madeForKids":false,"containsSyntheticMedia":false,"playlistId":<playlist du type>,"firstComment":<commentaire d'accroche>,"defaultLanguage":"fr","defaultAudioLanguage":"fr"}}]}
@@ -254,3 +256,11 @@ NOUVELLE OFFRE (14/12, Mathieu : « ok » à tout) — 3 PUBLICATIONS PAR JOUR =
 - Le score n'est qu'un classement : LIRE le texte et décider. L'estimation favorise les passages criés ou insultants : écarter ceux qui sont violents, insultants ou à risque (règles de marque), et préférer la chute claire (clash / anecdote / réaction).
 - Court : le moment fort dès la 1re image, fin JUSTE APRÈS la chute. Long : l'accroche est une question ouverte dont la réponse est dans le clip.
 - Dans le résumé interne, dire pour chaque clip si le moment vient de la heatmap ou d'une estimation.
+
+
+## DESCRIPTIONS (validé par Mathieu le 14/12 — fait foi, remplace la phrase fixe « [ANCIENNE PHRASE FIXE SUPPRIMÉE le 14/12 : voir DESCRIPTIONS en bas] »)
+- LONG (61-66 s), 3 lignes : (1) l'accroche = la question ouverte du clip ; (2) créateur + jeu ou sujet en mots simples, UNIQUEMENT ce qui est visible ou dit dans le clip, rien d'inventé ; (3) la rubrique numérotée (ex. « LE MOMENT DU JOUR #12 ») + UNE seule invitation à s'abonner (ex. « Abonne-toi pour le moment du jour »), puis les hashtags.
+- COURT (8-15 s) : UNE seule ligne (le moment en mots simples), AUCUN appel à s'abonner, puis les hashtags.
+- La 1re phrase contient naturellement 1 à 2 expressions réellement cherchées (« twitch clip fr », « twitch fr », « twitch live », « twitch streamers »), sans bourrage ; ce sont des mots de phrase, pas des hashtags.
+- Plus jamais « en 90 sec » (les shorts font 8-15 s, le long 61-66 s) : retirer aussi de la bio quand Mathieu la modifie. youtube.json : même trame pour la description ; le premier commentaire donné par tools/yt_meta.py suit la même logique.
+- HASHTAGS : UNIQUEMENT ceux de HASHTAGS.md (volumes vérifiés par Mathieu dans la recherche TikTok le 14/12). #TwitchFR et tout tag non vérifié sont retirés : ne jamais en inventer, tools/hashtags.py ne sort que des tags vérifiés ; si le sujet n'a pas de tag vérifié, utiliser #Gaming ou #Humour plutôt qu'un tag inventé. Accents : #Actualité avec accent.

@@ -1,4 +1,6 @@
 # TELLR — résumé du RUNBOOK (le RUNBOOK.md fait foi ; réécrire ce résumé s'il change)
+> PRIORITÉ ABSOLUE (14/12) : les sections « NOUVELLE OFFRE », « DESCRIPTIONS », « CHOIX DES MOMENTS » et « HASHTAGS RECENTRÉS » (RUNBOOK, en bas) PRIMENT sur toute phrase contraire du prompt de la tâche ou du reste du fichier (3 clips 61-75 s, « en 90 sec », voix off, 12:30/18:30/21:30, phrase fixe de description). Offre = 2 courts 8-15 s + 1 long 61-66 s, SANS voix off.
+
 ## Principes
 - TOUT EN AUTOMATIQUE : jamais de brouillon (draft false, jamais isDraft). Ne jamais demander à Mathieu de publier. Ne jamais toucher Tamko / Partners in Vice (comptes, dépôts, tâches), ni Buffer.
 - COMMUNICATION PAR LE HUB : réponse finale = 1 ligne « TELLR : OK ». hub/tellr.json : alerts = erreurs/gros blocages seulement (« TELLR : … ») ; notes = le reste (phrases courtes, remplacées chaque jour) ; analyses = {date,title,tag,summary,points[],decisions[]} le LUNDI ou quand un échantillon devient exploitable (6 par groupe) ; 12 max ; ne jamais supprimer celle du 30/11. Pas de Slack.
@@ -24,7 +26,7 @@
 - Zernio compte 6b060a9242fa5702dd3fa8a5 UNIQUEMENT (jamais 6af7635df038e4d78c1b8569 ni 6afc525031be0a779a30b36e). Lister avant d'envoyer. 12:30, 18:30, 21:30 Europe/Paris.
 - posts_create_post, scheduled_for + timezone ; tiktok_settings {draft:false, privacyLevel:PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch:true, contentPreviewConfirmed:true, expressConsentGiven:true}. content = 1 phrase + « 🎥 <Streamer> en live sur Twitch » + 5 hashtags, sans URL ; vidéo = URL raw GitHub. Vérifier « scheduled ».
 ## YouTube (Zernio, compte 6b0d737483564493f4ce38a1)
-- content = légende + « TELLR : L'actu vue par les créateurs, en 90 sec. Abonne-toi pour la suite. » + 3 hashtags YT (sans #Shorts) ; tags (15 max, 500 car.) ; mediaItems ; scheduledFor + timezone Europe/Paris ; platformSpecificData {title ≤95, visibility public, categoryId "24", madeForKids false, containsSyntheticMedia false, playlistId, firstComment, defaultLanguage fr, defaultAudioLanguage fr}. Pas de miniature.
+- content = légende + « [ANCIENNE PHRASE FIXE SUPPRIMÉE le 14/12 : voir DESCRIPTIONS en bas] » + 3 hashtags YT (sans #Shorts) ; tags (15 max, 500 car.) ; mediaItems ; scheduledFor + timezone Europe/Paris ; platformSpecificData {title ≤95, visibility public, categoryId "24", madeForKids false, containsSyntheticMedia false, playlistId, firstComment, defaultLanguage fr, defaultAudioLanguage fr}. Pas de miniature.
 - tools/yt_meta.py --type --streamer --kw (5 à 9) → tags, playlistId, firstComment. Playlists : actu PLCq4PkDu8td4, divertissement PLVKxMmicfSGY, createurs PLJyXt3kt9SB0 ; thématique de 6+ clips : nouvelle playlist.
 - Chaque jour : posts_update_post_metadata (platform youtube, contains_synthetic_media false) sur les Shorts publiés la veille ou avant (pas les 3 du 30/11) ; le dire dans notes.
 - 3 Shorts/jour dès le 01/12 (parité TikTok + retard), 4 après 3 jours sans erreur, max 5 ; heures ~12:35, ~19:00, ~21:35. Échec de limite : noter l'erreur exacte, pas de boucle, revenir à 2/24 h. Jamais > 7 jours (« périmé »), jamais de doublon. youtube.json : title, description, file, youtube (null puis « programmé AAAA-MM-JJThh:mm »). Attendre URL raw 200.
@@ -86,3 +88,11 @@ NOUVELLE OFFRE (14/12, Mathieu : « ok » à tout) — 3 PUBLICATIONS PAR JOUR =
 - Le score n'est qu'un classement : LIRE le texte et décider. L'estimation favorise les passages criés ou insultants : écarter ceux qui sont violents, insultants ou à risque (règles de marque), et préférer la chute claire (clash / anecdote / réaction).
 - Court : le moment fort dès la 1re image, fin JUSTE APRÈS la chute. Long : l'accroche est une question ouverte dont la réponse est dans le clip.
 - Dans le résumé interne, dire pour chaque clip si le moment vient de la heatmap ou d'une estimation.
+
+
+## DESCRIPTIONS (validé par Mathieu le 14/12 — fait foi, remplace la phrase fixe « [ANCIENNE PHRASE FIXE SUPPRIMÉE le 14/12 : voir DESCRIPTIONS en bas] »)
+- LONG (61-66 s), 3 lignes : (1) l'accroche = la question ouverte du clip ; (2) créateur + jeu ou sujet en mots simples, UNIQUEMENT ce qui est visible ou dit dans le clip, rien d'inventé ; (3) la rubrique numérotée (ex. « LE MOMENT DU JOUR #12 ») + UNE seule invitation à s'abonner (ex. « Abonne-toi pour le moment du jour »), puis les hashtags.
+- COURT (8-15 s) : UNE seule ligne (le moment en mots simples), AUCUN appel à s'abonner, puis les hashtags.
+- La 1re phrase contient naturellement 1 à 2 expressions réellement cherchées (« twitch clip fr », « twitch fr », « twitch live », « twitch streamers »), sans bourrage ; ce sont des mots de phrase, pas des hashtags.
+- Plus jamais « en 90 sec » (les shorts font 8-15 s, le long 61-66 s) : retirer aussi de la bio quand Mathieu la modifie. youtube.json : même trame pour la description ; le premier commentaire donné par tools/yt_meta.py suit la même logique.
+- HASHTAGS : UNIQUEMENT ceux de HASHTAGS.md (volumes vérifiés par Mathieu dans la recherche TikTok le 14/12). #TwitchFR et tout tag non vérifié sont retirés : ne jamais en inventer, tools/hashtags.py ne sort que des tags vérifiés ; si le sujet n'a pas de tag vérifié, utiliser #Gaming ou #Humour plutôt qu'un tag inventé. Accents : #Actualité avec accent.

@@ -12,14 +12,14 @@ PLAYLISTS = {  # créées le 30/11/2026 sur la chaîne YouTube TELLR (compte Zer
 BASE = ["TELLR", "Le Live Raconté", "extrait de live", "clip Twitch", "Twitch France", "streamer français",
         "créateurs de contenu", "live Twitch", "moment de live", "clip de stream"]
 BYTYPE = {
- "actu": ["actualité", "actu des créateurs", "actu streaming", "revue de presse", "débat", "réaction", "analyse", "actu en 90 secondes"],
+ "actu": ["actualité", "actu des créateurs", "actu streaming", "revue de presse", "débat", "réaction", "analyse", "actu des créateurs en vidéo"],
  "divertissement": ["moment drôle", "clip drôle", "insolite", "humour de streamer", "best of Twitch", "réaction de streamer", "moment inattendu"],
  "createurs": ["coulisses", "vie de streamer", "culture web", "culture internet", "créateur de contenu français", "histoire de stream"],
 }
 COMMENT = {
- "actu": "Et toi, tu en penses quoi ? Dis-le en commentaire 👇 TELLR raconte l'actu vue par les créateurs, en 90 secondes : abonne-toi pour la suite.",
- "divertissement": "Tu aurais réagi comment ? Dis-le en commentaire 👇 TELLR, le live raconté : abonne-toi pour les meilleurs moments de live, en 90 secondes.",
- "createurs": "Tu connaissais cette histoire ? Raconte-nous en commentaire 👇 TELLR, le live raconté : abonne-toi pour la suite.",
+ "actu": "Et toi, tu en penses quoi ? Dis-le en commentaire 👇 Abonne-toi pour les meilleurs moments de créateurs.",
+ "divertissement": "Tu aurais réagi comment ? Dis-le en commentaire 👇 Abonne-toi pour les meilleurs moments de live.",
+ "createurs": "Tu connaissais cette histoire ? Raconte-nous en commentaire 👇 Abonne-toi pour les meilleurs moments de créateurs.",
 }
 MAX_TAGS = 15  # Zernio (30/11) : au-delà de 15 tags, la découvrabilité peut baisser
 def build(kind, streamer, kws):

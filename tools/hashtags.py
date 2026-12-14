@@ -51,8 +51,8 @@ BASES = {
     # #MomentDeLive, #ClipStreamer, #ActualiteWeb, #BuzzInternet...) sont retirées.
     # Base A : identité (toujours 1 en TikTok)
     # 14/12 : volumes VÉRIFIÉS par Mathieu dans la recherche TikTok (HASHTAGS.md) : #Twitch 41,9 M, #TwitchClips 5,1 M,
-    # #TwitchMoments 901 k, #StreamerClips 398,6 k, #Streamer 21,5 M, #Gaming 93,9 M, #GamingClips 6,2 M. #TwitchFR : repère non vérifié.
-    "identite": ["#TwitchClips", "#TwitchMoments", "#StreamerClips", "#Twitch", "#GamingClips", "#TwitchFR", "#Streamer", "#Gaming"],
+    # #TwitchMoments 901 k, #StreamerClips 398,6 k, #Streamer 21,5 M, #Gaming 93,9 M, #GamingClips 6,2 M. #TwitchFR retiré (non vérifié).
+    "identite": ["#TwitchClips", "#TwitchMoments", "#StreamerClips", "#Twitch", "#GamingClips", "#Streamer", "#Gaming"],
     # Base B : actualité et débats (14/12 : #Actualité 419 k, #Info 3,7 M, #Debat 303 k, #Reaction 10,1 M vérifiés)
     "actu": ["#Actualité", "#Info", "#Debat", "#Reaction"],
     # Base C : divertissement et insolite (mots courts, très cherchés)
