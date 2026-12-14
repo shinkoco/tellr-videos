@@ -17,6 +17,7 @@ spec.json :
   "takeaway": "La leçon du clip, reformulée par TELLR",
   "hook_secs": 3.0, "end_secs": 3.5,
   "category": "business",        # optionnel, affiché dans la bulle d'accroche
+  "(voix_intro/voix_outro : DÉSACTIVÉES depuis le 14/12, ignorées sauf TELLR_VOIX=1)": "",
   "voix_intro": "texte lu par TELLR au début (clips longs seulement, max ~10 s)",
   "voix_outro": "texte lu sur la carte finale (optionnel)",
   "rubrique": "Le moment du jour #42"  # affichée dans le crédit en haut à gauche
@@ -25,6 +26,7 @@ spec.json :
 }
 Charte provisoire : couleur ACCENT, police Inter Display. À remplacer par la charte TELLR.
 """
+VOIX_ON = __import__("os").environ.get("TELLR_VOIX") == "1"  # voix off désactivée (décision Mathieu 14/12)
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
@@ -319,7 +321,7 @@ def main(spec_path, out):
     clip = os.path.join(tmp, "clip.mp4")
     amap, aenc = ["-map", "0:a"], ["-c:a", "copy"]
     vi = None
-    if spec.get("voix_intro") and not short:
+    if VOIX_ON and spec.get("voix_intro") and not short:
         try:
             import voix_off
             vi = voix_off.say(spec["voix_intro"], os.path.join(tmp, "vi.wav"))
@@ -341,7 +343,7 @@ def main(spec_path, out):
     # 3) carte « à retenir »
     end_png(spec, os.path.join(tmp, "end.png"))
     endsrc = ["-f", "lavfi", "-t", str(end_s), "-i", "anullsrc=r=48000:cl=stereo"]
-    if spec.get("voix_outro"):
+    if VOIX_ON and spec.get("voix_outro"):
         try:
             import voix_off
             vo = voix_off.say(spec["voix_outro"], os.path.join(tmp, "vo.wav"))

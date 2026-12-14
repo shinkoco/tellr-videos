@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Voix off TELLR = LA VOIX CLONÉE DE MATHIEU (Qwen3-TTS gratuit, même référence que la chaîne TRAME).
+"""Voix off TELLR = LA VOIX CLONÉE DE MATHIEU, version ÉNERGIQUE (échantillon enregistré par lui le 14/12, ref_energique.*) ; Qwen3-TTS gratuit.
 Usage : python3 tools/voix_off.py "texte" out.wav
 Premier appel d'une session : crée l'environnement /tmp/qw (uv, PyPI uniquement) puis télécharge le modèle ;
 compter quelques minutes, puis ~1-2 min par voix off courte. JAMAIS de voix de remplacement : si ça échoue,
 say() lève une erreur et le clip est fait SANS voix off (décision Mathieu 14/12 : c'est sa voix ou rien)."""
 import os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-REF = os.path.join(HERE, "voix_ref", "ref10.wav")
-RT = open(os.path.join(HERE, "voix_ref", "ref10.txt"), encoding="utf-8").read().strip()
+REF = os.path.join(HERE, "voix_ref", "ref_energique.wav")
+RT = open(os.path.join(HERE, "voix_ref", "ref_energique.txt"), encoding="utf-8").read().strip()
 PY = "/tmp/qw/bin/python"
 
 def _env():
