@@ -919,5 +919,71 @@
   "force": "fort",
   "zernio_tiktok": "6b1e37ff1e5d246afac5c755",
   "zernio_youtube": "6b1e380294f425bc3a8d0892"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "11:23",
+  "streamer": "Michou",
+  "title": "Extrait de vidéo : chez Michou, Inox doit donner le téléphone à la personne qu'il aime le moins.",
+  "source": "YouTube 8uxDhZdrxko 729,5-790 + 797-801,5 s (Release sources)",
+  "file": "clips/2026-12-14/tellr_michou.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Michou",
+   "#Inoxtag",
+   "#Memes",
+   "#Streamer"
+  ],
+  "format": "debat",
+  "force": "fort",
+  "zernio_tiktok": "6b1f88a8ea46ea9e20c71090",
+  "zernio_youtube": "6b1f88ad0bc564e82cec14e1"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "15:52",
+  "streamer": "Kameto",
+  "title": "Réaction : Kameto sur GTA 6, quand un café impayé tourne au braquage.",
+  "source": "YouTube lEjqxwj0lps 694-763 s (Release sources)",
+  "file": "clips/2026-12-14/tellr_kameto.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Kameto",
+   "#GTA6",
+   "#Memes",
+   "#Streamer"
+  ],
+  "format": "recit",
+  "force": "moyen",
+  "zernio_tiktok": "6b1f88a9ea46ea9e20c7109a",
+  "zernio_youtube": "6b1f88aec0fe6933fde37e64"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "divertissement",
+  "a_chaud": false,
+  "url": null,
+  "heure": "20:19",
+  "streamer": "Mastu",
+  "title": "Extrait de vidéo : chez Mastu, le jeu des tortillas met le sérieux de tout le monde à l'épreuve.",
+  "source": "YouTube fWey93t8gLE 640-652, 672-692, 706-737 s (Release sources)",
+  "file": "clips/2026-12-14/tellr_mastu.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Mastu",
+   "#TuRis",
+   "#Memes",
+   "#Streamer"
+  ],
+  "format": "drole",
+  "force": "fort",
+  "zernio_tiktok": "6b1f88ac5d4295180f8cddee",
+  "zernio_youtube": "6b1f88ae5d4295180f8cddfa"
  }
 ]

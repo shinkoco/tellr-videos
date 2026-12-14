@@ -51,6 +51,12 @@
    "forts_trouves": 1,
    "publies": 3,
    "note": "1 fort (Gotaga, l'addition) + 2 moyens (Joyca, Anyme) ; clips Twitch du jour courts"
+  },
+  {
+   "date": "2026-12-14",
+   "forts_trouves": 2,
+   "publies": 3,
+   "note": "2 forts (Michou, Mastu) + 1 moyen (Kameto) ; sources YouTube, clips Twitch du jour courts"
   }
  ],
  "creneaux_ancien": [
@@ -158,6 +164,19 @@
      "22:04"
     ],
     "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
+   },
+   {
+    "date": "2026-12-14",
+    "heures": [
+     "11:23",
+     "15:52",
+     "20:19"
+    ],
+    "youtube": [
+     "11:44",
+     "16:16",
+     "20:47"
+    ]
    }
   ]
  }
