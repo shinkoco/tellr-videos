@@ -318,9 +318,14 @@ def main(spec_path, out):
         filt.append(f"[{last}][{idx}:v]overlay=0:{spec.get('caption_y',1300)}:enable='between(t,{a},{b})'[c{i}]"); last = f"c{i}"
     clip = os.path.join(tmp, "clip.mp4")
     amap, aenc = ["-map", "0:a"], ["-c:a", "copy"]
+    vi = None
     if spec.get("voix_intro") and not short:
-        import voix_off
-        vi = voix_off.say(spec["voix_intro"], os.path.join(tmp, "vi.wav"))
+        try:
+            import voix_off
+            vi = voix_off.say(spec["voix_intro"], os.path.join(tmp, "vi.wav"))
+        except Exception as e:  # sa voix ou rien : jamais de voix de remplacement
+            print("ALERTE : voix off indisponible, clip fait SANS voix off", e)
+    if vi:
         vd = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vi]).decode())
         inputs += ["-i", vi]; vidx = len(inputs) // 2 - 1
         filt.append(f"[0:a]volume='if(between(t,0.2,{0.4 + vd}),0.15,1)':eval=frame[ad]")
@@ -337,11 +342,14 @@ def main(spec_path, out):
     end_png(spec, os.path.join(tmp, "end.png"))
     endsrc = ["-f", "lavfi", "-t", str(end_s), "-i", "anullsrc=r=48000:cl=stereo"]
     if spec.get("voix_outro"):
-        import voix_off
-        vo = voix_off.say(spec["voix_outro"], os.path.join(tmp, "vo.wav"))
-        od = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vo]).decode())
-        end_s = max(end_s, od + 0.6)
-        endsrc = ["-i", vo]
+        try:
+            import voix_off
+            vo = voix_off.say(spec["voix_outro"], os.path.join(tmp, "vo.wav"))
+            od = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vo]).decode())
+            end_s = max(end_s, od + 0.6)
+            endsrc = ["-i", vo]
+        except Exception as e:
+            print("ALERTE : voix outro indisponible, carte finale sans voix", e)
     endv = os.path.join(tmp, "end.mp4")
     run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", str(end_s), "-i", os.path.join(tmp, "end.png"),
          *endsrc,
