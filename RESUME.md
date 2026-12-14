@@ -79,3 +79,10 @@ NOUVELLE OFFRE (14/12, Mathieu : « ok » à tout) — 3 PUBLICATIONS PAR JOUR =
 3. RUBRIQUES NUMÉROTÉES (récurrentes) : champ "rubrique", ex. "LE MOMENT DU JOUR #12" (le long du jour), "LE CLASH DE LA SEMAINE #3" (1 par semaine max, seulement si vrai clash entre créateurs, jamais d'accusation). Le numéro suit un compteur par rubrique dans published.json ("rubrique" + "n"), +1 à chaque publication. Affichée dans le crédit en haut à gauche.
 4. Dans published.json noter "format": "court" | "long" et "voix_off": true|false pour comparer (6 clips par groupe avant de conclure).
 5. Choix du moment : courbe des passages les plus revus quand elle existe (heatmap) ; sinon le dire dans le résumé interne (estimation).
+
+## CHOIX DES MOMENTS : tools/moments.py (14/12, idée reprise de Claude Shorts pour TELLR seulement ; PIV garde Claude Shorts, ne pas y toucher)
+- Pour chaque source retenue : `python3 tools/moments.py source.mp4 --info id.info.json --offset <début de l'extrait dans la vidéo d'origine, ex. 300> --format long|court -n 10`. Compter ~5 min de calcul par source de 540 s (ne l'appeler que sur les sources sérieusement envisagées, pas toutes).
+- L'outil donne 8 à 12 candidats SANS chevauchement : début sur un début de phrase, fin sur une fin de phrase (jamais de mot coupé), durées 58-62 s (long) ou 8-15 s (court), avec début/fin de texte et "score_type" : "heatmap" (courbe les plus revus) ou "estimation" (sans heatmap).
+- Le score n'est qu'un classement : LIRE le texte et décider. L'estimation favorise les passages criés ou insultants : écarter ceux qui sont violents, insultants ou à risque (règles de marque), et préférer la chute claire (clash / anecdote / réaction).
+- Court : le moment fort dès la 1re image, fin JUSTE APRÈS la chute. Long : l'accroche est une question ouverte dont la réponse est dans le clip.
+- Dans le résumé interne, dire pour chaque clip si le moment vient de la heatmap ou d'une estimation.
