@@ -9,7 +9,11 @@ Sortie JSON : {"tiktok": [5 hashtags], "youtube": [3 hashtags], "avertissements"
 L'indice de rotation = nombre de clips déjà dans published.json (modifiable avec --index).
 Le script applique la règle absolue : jamais deux hashtags avec le même mot ou la même famille de mots.
 """
-import argparse, json, os, re, sys
+import argparse, json, os, re, sys, unicodedata
+
+
+def _plain(t):
+    return unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode()
 
 BRAND = "#TELLR"
 BANNED = {"fyp", "pourtoi", "foryou", "viral", "shorts", "short", "faitsdivers", "polemique", "controverse",
@@ -37,7 +41,7 @@ def family(word):
 
 
 def families(tag):
-    words = re.findall(r"[A-Z]+(?![a-z])|[A-Z]?[a-z]+|\d+", tag.lstrip("#"))
+    words = re.findall(r"[A-Z]+(?![a-z])|[A-Z]?[a-z]+|\d+", _plain(tag).lstrip("#"))
     return {f for f in (family(w) for w in words) if f}
 
 
@@ -49,13 +53,14 @@ BASES = {
     # 14/12 : volumes VÉRIFIÉS par Mathieu dans la recherche TikTok (HASHTAGS.md) : #Twitch 41,9 M, #TwitchClips 5,1 M,
     # #TwitchMoments 901 k, #StreamerClips 398,6 k, #Streamer 21,5 M, #Gaming 93,9 M, #GamingClips 6,2 M. #TwitchFR : repère non vérifié.
     "identite": ["#TwitchClips", "#TwitchMoments", "#StreamerClips", "#Twitch", "#GamingClips", "#TwitchFR", "#Streamer", "#Gaming"],
-    # Base B : actualité et débats
-    "actu": ["#Actualite", "#Info", "#Decryptage", "#Debat", "#Societe"],
+    # Base B : actualité et débats (14/12 : #Actualité 419 k, #Info 3,7 M, #Debat 303 k, #Reaction 10,1 M vérifiés)
+    "actu": ["#Actualité", "#Info", "#Debat", "#Reaction"],
     # Base C : divertissement et insolite (mots courts, très cherchés)
-    # #Humour 28,4 M vérifié le 14/12 ; les autres sont à vérifier (Mathieu fera la recherche).
-    "divertissement": ["#Humour", "#Drole", "#Lol", "#Memes", "#Fail", "#Rire"],
+    # vérifiés 14/12 : #Humour 28,4 M, #Drole 5,5 M, #Fail 18,5 M, #Reaction 10,1 M (#Lol #Memes #Rire : pas encore vérifiés, retirés)
+    "divertissement": ["#Humour", "#Drole", "#Fail", "#Reaction"],
     # Base D : créateurs, influence, argent
-    "createurs": ["#Youtubeur", "#Streamer", "#CreateurDeContenu", "#Entrepreneuriat", "#Influenceur"],
+    # vérifiés 14/12 : #Youtubeur 72,8 k, #Streamer 21,5 M, #Createur 123,5 k, #CreateurFrancais 23,5 k, #Entrepreneur 11,9 M, #Entrepreneurs 358,6 k
+    "createurs": ["#Youtubeur", "#Createur", "#CreateurFrancais", "#Entrepreneurs", "#Streamer", "#Entrepreneur"],
 }
 
 
@@ -64,7 +69,7 @@ def pick(kind, index, theme, specific, streamer=None):
 
     def add(tag, role):
         tag = "#" + tag.lstrip("#")
-        bare = re.sub(r"[^a-z]", "", tag.lower())
+        bare = re.sub(r"[^a-z]", "", _plain(tag).lower())
         if bare in BANNED:
             warns.append(f"{tag} refusé (interdit)")
             return None

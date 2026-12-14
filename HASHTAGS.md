@@ -45,3 +45,11 @@ HASHTAGS RECENTRÉS SUR LA RECHERCHE (13/12, Mathieu : les anciens étaient « n
 - Les suggestions de recherche TikTok (mots que les gens tapent) : « twitch clip fr », « twitch fr », « twitch live », « twitch streamers ». Les utiliser dans la PREMIÈRE PHRASE de la légende (mots-clés), pas comme hashtags.
 - Reste à vérifier par Mathieu : actu / débat / réaction (#actualite, #info, #debat, #reaction), humour (#drole, #lol, #memes, #fail, #mdr), entrepreneurs (#entrepreneur, #youtubeur, #createurdecontenu).
 Règle : un hashtag de cette liste a un volume réel ; ceux de plus de 20 M sont des « géants » (1 par clip maximum). Préférer le moyen (50 k à 5 M) : #twitchclips, #twitchmoments, #streamerclips, #gamingclips, #fortniteclips + le créateur.
+
+## VOLUMES VÉRIFIÉS, SUITE (14/12, 2e série de captures de Mathieu)
+- Actu : #actualité 419,1 k (avec accent : c'est la forme qui a du volume ; #actualités 100,2 k) · #info 3,7 M · #debat 303,1 k.
+- Réaction : #reaction 10,1 M · #reactions 766,7 k · #reactionvideo 746,2 k · #react 23,2 M.
+- Humour : #drole 5,5 M · #fail 18,5 M · #fails 1,4 M.
+- Créateurs : #entrepreneur 11,9 M · #entrepreneurs 358,6 k · #entrepreneurtok 308,2 k · #entrepreneurtips 117,1 k · #youtubeur 72,8 k · #createur 123,5 k · #createurfrancais 23,5 k · #createurtiktok 17,1 k · #createurs 10,7 k · #contenu 95,2 k.
+- NON retrouvés dans les captures donc RETIRÉS des bases : #Decryptage #Societe #Influenceur #Entrepreneuriat #CreateurDeContenu #Lol #Memes #Rire (à revérifier si besoin).
+- ACCENTS : sur TikTok, utiliser la forme AVEC accent quand c'est elle qui a le volume (#Actualité). tools/hashtags.py gère les accents dans le contrôle des familles de mots. Ne jamais mettre d'accent sur un hashtag dont la forme sans accent est celle vérifiée.
