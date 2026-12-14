@@ -17,6 +17,10 @@ spec.json :
   "takeaway": "La leçon du clip, reformulée par TELLR",
   "hook_secs": 3.0, "end_secs": 3.5,
   "category": "business",        # optionnel, affiché dans la bulle d'accroche
+  "voix_intro": "texte lu par TELLR au début (clips longs seulement, max ~10 s)",
+  "voix_outro": "texte lu sur la carte finale (optionnel)",
+  "rubrique": "Le moment du jour #42"  # affichée dans le crédit en haut à gauche
+  "format": "short" # 8-15 s : pas d'accroche ni de carte finale, le moment fort dès la 1re image
   "end_style": "E" ou "F"        # optionnel, sinon alterné automatiquement
 }
 Charte provisoire : couleur ACCENT, police Inter Display. À remplacer par la charte TELLR.
@@ -202,6 +206,8 @@ def tag_png(spec, path):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     src = spec.get("source", spec["guest"])
+    if spec.get("rubrique"):
+        src = spec["rubrique"] + "  ·  " + spec["guest"]
     f = font("Bold", 32)
     tw = d.textlength(src, font=f)
     d.rounded_rectangle([SAFE_L, SAFE_T + 10, SAFE_L + tw + 44, SAFE_T + 66], 28, fill=(0, 0, 0, 140))
@@ -269,7 +275,8 @@ def main(spec_path, out):
     spec = json.load(open(spec_path))
     tmp = tempfile.mkdtemp(prefix="tellr_")
     dur = spec["end"] - spec["start"]
-    hook_s = spec.get("hook_secs", 3.0)
+    short = spec.get("format") == "short"
+    hook_s = 0.0 if short else spec.get("hook_secs", 3.0)
     end_s = spec.get("end_secs", 3.5)
 
     # 1) base plein cadre 9:16 + zooms
@@ -290,7 +297,10 @@ def main(spec_path, out):
         fr = os.path.join(tmp, f"f{k}.png")
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", base, "-frames:v", "1", fr])
         frs.append(fr)
-    hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))
+    if short:  # pas d'accroche : calque vide
+        Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(os.path.join(tmp, "hook.png"))
+    else:
+        hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))
     tag_png(spec, os.path.join(tmp, "tag.png"))
     badge_png(os.path.join(tmp, "badge.png"))
     inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png"), "-i", os.path.join(tmp, "badge.png")], [], "0:v"
@@ -307,15 +317,35 @@ def main(spec_path, out):
         idx = 4 + i
         filt.append(f"[{last}][{idx}:v]overlay=0:{spec.get('caption_y',1300)}:enable='between(t,{a},{b})'[c{i}]"); last = f"c{i}"
     clip = os.path.join(tmp, "clip.mp4")
-    run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt), "-map", f"[{last}]", "-map", "0:a",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "copy", clip])
+    amap, aenc = ["-map", "0:a"], ["-c:a", "copy"]
+    if spec.get("voix_intro") and not short:
+        import voix_off
+        vi = voix_off.say(spec["voix_intro"], os.path.join(tmp, "vi.wav"))
+        vd = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vi]).decode())
+        inputs += ["-i", vi]; vidx = len(inputs) // 2 - 1
+        filt.append(f"[0:a]volume='if(between(t,0.2,{0.4 + vd}),0.15,1)':eval=frame[ad]")
+        filt.append(f"[{vidx}:a]adelay=200|200,volume=1.6[vv]")
+        filt.append("[ad][vv]amix=inputs=2:duration=first:normalize=0[aout]")
+        amap, aenc = ["-map", "[aout]"], ["-c:a", "aac", "-ar", "48000", "-ac", "2"]
+        print(f"voix intro {vd:.1f}s")
+    run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt), "-map", f"[{last}]", *amap,
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", *aenc, clip])
+    if short:
+        import shutil; shutil.copy(clip, out); print("OK", out); return
 
     # 3) carte « à retenir »
     end_png(spec, os.path.join(tmp, "end.png"))
+    endsrc = ["-f", "lavfi", "-t", str(end_s), "-i", "anullsrc=r=48000:cl=stereo"]
+    if spec.get("voix_outro"):
+        import voix_off
+        vo = voix_off.say(spec["voix_outro"], os.path.join(tmp, "vo.wav"))
+        od = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vo]).decode())
+        end_s = max(end_s, od + 0.6)
+        endsrc = ["-i", vo]
     endv = os.path.join(tmp, "end.mp4")
     run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", str(end_s), "-i", os.path.join(tmp, "end.png"),
-         "-f", "lavfi", "-t", str(end_s), "-i", "anullsrc=r=48000:cl=stereo",
-         "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", "-shortest", endv])
+         *endsrc,
+         "-vf", "fps=30,format=yuv420p", "-af", "apad,aresample=48000,aformat=channel_layouts=stereo", "-t", str(end_s), "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", endv])
 
     # 4) assemblage
     run(["ffmpeg", "-v", "error", "-y", "-i", clip, "-i", endv, "-filter_complex",
