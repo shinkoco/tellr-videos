@@ -46,11 +46,14 @@ BASES = {
     # dans la recherche. Les formules inventées (#AnecdoteDeStreamer, #PerleDuLive, #SequenceCulte, #ExtraitDeLive,
     # #MomentDeLive, #ClipStreamer, #ActualiteWeb, #BuzzInternet...) sont retirées.
     # Base A : identité (toujours 1 en TikTok)
-    "identite": ["#Twitch", "#TwitchFR", "#Streamer", "#Gaming", "#TwitchFrance"],
+    # 14/12 : volumes VÉRIFIÉS par Mathieu dans la recherche TikTok (HASHTAGS.md) : #Twitch 41,9 M, #TwitchClips 5,1 M,
+    # #TwitchMoments 901 k, #StreamerClips 398,6 k, #Streamer 21,5 M, #Gaming 93,9 M, #GamingClips 6,2 M. #TwitchFR : repère non vérifié.
+    "identite": ["#TwitchClips", "#TwitchMoments", "#StreamerClips", "#Twitch", "#GamingClips", "#TwitchFR", "#Streamer", "#Gaming"],
     # Base B : actualité et débats
     "actu": ["#Actualite", "#Info", "#Decryptage", "#Debat", "#Societe"],
     # Base C : divertissement et insolite (mots courts, très cherchés)
-    "divertissement": ["#Drole", "#Humour", "#Lol", "#Memes", "#Fail", "#Rire"],
+    # #Humour 28,4 M vérifié le 14/12 ; les autres sont à vérifier (Mathieu fera la recherche).
+    "divertissement": ["#Humour", "#Drole", "#Lol", "#Memes", "#Fail", "#Rire"],
     # Base D : créateurs, influence, argent
     "createurs": ["#Youtubeur", "#Streamer", "#CreateurDeContenu", "#Entrepreneuriat", "#Influenceur"],
 }
