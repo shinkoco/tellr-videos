@@ -1,0 +1,54 @@
+{
+ "src": "/home/claude/tw/mass.mp4",
+ "start": 40.05,
+ "end": 51.3,
+ "crop": [
+  430,
+  0,
+  608,
+  1080
+ ],
+ "guest": "MasterSnakou",
+ "category": "Humour",
+ "format": "short",
+ "context": "MasterSnakou compose son sandwich en live.",
+ "source": "MasterSnakou · Twitch",
+ "takeaway": "Le supplément raclette fait l'unanimité.",
+ "captions": [
+  [
+   0.13,
+   1.37,
+   "N'oublie pas le supplément *raclette*"
+  ],
+  [
+   2.15,
+   3.19,
+   "Tu m'en *remercieras*"
+  ],
+  [
+   4.17,
+   5.15,
+   "Tu vas me *remercier*"
+  ],
+  [
+   5.45,
+   6.87,
+   "C'est l'un des meilleurs sandwichs"
+  ],
+  [
+   6.89,
+   8.05,
+   "que j'ai mangé de ma *vie*"
+  ],
+  [
+   8.57,
+   9.81,
+   "C'est une *folie*, c'est une folie"
+  ],
+  [
+   10.27,
+   11.15,
+   "Vraiment, c'est une *folie*"
+  ]
+ ]
+}

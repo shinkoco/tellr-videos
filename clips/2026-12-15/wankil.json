@@ -1,0 +1,53 @@
+{
+ "src": "/home/claude/src/wankil_v.mp4",
+ "start": 0,
+ "end": 11.25,
+ "guest": "Wankil Studio",
+ "category": "Humour",
+ "format": "short",
+ "context": "Wankil Studio réagit à une vidéo virale.",
+ "source": "Wankil Studio · YouTube",
+ "takeaway": "Un détour par les bagages, ça finit rarement bien.",
+ "captions": [
+  [
+   0.05,
+   1.26,
+   "Vous n'êtes pas un *bagage* ?"
+  ],
+  [
+   1.82,
+   2.84,
+   "Bah vous allez le *devenir*"
+  ],
+  [
+   2.86,
+   4.4,
+   "Oh là, tous les sens possibles"
+  ],
+  [
+   4.42,
+   5.58,
+   "Le *cerveau* ne comprend plus"
+  ],
+  [
+   6.1,
+   7.54,
+   "Tu vas finir au bon *endroit*"
+  ],
+  [
+   7.56,
+   8.48,
+   "Qu'est-ce qu'il *fait* ?"
+  ],
+  [
+   8.5,
+   9.72,
+   "Il voulait pas payer son *billet d'avion* ?"
+  ],
+  [
+   9.74,
+   11.18,
+   "Il est très mauvais en *survie*"
+  ]
+ ]
+}
