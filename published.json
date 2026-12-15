@@ -985,5 +985,73 @@
   "force": "fort",
   "zernio_tiktok": "6b1f88ac5d4295180f8cddee",
   "zernio_youtube": "6b1f88ae5d4295180f8cddfa"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "18:07",
+  "streamer": "Avec Zack",
+  "title": "Avec Zack : il refuse un contrat énorme, pourquoi ?",
+  "source": "YouTube Z (Release sources, estimation) 23,5-91,2 s",
+  "file": "clips/2026-12-15/tellr_zack.mp4",
+  "type": "createurs",
+  "hashtags": [
+   "#TELLR",
+   "#AvecZack",
+   "#Entrepreneur",
+   "#Youtubeur",
+   "#Info"
+  ],
+  "format": "long",
+  "voix_off": false,
+  "force": "fort",
+  "a_chaud": false,
+  "zernio_tiktok": "6b20d685d66e0d6f193ac7f8",
+  "zernio_youtube": "6b20d69b93937def75140221",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 1
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "22:31",
+  "streamer": "Wankil Studio",
+  "title": "Réaction Wankil Studio : « très mauvais en survie »",
+  "source": "YouTube O85hTCKUOZk 94,3-105,5 s (Release sources, estimation)",
+  "file": "clips/2026-12-15/tellr_wankil.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#Wankil",
+   "#Fail",
+   "#Humour",
+   "#Reaction"
+  ],
+  "format": "court",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b20d69993937def75140209",
+  "zernio_youtube": "6b20d69c93937def75140227"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "12:47",
+  "streamer": "MasterSnakou",
+  "title": "Twitch clip fr : MasterSnakou et le supplément raclette",
+  "source": "Twitch clip ChillyReliableGerbilBigBrother-wE_3p6PwMBV1fU1I 40-51 s",
+  "file": "clips/2026-12-15/tellr_snakou.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#MasterSnakou",
+   "#Twitch",
+   "#Humour",
+   "#StreamerClips"
+  ],
+  "format": "court",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b20d69a93937def75140213",
+  "zernio_youtube": "6b20d69d0f15c8551d99be8a"
  }
 ]

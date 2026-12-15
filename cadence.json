@@ -57,6 +57,12 @@
    "forts_trouves": 2,
    "publies": 3,
    "note": "2 forts (Michou, Mastu) + 1 moyen (Kameto) ; sources YouTube, clips Twitch du jour courts"
+  },
+  {
+   "date": "2026-12-15",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 fort (Zack, long) + 2 courts moyens ; sources Release, Twitch du jour = clips courts"
   }
  ],
  "creneaux_ancien": [
@@ -176,6 +182,19 @@
      "11:44",
      "16:16",
      "20:47"
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "heures": [
+     "12:47",
+     "18:07",
+     "22:31"
+    ],
+    "youtube": [
+     "13:06",
+     "18:29",
+     "22:58"
     ]
    }
   ]
