@@ -21,7 +21,7 @@ spec.json :
   "voix_intro": "texte lu par TELLR au début (clips longs seulement, max ~10 s)",
   "voix_outro": "texte lu sur la carte finale (optionnel)",
   "rubrique": "Le moment du jour #42"  # affichée dans le crédit en haut à gauche
-  "format": "short" # 8-15 s : pas d'accroche ni de carte finale, le moment fort dès la 1re image
+  "format": "short" # 8-15 s : bandeau d'accroche 1,5 s au début (hook obligatoire), pas de carte finale
   "end_style": "E" ou "F"        # optionnel, sinon alterné automatiquement
 }
 Charte provisoire : couleur ACCENT, police Inter Display. À remplacer par la charte TELLR.
@@ -278,7 +278,7 @@ def main(spec_path, out):
     tmp = tempfile.mkdtemp(prefix="tellr_")
     dur = spec["end"] - spec["start"]
     short = spec.get("format") == "short"
-    hook_s = 0.0 if short else spec.get("hook_secs", 3.0)
+    hook_s = spec.get("hook_secs", 1.5 if short else 3.0)  # court : bandeau d'accroche 1,5 s (Mathieu 15/12)
     end_s = spec.get("end_secs", 3.5)
 
     # 1) base plein cadre 9:16 + zooms
@@ -299,10 +299,7 @@ def main(spec_path, out):
         fr = os.path.join(tmp, f"f{k}.png")
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", base, "-frames:v", "1", fr])
         frs.append(fr)
-    if short:  # pas d'accroche : calque vide
-        Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(os.path.join(tmp, "hook.png"))
-    else:
-        hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))
+    hook_png(spec, os.path.join(tmp, "hook.png"), face_boxes(frs))  # accroche sur TOUTES les vidéos, courts compris
     tag_png(spec, os.path.join(tmp, "tag.png"))
     badge_png(os.path.join(tmp, "badge.png"))
     inputs, filt, last = ["-i", base, "-i", os.path.join(tmp, "hook.png"), "-i", os.path.join(tmp, "tag.png"), "-i", os.path.join(tmp, "badge.png")], [], "0:v"
