@@ -96,3 +96,6 @@ NOUVELLE OFFRE (14/12, Mathieu : « ok » à tout) — 3 PUBLICATIONS PAR JOUR =
 - La 1re phrase contient naturellement 1 à 2 expressions réellement cherchées (« twitch clip fr », « twitch fr », « twitch live », « twitch streamers »), sans bourrage ; ce sont des mots de phrase, pas des hashtags.
 - Plus jamais « en 90 sec » (les shorts font 8-15 s, le long 61-66 s) : retirer aussi de la bio quand Mathieu la modifie. youtube.json : même trame pour la description ; le premier commentaire donné par tools/yt_meta.py suit la même logique.
 - HASHTAGS : UNIQUEMENT ceux de HASHTAGS.md (volumes vérifiés par Mathieu dans la recherche TikTok le 14/12). #TwitchFR et tout tag non vérifié sont retirés : ne jamais en inventer, tools/hashtags.py ne sort que des tags vérifiés ; si le sujet n'a pas de tag vérifié, utiliser #Gaming ou #Humour plutôt qu'un tag inventé. Accents : #Actualité avec accent.
+
+## Test priorité Inoxtag (15/12)
+- Chercher en priorité des moments où Inoxtag est l'acteur principal ; max 1/jour, 3/semaine ; #Inoxtag (--streamer) ; "inox": true dans published.json ; conclure à 6 clips (HUB analyses). Détail : RUNBOOK.

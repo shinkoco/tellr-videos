@@ -264,3 +264,9 @@ NOUVELLE OFFRE (14/12, Mathieu : « ok » à tout) — 3 PUBLICATIONS PAR JOUR =
 - La 1re phrase contient naturellement 1 à 2 expressions réellement cherchées (« twitch clip fr », « twitch fr », « twitch live », « twitch streamers »), sans bourrage ; ce sont des mots de phrase, pas des hashtags.
 - Plus jamais « en 90 sec » (les shorts font 8-15 s, le long 61-66 s) : retirer aussi de la bio quand Mathieu la modifie. youtube.json : même trame pour la description ; le premier commentaire donné par tools/yt_meta.py suit la même logique.
 - HASHTAGS : UNIQUEMENT ceux de HASHTAGS.md (volumes vérifiés par Mathieu dans la recherche TikTok le 14/12). #TwitchFR et tout tag non vérifié sont retirés : ne jamais en inventer, tools/hashtags.py ne sort que des tags vérifiés ; si le sujet n'a pas de tag vérifié, utiliser #Gaming ou #Humour plutôt qu'un tag inventé. Accents : #Actualité avec accent.
+
+## TEST PRIORITÉ INOXTAG (décidé par Mathieu le 15/12/2026 — fait foi)
+- Constat : le clip Michou × Inoxtag du 14/12 a fait 3 892 vues (autres clips ~600-700) et 21,8 s de temps regardé. Un seul clip : on teste, on ne conclut pas.
+- RÈGLE : chercher EN PRIORITÉ des moments où Inoxtag est l'acteur principal (sa chaîne, ses vidéos, lives, invité chez d'autres créateurs : Michou, Squeezie, Gotaga, Kameto…). Max 1 clip Inoxtag par jour et 3 par semaine (la règle de diversité des créateurs s'applique). Jamais de moment où il n'est que cité.
+- Hashtag : #Inoxtag (vérifié, 671,8 k) via tools/hashtags.py --streamer "#Inoxtag". Sinon mêmes règles (clash / anecdote / réaction, droits, aucune prise de position).
+- Suivi : dans published.json noter "inox": true pour chaque clip concerné. CONCLURE à 6 clips Inoxtag (vues, temps regardé, abonnés) contre la moyenne des autres, dans `analyses` du HUB, puis garder / arrêter.
