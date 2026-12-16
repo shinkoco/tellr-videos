@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-14T07:30:00+01:00",
- "date_label": "lundi 14 décembre",
+ "updated": "2026-12-16T07:05:00+01:00",
+ "date_label": "mercredi 16 décembre",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "3 clips programmés aujourd'hui (Michou, Kameto, Mastu)",
-  "summary": "14/12 : 3 TikTok (11:23, 15:52, 20:19) et 3 Shorts YouTube (11:44, 16:16, 20:47) programmés. Bilan du lundi dans les analyses.",
+  "headline": "3 vidéos programmées aujourd'hui (Joueur du Grenier, Michou, Mynthos)",
+  "summary": "16/12 : TikTok 09:17, 16:54, 21:23 et Shorts 09:41, 17:13, 21:52. Le Short Michou du 14/12 dépasse 50 000 vues sur YouTube.",
   "today": [
    {
-    "time": "12:47",
+    "time": "09:17",
     "platform": "TikTok",
-    "title": "MasterSnakou (court)",
+    "title": "Joueur du Grenier (court)",
     "status": "programmé"
    },
    {
-    "time": "18:07",
+    "time": "16:54",
     "platform": "TikTok",
-    "title": "LE MOMENT DU JOUR #1 : Avec Zack (long)",
+    "title": "Michou (court)",
     "status": "programmé"
    },
    {
-    "time": "22:31",
+    "time": "21:23",
     "platform": "TikTok",
-    "title": "Wankil Studio (court)",
+    "title": "LE MOMENT DU JOUR #2 : Mynthos (long)",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
     "day": "Demain",
-    "text": "3 clips TikTok et 3 Shorts en heures tournantes"
+    "text": "2 courts et 1 long en heures tournantes"
    }
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
   "growth": {
-   "followers": 1186,
+   "followers": 1187,
    "goal": 1000,
-   "followers_delta": 5,
-   "followers_note": "1 186 au relevé du 13/12 (+5 depuis le 06/12).",
-   "views_7d": 27128,
-   "views_prev_7d": 350499,
+   "followers_delta": 3,
+   "followers_note": "1 187 au relevé du 15/12 (+3 depuis le 08/12).",
+   "views_7d": 23795,
+   "views_prev_7d": 147308,
    "avg_views": 957,
    "avg_watch": 10.2,
    "avg_note": "Vues reçues du 07 au 13/12 contre 30/11 au 06/12. 21 clips TikTok publiés du 07 au 13/12, médiane 691.",
@@ -226,12 +226,16 @@
    }
   },
   "notes": [
+   "16/12 : heures tirées 09:17 (fenêtre test), 16:54, 21:23. Court Michou choisi par estimation ; les 2 autres viennent de clips Twitch. 3 créateurs distincts, 1 moment fort.",
+   "Hit : Short Michou × Inox du 14/12 à 52 293 vues sur YouTube (13 commentaires). Un autre moment de la même vidéo est programmé aujourd'hui.",
+   "Test Inoxtag : aucun nouveau moment où il est clairement l'acteur principal, pas de clip marqué inox aujourd'hui.",
+   "Court LittleBigWhale monté puis remplacé par le court Michou avant publication.",
+   "Réponses : 0 TikTok, 2 YouTube. Étiquette IA retirée sur les 3 Shorts d'hier (accepté).",
    "TELLR 15/12 : 1re journée offre 2 courts + 1 long, sans voix off. 3 créateurs distincts. Moments par estimation (pas de heatmap sur les extraits). YouTube 13:06, 18:29, 22:58. Réponses aux commentaires et mises à jour de stats non faites ce jour.",
    "Heures tirées : TikTok 11:23, 15:52, 20:19 ; Shorts 11:44, 16:16, 20:47.",
    "Format fort : 2 sur 3 (Michou, Mastu). Aucun clip à chaud (rien de net chez les streamers ce matin).",
    "Michou : sous-titres d'origine coupés au recadrage, gros mot non sous-titré. Mastu : trois passages du jeu montés dans l'ordre. Kameto : images de GTA VI avec arme (braquage dans le jeu).",
-   "Sources YouTube : 8 reçues, 3 utilisées, 4 marquées épuisées, 4 liens ajoutés (Wankil, Popcorn, Zack, Mcfly et Carlito).",
-   "Réponses : 0 TikTok, 0 YouTube. Étiquette IA retirée sur les 3 Shorts d'hier. Limite YouTube : 3 Shorts par jour, sans erreur relevée."
+   "Sources YouTube : 8 reçues, 3 utilisées, 4 marquées épuisées, 4 liens ajoutés (Wankil, Popcorn, Zack, Mcfly et Carlito)."
   ],
   "analyses": [
    {
@@ -341,6 +345,174 @@
   ],
   "videos": [
    {
+    "date": "2026-12-15T21:58:00Z",
+    "platform": "YouTube",
+    "title": "Réaction Wankil Studio : « très mauvais en survie »",
+    "duration": 12,
+    "type": "vidéo",
+    "views": 412,
+    "likes": 2,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-15T21:31:41.000Z",
+    "platform": "TikTok",
+    "title": "Wankil Studio réagit à une vidéo virale : « Il est très mauvais en survie. »",
+    "duration": 11.267,
+    "type": "vidéo",
+    "views": 219,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 14.2,
+    "completion": 0.3447
+   },
+   {
+    "date": "2026-12-15T17:29:00Z",
+    "platform": "YouTube",
+    "title": "Avec Zack : il refuse un contrat énorme, pourquoi ?",
+    "duration": 64,
+    "type": "vidéo",
+    "views": 83,
+    "likes": 0,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-15T17:07:56.000Z",
+    "platform": "TikTok",
+    "title": "Il refuse un contrat énorme. Pourquoi ? Avec Zack, le dilemme d'un partenariat arrivé just",
+    "duration": 63.526,
+    "type": "vidéo",
+    "views": 323,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 19.2,
+    "completion": 0.0514
+   },
+   {
+    "date": "2026-12-15T12:06:00Z",
+    "platform": "YouTube",
+    "title": "Twitch clip fr : MasterSnakou et le supplément raclette",
+    "duration": 12,
+    "type": "vidéo",
+    "views": 73,
+    "likes": 0,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-15T11:47:39.000Z",
+    "platform": "TikTok",
+    "title": "Twitch clip fr : MasterSnakou compose son sandwich en live et jure que le supplément racle",
+    "duration": 11.267,
+    "type": "vidéo",
+    "views": 222,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 3.1,
+    "completion": 0.05
+   },
+   {
+    "date": "2026-12-14T19:47:00Z",
+    "platform": "YouTube",
+    "title": "Extrait de vidéo : chez Mastu, le jeu des tortillas",
+    "duration": 67,
+    "type": "vidéo",
+    "views": 642,
+    "likes": 21,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-14T19:19:49.000Z",
+    "platform": "TikTok",
+    "title": "Extrait de vidéo : chez Mastu, le jeu des tortillas met le sérieux de tout le monde à l'ép",
+    "duration": 66.539,
+    "type": "vidéo",
+    "views": 728,
+    "likes": 18,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 9.5,
+    "completion": 0.0091
+   },
+   {
+    "date": "2026-12-14T15:16:00Z",
+    "platform": "YouTube",
+    "title": "Réaction GTA 6 : Kameto et le braquage pour un café",
+    "duration": 73,
+    "type": "vidéo",
+    "views": 59,
+    "likes": 0,
+    "comments": 1,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-14T14:52:47.000Z",
+    "platform": "TikTok",
+    "title": "Réaction : Kameto sur GTA 6, quand un café impayé tourne au braquage.",
+    "duration": 72.534,
+    "type": "vidéo",
+    "views": 669,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "watch": 8.2,
+    "completion": 0.0042
+   },
+   {
+    "date": "2026-12-14T10:44:00Z",
+    "platform": "YouTube",
+    "title": "Extrait de vidéo : chez Michou, qui Inox aime-t-il le moins ?",
+    "duration": 69,
+    "type": "vidéo",
+    "views": 52293,
+    "likes": 575,
+    "comments": 13,
+    "shares": null,
+    "saves": null,
+    "watch": null,
+    "completion": null
+   },
+   {
+    "date": "2026-12-14T10:23:41.000Z",
+    "platform": "TikTok",
+    "title": "Extrait de vidéo : chez Michou, Inox doit donner le téléphone à la personne qu'il aime le ",
+    "duration": 68.522,
+    "type": "vidéo",
+    "views": 3899,
+    "likes": 43,
+    "comments": 0,
+    "shares": 1,
+    "saves": 5,
+    "watch": 21.8,
+    "completion": 0.0148
+   },
+   {
     "date": "2026-12-13T21:04:09Z",
     "platform": "YouTube",
     "title": "Extrait de live : l'addition du Masterkill chez Gotaga, plus de 13 000 euros.",
@@ -355,18 +527,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-13T20:37:43Z",
+    "date": "2026-12-13T20:37:43.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : l'addition du Masterkill chez Gotaga, plus",
-    "duration": 63,
+    "duration": 62.529,
     "type": "vidéo",
-    "views": 621,
+    "views": 625,
     "likes": 4,
+    "comments": 2,
+    "shares": 1,
     "saves": 0,
-    "watch": 8.8,
-    "completion": 0.006,
-    "comments": 0,
-    "shares": 0
+    "watch": 13.5,
+    "completion": 0.0059
    },
    {
     "date": "2026-12-13T16:34:34Z",
@@ -383,18 +555,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-13T16:11:42Z",
+    "date": "2026-12-13T16:11:42.000Z",
     "platform": "TikTok",
     "title": "Réaction : Joyca parle de Maxime Biaggi, « ça va être mon sa",
-    "duration": 68,
+    "duration": 68.225,
     "type": "vidéo",
-    "views": 621,
+    "views": 632,
     "likes": 2,
-    "saves": 0,
-    "watch": 8.3,
-    "completion": 0.0075,
     "comments": 0,
-    "shares": 0
+    "shares": 1,
+    "saves": 1,
+    "watch": 8.2,
+    "completion": 0.0074
    },
    {
     "date": "2026-12-13T08:57:26Z",
@@ -411,18 +583,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-13T08:38:48Z",
+    "date": "2026-12-13T08:38:48.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : chez Anyme023, la pyramide de gobelets fac",
-    "duration": 64,
+    "duration": 64.065,
     "type": "vidéo",
     "views": 691,
     "likes": 2,
+    "comments": 0,
+    "shares": 0,
     "saves": 0,
     "watch": 7.4,
-    "completion": 0.0124,
-    "comments": 0,
-    "shares": 0
+    "completion": 0.0124
    },
    {
     "date": "2026-12-12T22:02:27Z",
@@ -439,18 +611,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-12T21:34:45Z",
+    "date": "2026-12-12T21:34:45.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : chez Squeezie, « Qui aura l'objet piégé ? » tourne au bluff général.",
-    "duration": 62,
+    "duration": 61.526,
     "type": "vidéo",
-    "views": 650,
+    "views": 656,
     "likes": 17,
     "comments": 0,
     "shares": 1,
     "saves": 0,
-    "watch": 8.6,
-    "completion": 0.0158
+    "watch": 8.5,
+    "completion": 0.0156
    },
    {
     "date": "2026-12-12T17:38:14Z",
@@ -467,18 +639,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-12T17:11:43Z",
+    "date": "2026-12-12T17:11:43.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : chez Amixem, une candidate annonce au jury qu'elle reviendra dans quelques heures.",
-    "duration": 62,
+    "duration": 61.526,
     "type": "vidéo",
-    "views": 697,
-    "likes": 11,
+    "views": 703,
+    "likes": 12,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
+    "saves": 1,
     "watch": 9.0,
-    "completion": 0.0255
+    "completion": 0.0252
    },
    {
     "date": "2026-12-12T12:14:04Z",
@@ -495,15 +667,15 @@
     "completion": null
    },
    {
-    "date": "2026-12-12T11:51:45Z",
+    "date": "2026-12-12T11:51:45.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : Locklear et ses amis avancent en équipe dans « Fart Together »… et c'est le chaos.",
-    "duration": 62,
+    "duration": 61.526,
     "type": "vidéo",
-    "views": 645,
+    "views": 646,
     "likes": 2,
     "comments": 0,
-    "shares": 1,
+    "shares": 2,
     "saves": 0,
     "watch": 8.7,
     "completion": 0.0101
@@ -523,10 +695,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-11T19:27:46Z",
+    "date": "2026-12-11T19:27:46.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : chez Domingo, le chantier de la pyramide tourne au règlement de comptes",
-    "duration": 66,
+    "duration": 65.622,
     "type": "vidéo",
     "views": 596,
     "likes": 0,
@@ -551,10 +723,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-11T15:08:45Z",
+    "date": "2026-12-11T15:08:45.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : Doigby sauve la Masterkill de Gotaga, Michou et Inoxtag",
-    "duration": 70,
+    "duration": 69.569,
     "type": "vidéo",
     "views": 639,
     "likes": 24,
@@ -579,10 +751,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-11T10:22:40Z",
+    "date": "2026-12-11T10:22:40.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : Kameto lance GTA 6 et règle les options avec son chat",
-    "duration": 65,
+    "duration": 65.025,
     "type": "vidéo",
     "views": 613,
     "likes": 2,
@@ -607,12 +779,12 @@
     "completion": null
    },
    {
-    "date": "2026-12-10T20:26:45Z",
+    "date": "2026-12-10T20:26:45.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : chez Squeezie, l'imposteur du ballon piégé craque à deux secondes de la fin",
-    "duration": 65,
+    "duration": 65.131,
     "type": "vidéo",
-    "views": 709,
+    "views": 710,
     "likes": 16,
     "comments": 0,
     "shares": 0,
@@ -635,12 +807,12 @@
     "completion": null
    },
    {
-    "date": "2026-12-10T16:19:41Z",
+    "date": "2026-12-10T16:19:41.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : chez Amixem, il vise le championnat du monde de finger skate… et Ana Godefroy s'en mêle",
-    "duration": 75,
+    "duration": 74.56,
     "type": "vidéo",
-    "views": 674,
+    "views": 677,
     "likes": 2,
     "comments": 0,
     "shares": 1,
@@ -663,10 +835,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-10T13:37:46Z",
+    "date": "2026-12-10T13:37:46.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : la pyramide de gobelets d'Anyme023 s'écroule au pire moment",
-    "duration": 69,
+    "duration": 68.523,
     "type": "vidéo",
     "views": 611,
     "likes": 3,
@@ -691,12 +863,12 @@
     "completion": null
    },
    {
-    "date": "2026-12-09T21:23:48Z",
+    "date": "2026-12-09T21:23:48.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : le cadeau piégé de MichouOff, du papier toilette puis le numéro 12",
-    "duration": 75,
+    "duration": 74.539,
     "type": "vidéo",
-    "views": 713,
+    "views": 714,
     "likes": 2,
     "comments": 0,
     "shares": 1,
@@ -719,10 +891,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-09T17:16:40Z",
+    "date": "2026-12-09T17:16:40.000Z",
     "platform": "TikTok",
     "title": "Histoire racontée : une nuit glauque dans un château Airbnb en Normandie",
-    "duration": 72,
+    "duration": 72.065,
     "type": "vidéo",
     "views": 694,
     "likes": 3,
@@ -747,10 +919,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-09T11:59:43Z",
+    "date": "2026-12-09T11:59:43.000Z",
     "platform": "TikTok",
     "title": "Extrait de vidéo : Locklear et la limonade suspecte dans Shift at Midnight",
-    "duration": 77,
+    "duration": 77.035,
     "type": "vidéo",
     "views": 682,
     "likes": 3,
@@ -775,18 +947,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-08T19:14:45Z",
+    "date": "2026-12-08T19:14:45.000Z",
     "platform": "TikTok",
     "title": "Réaction : Viktorovitch analyse la rhétorique de Teddy Riner candidat",
-    "duration": 77,
+    "duration": 77.12,
     "type": "vidéo",
-    "views": 711,
+    "views": 714,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 2,
     "watch": 15.2,
-    "completion": 0.0407
+    "completion": 0.0406
    },
    {
     "date": "2026-12-08T15:51:34Z",
@@ -803,18 +975,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-08T15:23:45Z",
+    "date": "2026-12-08T15:23:45.000Z",
     "platform": "TikTok",
     "title": "Débat : vote par Internet, Jean Massiet défend le vote des personnes âgées",
-    "duration": 57,
+    "duration": 56.705,
     "type": "vidéo",
-    "views": 2344,
+    "views": 2353,
     "likes": 16,
     "comments": 1,
     "shares": 1,
     "saves": 1,
     "watch": 15.3,
-    "completion": 0.0193
+    "completion": 0.0192
    },
    {
     "date": "2026-12-08T10:59:36Z",
@@ -831,18 +1003,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-08T10:38:42Z",
+    "date": "2026-12-08T10:38:42.000Z",
     "platform": "TikTok",
     "title": "Extrait de live : le public déconcentre Gukesh, champion du monde d'échecs",
-    "duration": 60,
+    "duration": 60.438,
     "type": "vidéo",
-    "views": 5048,
+    "views": 5072,
     "likes": 151,
     "comments": 4,
     "shares": 20,
     "saves": 8,
     "watch": 17.2,
-    "completion": 0.0315
+    "completion": 0.0318
    },
    {
     "date": "2026-12-07T20:35:26Z",
@@ -859,18 +1031,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-07T20:30:57Z",
+    "date": "2026-12-07T20:30:57.000Z",
     "platform": "TikTok",
     "title": "Décryptage : le mode en ligne de GTA VI attendu en 2027, selon Bloomberg",
-    "duration": 73,
+    "duration": 72.854,
     "type": "vidéo",
-    "views": 696,
+    "views": 697,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 12.7,
-    "completion": 0.0312
+    "watch": 12.6,
+    "completion": 0.0311
    },
    {
     "date": "2026-12-07T18:00:20Z",
@@ -887,18 +1059,18 @@
     "completion": null
    },
    {
-    "date": "2026-12-07T17:31:08Z",
+    "date": "2026-12-07T17:31:08.000Z",
     "platform": "TikTok",
     "title": "Décryptage : GTA VI, le plus grand lancement de l'histoire de PlayStation",
-    "duration": 69,
+    "duration": 68.907,
     "type": "vidéo",
-    "views": 740,
+    "views": 741,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "watch": 8.5,
-    "completion": 0.0284
+    "completion": 0.0283
    },
    {
     "date": "2026-12-07T11:35:18Z",
@@ -915,10 +1087,10 @@
     "completion": null
    },
    {
-    "date": "2026-12-07T11:31:32Z",
+    "date": "2026-12-07T11:31:32.000Z",
     "platform": "TikTok",
     "title": "Réaction : Teddy Riner candidat à la présidentielle, Samuel Étienne réagit",
-    "duration": 71,
+    "duration": 71.403,
     "type": "vidéo",
     "views": 707,
     "likes": 4,
@@ -929,18 +1101,18 @@
     "completion": 0.0261
    },
    {
-    "date": "2026-12-06T20:30:55Z",
+    "date": "2026-12-06T20:30:55.000Z",
     "platform": "TikTok",
     "title": "Décryptage : GTA VI génère 3,8 milliards de dollars le jour de sa sortie",
-    "duration": 77,
+    "duration": 77.334,
     "type": "vidéo",
-    "views": 733,
+    "views": 734,
     "likes": 2,
     "comments": 0,
     "shares": 1,
     "saves": 0,
     "watch": 9.7,
-    "completion": 0.0151
+    "completion": 0.015
    },
    {
     "date": "2026-12-06T18:00:32Z",
@@ -957,12 +1129,12 @@
     "completion": null
    },
    {
-    "date": "2026-12-06T17:30:56Z",
+    "date": "2026-12-06T17:30:56.000Z",
     "platform": "TikTok",
     "title": "Décryptage : la France en récession technique, d'après l'Insee",
-    "duration": 74,
+    "duration": 74.369,
     "type": "vidéo",
-    "views": 703,
+    "views": 704,
     "likes": 4,
     "comments": 0,
     "shares": 0,
@@ -999,17 +1171,17 @@
     "completion": null
    },
    {
-    "date": "2026-12-06T11:31:19Z",
+    "date": "2026-12-06T11:31:19.000Z",
     "platform": "TikTok",
     "title": "Récit tech : 0,5 seconde de trop a révélé une porte dérobée dans Linux",
-    "duration": 62,
+    "duration": 62.123,
     "type": "vidéo",
     "views": 676,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "watch": 8.8,
+    "watch": 8.1,
     "completion": 0.0151
    },
    {
@@ -1764,6 +1936,14 @@
     [
      "2026-12-13",
      1186
+    ],
+    [
+     "2026-12-14",
+     1186
+    ],
+    [
+     "2026-12-15",
+     1187
     ]
    ],
    "YouTube": [

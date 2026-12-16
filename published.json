@@ -940,7 +940,8 @@
   "format": "debat",
   "force": "fort",
   "zernio_tiktok": "6b1f88a8ea46ea9e20c71090",
-  "zernio_youtube": "6b1f88ad0bc564e82cec14e1"
+  "zernio_youtube": "6b1f88ad0bc564e82cec14e1",
+  "inox": true
  },
  {
   "date": "2026-12-14",
@@ -1053,5 +1054,73 @@
   "a_chaud": false,
   "zernio_tiktok": "6b20d69a93937def75140213",
   "zernio_youtube": "6b20d69d0f15c8551d99be8a"
+ },
+ {
+  "date": "2026-12-16",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "09:17",
+  "streamer": "Joueur du Grenier",
+  "title": "Twitch clip fr : Joueur du Grenier sur GTA aux Game Awards",
+  "source": "Twitch clip AgitatedAstuteTurtleKeyboardCat-iUCjeZI4dfNPzYFj 0-11 s",
+  "file": "clips/2026-12-16/tellr_jdg.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#JoueurDuGrenier",
+   "#Reaction",
+   "#TwitchClips",
+   "#GTA6"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": true,
+  "zernio_tiktok": "6b2228528243b5ea5d0af0d5",
+  "zernio_youtube": "6b2228558243b5ea5d0af0e0"
+ },
+ {
+  "date": "2026-12-16",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "16:54",
+  "streamer": "Michou",
+  "title": "Michou : Fanny doit-elle y aller seule ?",
+  "source": "YouTube 8uxDhZdrxko 870,8-882,8 s (Release sources, estimation)",
+  "file": "clips/2026-12-16/tellr_michou.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Michou",
+   "#Reaction",
+   "#TwitchClips",
+   "#Humour"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b2229193a856ef60bf7d651",
+  "zernio_youtube": "6b22291b1a85d1625a1c2e59"
+ },
+ {
+  "date": "2026-12-16",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "21:23",
+  "streamer": "Mynthos",
+  "title": "Twitch clip fr : Mynthos, l'anecdote du four à pain",
+  "source": "Twitch clip EvilCovertCattleSpicyBoy-bfgS-Rw6ohwbgz3H 0-60 s",
+  "file": "clips/2026-12-16/tellr_mynthos.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Mynthos",
+   "#Reaction",
+   "#TwitchClips",
+   "#Humour"
+  ],
+  "format": "long",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 2,
+  "force": "fort",
+  "a_chaud": false,
+  "zernio_tiktok": "6b22285426c1094eb8987f4e",
+  "zernio_youtube": "6b2228568243b5ea5d0af0e6"
  }
 ]

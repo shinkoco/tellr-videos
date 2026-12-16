@@ -63,6 +63,12 @@
    "forts_trouves": 1,
    "publies": 3,
    "note": "1 fort (Zack, long) + 2 courts moyens ; sources Release, Twitch du jour = clips courts"
+  },
+  {
+   "date": "2026-12-16",
+   "forts_trouves": 1,
+   "publies": 3,
+   "note": "1 fort (Mynthos, long) + 2 courts moyens (Joueur du Grenier, Michou)"
   }
  ],
  "creneaux_ancien": [
@@ -196,6 +202,20 @@
      "18:29",
      "22:58"
     ]
+   },
+   {
+    "date": "2026-12-16",
+    "heures": [
+     "09:17",
+     "16:54",
+     "21:23"
+    ],
+    "youtube": [
+     "09:41",
+     "17:13",
+     "21:52"
+    ],
+    "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
    }
   ]
  },
