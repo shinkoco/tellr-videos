@@ -69,6 +69,12 @@
    "forts_trouves": 1,
    "publies": 3,
    "note": "1 fort (Mynthos, long) + 2 courts moyens (Joueur du Grenier, Michou)"
+  },
+  {
+   "date": "2026-12-17",
+   "forts_trouves": 0,
+   "publies": 3,
+   "note": "aucun moment fort net ; 3 clips Twitch moyens (Domingo long, Gom4rt, Helydia) ; Release YouTube : plus que 2 sources déjà très utilisées"
   }
  ],
  "creneaux_ancien": [
@@ -216,6 +222,19 @@
      "21:52"
     ],
     "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
+   },
+   {
+    "date": "2026-12-17",
+    "heures": [
+     "11:38",
+     "15:47",
+     "20:13"
+    ],
+    "youtube": [
+     "11:57",
+     "16:06",
+     "20:34"
+    ]
    }
   ]
  },

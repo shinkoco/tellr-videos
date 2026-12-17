@@ -1122,5 +1122,73 @@
   "a_chaud": false,
   "zernio_tiktok": "6b22285426c1094eb8987f4e",
   "zernio_youtube": "6b2228568243b5ea5d0af0e6"
+ },
+ {
+  "date": "2026-12-17",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "11:38",
+  "streamer": "Domingo",
+  "title": "Twitch clip fr : pourquoi Domingo ne peut pas se retenir de punir ?",
+  "source": "Twitch clip TemperedGlamorousGuanacoCclamChamp-8Dczx5T1ZzH7Jt_g 0-60 s",
+  "file": "clips/2026-12-17/tellr_domingo.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Domingo",
+   "#LeagueOfLegends",
+   "#Fail",
+   "#Twitch"
+  ],
+  "format": "long",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b237bba2c6ac5800a236746",
+  "zernio_youtube": "6b237bd1b4b3b61bc86f3cad",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 3
+ },
+ {
+  "date": "2026-12-17",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "15:47",
+  "streamer": "Gom4rt",
+  "title": "GTA 6 : « J'aurais dû prendre le GPS »",
+  "source": "Twitch clip JoyousSplendidJackalResidentSleeper-gcIzRwR7ICtflEio 4,2-15 s",
+  "file": "clips/2026-12-17/tellr_gom4rt.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Gom4rt",
+   "#Fail",
+   "#Twitch",
+   "#Gaming"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b237bcf6e7a886695100ba0",
+  "zernio_youtube": "6b237bd2b4b3b61bc86f3cb2"
+ },
+ {
+  "date": "2026-12-17",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "20:13",
+  "streamer": "Helydia",
+  "title": "Twitch clip fr : pourquoi la Xbox d'Helydia l'énerve autant ?",
+  "source": "Twitch clip BreakableBlightedClipsdadBigBrother-bXFGBURzMiyi9kdG 8,2-21,9 s",
+  "file": "clips/2026-12-17/tellr_helydia.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Helydia",
+   "#Fail",
+   "#Twitch",
+   "#Gaming"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b237bd0b4b3b61bc86f3ca9",
+  "zernio_youtube": "6b237bd36e7a886695100bad"
  }
 ]
