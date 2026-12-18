@@ -1,0 +1,49 @@
+{
+ "src": "/home/claude/w/anyme_cc.mp4",
+ "start": 0.0,
+ "end": 9.8,
+ "format": "short",
+ "crop": [
+  450,
+  0,
+  533,
+  948
+ ],
+ "guest": "Anyme023",
+ "source": "Anyme023 · Twitch",
+ "hook": "Il défie une inconnue. Et après ?",
+ "category": "IRL",
+ "takeaway": "Un défi lancé sur la glace.",
+ "captions": [
+  [
+   0.0,
+   1.0,
+   "Ouais, faites *attention*."
+  ],
+  [
+   1.0,
+   2.0,
+   "Ah, c'est comme *moi* !"
+  ],
+  [
+   3.0,
+   5.0,
+   "Tu peux te *rapprocher* ?"
+  ],
+  [
+   5.0,
+   7.0,
+   "Si vous arrivez à m'*attraper*, madame."
+  ],
+  [
+   7.4,
+   8.4,
+   "Tu vas *tuer* quelqu'un !"
+  ],
+  [
+   8.4,
+   9.6,
+   "*Désolé*, désolé !"
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "src": "/home/claude/w/jdg2.mp4",
+ "start": 0.2,
+ "end": 14.8,
+ "format": "short",
+ "crop": [
+  0,
+  120,
+  540,
+  960
+ ],
+ "guest": "Joueur du Grenier",
+ "source": "Joueur du Grenier · Twitch",
+ "hook": "Il y arrive ?",
+ "category": "Jeu vidéo",
+ "takeaway": "Une douche, ça se mérite.",
+ "captions": [
+  [
+   0.1,
+   2.6,
+   "Ah non. Je ne me *doucherai* pas assez vite."
+  ],
+  [
+   3.0,
+   6.0,
+   "Ah *non* ! Non, non !"
+  ]
+ ]
+}
