@@ -1190,5 +1190,73 @@
   "a_chaud": false,
   "zernio_tiktok": "6b237bd0b4b3b61bc86f3ca9",
   "zernio_youtube": "6b237bd36e7a886695100bad"
+ },
+ {
+  "date": "2026-12-18",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "12:52",
+  "streamer": "Joueur du Grenier",
+  "title": "Twitch clip fr : « Je ne me doucherai pas assez vite », Joueur du Grenier panique",
+  "source": "Twitch clip AgitatedAstute...(TrappedMoralCockroach non ; TemperedNaiveNeanderthalHumbleLife-JLavk9XUxPMB-0z_) 0,2-14,8 s",
+  "file": "clips/2026-12-18/tellr_jdg.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#JoueurDuGrenier",
+   "#Drole",
+   "#TwitchClips",
+   "#Gaming"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b24c676e9792393f1c4b6a6",
+  "zernio_youtube": "6b24c689291919b850feab27"
+ },
+ {
+  "date": "2026-12-18",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "17:58",
+  "streamer": "Mastu",
+  "title": "Tu pèses combien de tonnes ? (Mastu, Tu ris t'es projeté)",
+  "source": "YouTube fWey93t8gLE 300-357,3 s du fichier (heatmap, Release sources)",
+  "file": "clips/2026-12-18/tellr_mastu.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Mastu",
+   "#Humour",
+   "#Drole",
+   "#Streamers"
+  ],
+  "format": "long",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b24c677e9792393f1c4b6ab",
+  "zernio_youtube": "6b24c68ac06620776565919b",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 4
+ },
+ {
+  "date": "2026-12-18",
+  "voix_off": false,
+  "type": "divertissement",
+  "heure": "22:21",
+  "streamer": "Anyme023",
+  "title": "Twitch live : Anyme023 lance un défi sur une patinoire",
+  "source": "Twitch clip AlertFitTigerCoolStoryBro-mIC0Wwb7n26zO9Zk 4-11 + 18,6-21,4 s",
+  "file": "clips/2026-12-18/tellr_anyme.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Anyme",
+   "#Humour",
+   "#Drole",
+   "#Streamer"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b24c678c875e98355b22e29",
+  "zernio_youtube": "6b24c68ac0662077656591a2"
  }
 ]

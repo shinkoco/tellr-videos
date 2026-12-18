@@ -75,6 +75,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net ; 3 clips Twitch moyens (Domingo long, Gom4rt, Helydia) ; Release YouTube : plus que 2 sources déjà très utilisées"
+  },
+  {
+   "date": "2026-12-18",
+   "forts_trouves": 0,
+   "publies": 3,
+   "note": "aucun moment fort net ; Twitch du jour pauvre (clips à quelques centaines de vues), Release : 2 sources déjà utilisées ; 3 moyens (Mastu long heatmap, JdG et Anyme courts)"
   }
  ],
  "creneaux_ancien": [
@@ -234,6 +240,19 @@
      "11:57",
      "16:06",
      "20:34"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "heures": [
+     "12:52",
+     "17:58",
+     "22:21"
+    ],
+    "youtube": [
+     "13:11",
+     "18:20",
+     "22:49"
     ]
    }
   ]

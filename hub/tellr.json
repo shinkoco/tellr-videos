@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:15:00+01:00",
+ "updated": "2026-12-18T05:37:45Z",
  "date_label": "jeudi 17 décembre",
  "alerts": [],
  "channel": {
@@ -8,21 +8,21 @@
   "summary": "17/12 : TikTok 11:38, 15:47, 20:13 et Shorts 11:57, 16:06, 20:34. Le Short Michou × Inox du 14/12 est à 65 428 vues ; YouTube passe à 29 abonnés.",
   "today": [
    {
-    "time": "11:38",
+    "time": "12:52",
     "platform": "TikTok",
-    "title": "LE MOMENT DU JOUR #3 : Domingo (long)",
+    "title": "Joueur du Grenier (court)",
     "status": "programmé"
    },
    {
-    "time": "15:47",
+    "time": "17:58",
     "platform": "TikTok",
-    "title": "Gom4rt, GTA VI (court)",
+    "title": "Mastu : LE MOMENT DU JOUR #4 (long)",
     "status": "programmé"
    },
    {
-    "time": "20:13",
+    "time": "22:21",
     "platform": "TikTok",
-    "title": "Helydia (court)",
+    "title": "Anyme023 (court)",
     "status": "programmé"
    }
   ],
@@ -217,6 +217,8 @@
    }
   },
   "notes": [
+   "18/12 : heures tirées TikTok 12:52, 17:58, 22:21 ; YouTube 13:11, 18:20, 22:49. Long = Mastu (moment issu de la heatmap), courts = Twitch (estimation). Aucun moment fort net : Twitch du jour pauvre, Release quasi épuisée (plus que 2 sources déjà utilisées) : il faut remplir sources/todo.txt avec des créateurs variés.",
+   "Réponses aux commentaires : 0 aujourd'hui (non traité ce passage). Contrôle IA YouTube mis à jour sur les 3 Shorts du 17/12.",
    "17/12 : heures tirées 11:38, 15:47, 20:13. 3 créateurs distincts, moments choisis par estimation (clips Twitch, pas de heatmap), aucun moment fort net.",
    "Test Inoxtag : aucun moment exploitable trouvé aujourd'hui.",
    "Release « sources » : il ne reste que 2 vidéos déjà très utilisées ; lancer REPLIK-sources.command redonnerait de la matière.",
