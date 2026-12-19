@@ -1,0 +1,54 @@
+{
+ "src": "/tmp/w/snak.mp4",
+ "start": 39.3,
+ "end": 48.2,
+ "format": "short",
+ "crop": [
+  560,
+  0,
+  608,
+  1080
+ ],
+ "guest": "MasterSnakou",
+ "source": "MasterSnakou · Twitch",
+ "hook": "À quoi sert la voiture ?",
+ "category": "Humour",
+ "takeaway": "Pour cent mètres, la voiture n'était pas indispensable.",
+ "captions": [
+  [
+   0.3,
+   1.2,
+   "Qu'il va à *pied*,"
+  ],
+  [
+   1.5,
+   2.2,
+   "mais ouais,"
+  ],
+  [
+   3.2,
+   4.3,
+   "*bonne* question,"
+  ],
+  [
+   4.9,
+   5.7,
+   "en vrai, le *mieux*"
+  ],
+  [
+   5.8,
+   6.9,
+   "c'est qu'il y ait une *voiture*,"
+  ],
+  [
+   7.0,
+   7.9,
+   "mais pour 100 mètres,"
+  ],
+  [
+   8.0,
+   8.9,
+   "c'est un peu *ridicule*"
+  ]
+ ]
+}

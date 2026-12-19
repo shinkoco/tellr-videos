@@ -1,0 +1,69 @@
+{
+ "src": "/tmp/w/kam1.mp4",
+ "start": 17.8,
+ "end": 29.5,
+ "format": "short",
+ "crop": [
+  640,
+  0,
+  540,
+  960
+ ],
+ "guest": "Kameto",
+ "source": "Kameto · Twitch",
+ "hook": "Numéro un, et rien ?",
+ "category": "Twitch",
+ "takeaway": "Six ans numéro un, Kameto attend un geste de Twitch.",
+ "captions": [
+  [
+   0.2,
+   1.5,
+   "Six ans *top 1* FR,"
+  ],
+  [
+   1.6,
+   2.5,
+   "il m'envoie *rien*,"
+  ],
+  [
+   2.6,
+   3.3,
+   "c'est *énorme*."
+  ],
+  [
+   3.2,
+   4.1,
+   "Et *Twitch*, les gars,"
+  ],
+  [
+   4.2,
+   4.9,
+   "on va parler déjà"
+  ],
+  [
+   5.0,
+   6.4,
+   "vous m'enlevez mes *VOD* H24"
+  ],
+  [
+   7.5,
+   8.7,
+   "Là, ça fait six ans,"
+  ],
+  [
+   8.9,
+   9.9,
+   "je suis *numéro un*."
+  ],
+  [
+   10.1,
+   11.0,
+   "Envoyez-moi un truc *spécial*,"
+  ],
+  [
+   11.1,
+   11.65,
+   "les mecs"
+  ]
+ ]
+}
