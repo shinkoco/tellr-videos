@@ -1258,5 +1258,73 @@
   "a_chaud": false,
   "zernio_tiktok": "6b24c678c875e98355b22e29",
   "zernio_youtube": "6b24c68ac0662077656591a2"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "09:41",
+  "streamer": "Kameto",
+  "title": "Twitch clip fr : Kameto, six ans numéro un, réclame un truc spécial à Twitch.",
+  "source": "Twitch clip PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X 17,8-29,5 s (estimation)",
+  "file": "clips/2026-12-19/tellr_kameto.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#Kameto",
+   "#TwitchMoments",
+   "#StreamerClips",
+   "#Gaming"
+  ],
+  "format": "court",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b2619686a89f6b8db0d5856",
+  "zernio_youtube": "6b26197e24392b01972dd945"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "16:47",
+  "streamer": "MasterSnakou",
+  "title": "Twitch live : MasterSnakou se demande à quoi sert la voiture pour cent mètres.",
+  "source": "Twitch clip PlacidSpineyAniseLeeroyJenkins-Y2q04MJPveo7wO24 39,3-48,2 s (estimation)",
+  "file": "clips/2026-12-19/tellr_snakou.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#MasterSnakou",
+   "#Humour",
+   "#StreamerClips",
+   "#Twitch"
+  ],
+  "format": "court",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b26196924392b01972dd8e7",
+  "zernio_youtube": "6b26197eaa22de83f89a4cd1"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "21:14",
+  "streamer": "JLTomy",
+  "title": "Tu m'as pété dessus ? Twitch clip fr au Subathon Miami de JLTomy.",
+  "source": "Twitch clip FrozenSourEchidnaMingLee-2nflezbI7WmuBXlS 0-59,4 s (estimation)",
+  "file": "clips/2026-12-19/tellr_jltomy.mp4",
+  "type": "divertissement",
+  "hashtags": [
+   "#TELLR",
+   "#JLTomy",
+   "#Humour",
+   "#StreamerClips",
+   "#Twitch"
+  ],
+  "format": "long",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "zernio_tiktok": "6b2619696a89f6b8db0d585b",
+  "zernio_youtube": "6b26197f24392b01972dd94e",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 5
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:37:45Z",
+ "updated": "2026-12-19T06:50:00+01:00",
  "date_label": "jeudi 17 décembre",
  "alerts": [],
  "channel": {
@@ -8,21 +8,21 @@
   "summary": "17/12 : TikTok 11:38, 15:47, 20:13 et Shorts 11:57, 16:06, 20:34. Le Short Michou × Inox du 14/12 est à 65 428 vues ; YouTube passe à 29 abonnés.",
   "today": [
    {
-    "time": "12:52",
+    "time": "09:41",
     "platform": "TikTok",
-    "title": "Joueur du Grenier (court)",
+    "title": "Kameto (court)",
     "status": "programmé"
    },
    {
-    "time": "17:58",
+    "time": "16:47",
     "platform": "TikTok",
-    "title": "Mastu : LE MOMENT DU JOUR #4 (long)",
+    "title": "MasterSnakou (court)",
     "status": "programmé"
    },
    {
-    "time": "22:21",
+    "time": "21:14",
     "platform": "TikTok",
-    "title": "Anyme023 (court)",
+    "title": "JLTomy (long)",
     "status": "programmé"
    }
   ],
@@ -230,7 +230,8 @@
    "Réponses : 0 TikTok, 2 YouTube. Étiquette IA retirée sur les 3 Shorts d'hier (accepté).",
    "TELLR 15/12 : 1re journée offre 2 courts + 1 long, sans voix off. 3 créateurs distincts. Moments par estimation (pas de heatmap sur les extraits). YouTube 13:06, 18:29, 22:58. Réponses aux commentaires et mises à jour de stats non faites ce jour.",
    "Heures tirées : TikTok 11:23, 15:52, 20:19 ; Shorts 11:44, 16:16, 20:47.",
-   "Format fort : 2 sur 3 (Michou, Mastu). Aucun clip à chaud (rien de net chez les streamers ce matin)."
+   "Format fort : 2 sur 3 (Michou, Mastu). Aucun clip à chaud (rien de net chez les streamers ce matin).",
+   "TELLR 19/12 : 3 clips programmés (09:41, 16:47, 21:14), moments par estimation (pas de heatmap), 3 créateurs distincts ; Twitch pauvre, Release épuisée (sources déjà utilisées) ; 0 moment fort net. Réponses aux commentaires et stats HUB non mises à jour ce jour."
   ],
   "analyses": [
    {

@@ -81,6 +81,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net ; Twitch du jour pauvre (clips à quelques centaines de vues), Release : 2 sources déjà utilisées ; 3 moyens (Mastu long heatmap, JdG et Anyme courts)"
+  },
+  {
+   "date": "2026-12-19",
+   "forts_trouves": 0,
+   "publies": 3,
+   "note": "aucun moment fort net ; Twitch du jour pauvre, Release : sources déjà utilisées ; 3 moyens (Kameto, MasterSnakou courts, JLTomy long) ; moments par estimation"
   }
  ],
  "creneaux_ancien": [
@@ -254,6 +260,20 @@
      "18:20",
      "22:49"
     ]
+   },
+   {
+    "date": "2026-12-19",
+    "heures": [
+     "09:41",
+     "16:47",
+     "21:14"
+    ],
+    "youtube": [
+     "09:58",
+     "17:09",
+     "21:37"
+    ],
+    "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
    }
   ]
  },

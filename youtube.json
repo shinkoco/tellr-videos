@@ -601,5 +601,32 @@
   "description": "voir Zernio 6b24c68ac0662077656591a2",
   "file": "clips/2026-12-18/tellr_anyme.mp4",
   "youtube": "programmé 2026-12-18T22:49"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "09:58",
+  "streamer": "Kameto",
+  "title": "Twitch clip fr : Kameto, six ans numéro un, réclame un truc spécial à Twitch.",
+  "description": "voir Zernio 6b26197e24392b01972dd945",
+  "file": "clips/2026-12-19/tellr_kameto.mp4",
+  "youtube": "programmé 2026-12-19T09:58"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "17:09",
+  "streamer": "MasterSnakou",
+  "title": "Twitch live : MasterSnakou se demande à quoi sert la voiture pour cent mètres.",
+  "description": "voir Zernio 6b26197eaa22de83f89a4cd1",
+  "file": "clips/2026-12-19/tellr_snakou.mp4",
+  "youtube": "programmé 2026-12-19T17:09"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "21:37",
+  "streamer": "JLTomy",
+  "title": "Tu m'as pété dessus ? Twitch clip fr au Subathon Miami de JLTomy.",
+  "description": "voir Zernio 6b26197f24392b01972dd94e",
+  "file": "clips/2026-12-19/tellr_jltomy.mp4",
+  "youtube": "programmé 2026-12-19T21:37"
  }
 ]
