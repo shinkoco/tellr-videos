@@ -1,0 +1,39 @@
+{
+ "src": "/tmp/w/am.mp4",
+ "start": 12.9,
+ "end": 21.9,
+ "crop": [
+  1312,
+  0,
+  608,
+  1080
+ ],
+ "guest": "Antoine Daniel",
+ "source": "Antoine Daniel · Twitch",
+ "format": "short",
+ "hook": "Il vient de gagner combien ?",
+ "category": "Réaction",
+ "takeaway": "Sur GTA VI aussi, un compte en banque qui explose fait crier.",
+ "captions": [
+  [
+   1.2,
+   2.8,
+   "Je suis *millionnaire* !"
+  ],
+  [
+   4.0,
+   4.8,
+   "*Énorme* !"
+  ],
+  [
+   4.8,
+   6.4,
+   "*BOUM* !"
+  ],
+  [
+   6.6,
+   8.8,
+   "*One million* dollars !"
+  ]
+ ]
+}

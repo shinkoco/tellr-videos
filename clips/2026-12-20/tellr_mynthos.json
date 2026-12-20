@@ -1,0 +1,44 @@
+{
+ "src": "/tmp/w/my_cut.mp4",
+ "start": 0.0,
+ "end": 8.2,
+ "crop": [
+  1312,
+  0,
+  608,
+  1080
+ ],
+ "guest": "Mynthos",
+ "source": "Mynthos · Twitch",
+ "format": "short",
+ "hook": "C'est qui, ça ?",
+ "category": "Humour",
+ "takeaway": "Dans Meltdown Crew, un mauvais achat finit toujours par se voir.",
+ "captions": [
+  [
+   0.3,
+   1.2,
+   "C'est *qui*, ça ?"
+  ],
+  [
+   2.2,
+   2.7,
+   "Tiens."
+  ],
+  [
+   2.8,
+   4.3,
+   "Le *multi-kill* de quoi ?"
+  ],
+  [
+   4.9,
+   6.5,
+   "Et pourquoi l'action on n'entend *jamais* ?"
+  ],
+  [
+   6.6,
+   8.1,
+   "Pourquoi t'as acheté la *barre*, Zérator ?"
+  ]
+ ]
+}

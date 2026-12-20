@@ -1,0 +1,70 @@
+{
+ "src": "/tmp/w/ka.mp4",
+ "start": 0.0,
+ "end": 60.0,
+ "end_secs": 4.5,
+ "crop": [
+  656,
+  0,
+  608,
+  1080
+ ],
+ "guest": "Kaatsup",
+ "source": "Kaatsup · Twitch",
+ "hook": "Comment faire partir son chat du PC ?",
+ "category": "Humour",
+ "rubrique": "LE MOMENT DU JOUR #6",
+ "takeaway": "Entre un chat et un PC allumé, c'est le chat qui gagne.",
+ "captions": [
+  [
+   0.1,
+   2.3,
+   "Je vais faire un truc de *bâtard*,"
+  ],
+  [
+   2.4,
+   4.6,
+   "mais c'est la seule *solution*"
+  ],
+  [
+   18.5,
+   20.0,
+   "C'est l'appel de la *bouffe*."
+  ],
+  [
+   21.0,
+   23.1,
+   "C'est le seul moyen de le faire *dégager*."
+  ],
+  [
+   41.8,
+   43.2,
+   "C'est *terrible* ce que je viens de lui faire,"
+  ],
+  [
+   43.3,
+   44.8,
+   "en plus il lui reste des *croquettes*."
+  ],
+  [
+   50.5,
+   52.5,
+   "Mais les gars, il était prêt à me *bouffer*."
+  ],
+  [
+   53.0,
+   55.7,
+   "Parce qu'il ne voulait pas partir du *PC*."
+  ],
+  [
+   55.9,
+   58.1,
+   "Non mais une *blague*, le mec coupe mon *stream*"
+  ],
+  [
+   58.2,
+   60.0,
+   "et après il se pose sur mon *PC*"
+  ]
+ ]
+}
