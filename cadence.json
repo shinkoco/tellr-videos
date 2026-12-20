@@ -87,6 +87,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net ; Twitch du jour pauvre, Release : sources déjà utilisées ; 3 moyens (Kameto, MasterSnakou courts, JLTomy long) ; moments par estimation"
+  },
+  {
+   "date": "2026-12-20",
+   "forts_trouves": 0,
+   "publies": 3,
+   "note": "aucun moment fort net ; Release vide, Twitch du jour : 3 moyens (Kaatsup long, Antoine Daniel, Mynthos courts) ; moments par estimation"
   }
  ],
  "creneaux_ancien": [
@@ -274,6 +280,19 @@
      "21:37"
     ],
     "note": "fenêtre A remplacée par la fenêtre test 08:00-10:00 (A bloquée par la règle des 45 min)"
+   },
+   {
+    "date": "2026-12-20",
+    "heures": [
+     "11:47",
+     "15:44",
+     "20:17"
+    ],
+    "youtube": [
+     "12:09",
+     "16:07",
+     "20:41"
+    ]
    }
   ]
  },

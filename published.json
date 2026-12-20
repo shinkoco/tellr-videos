@@ -1326,5 +1326,73 @@
   "zernio_youtube": "6b26197f24392b01972dd94e",
   "rubrique": "LE MOMENT DU JOUR",
   "n": 5
+ },
+ {
+  "date": "2026-12-20",
+  "type": "divertissement",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "heure": "11:47",
+  "streamer": "Kaatsup",
+  "title": "Twitch clip fr : comment faire partir son chat du PC ?",
+  "source": "Twitch clip InspiringCarelessEggplantImGlitch-vhsFbAnINH4byIaY 0-60 s (estimation)",
+  "file": "clips/2026-12-20/tellr_kaatsup.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Kaatsup",
+   "#Reaction",
+   "#Streamer",
+   "#Humour"
+  ],
+  "format": "long",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 6,
+  "zernio_tiktok": "6b2768120f8a0840110bbc40",
+  "zernio_youtube": "6b27682d9e98d568598ce954"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "divertissement",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "heure": "15:44",
+  "streamer": "Antoine Daniel",
+  "title": "Twitch fr : Antoine Daniel millionnaire sur GTA VI",
+  "source": "Twitch clip GiftedGenius…/AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf 12,9-21,9 s (estimation)",
+  "file": "clips/2026-12-20/tellr_antoinedaniel.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#AntoineDaniel",
+   "#Reaction",
+   "#Streamer",
+   "#GTA6"
+  ],
+  "format": "court",
+  "zernio_tiktok": "6b27681f3c7fbf8b055e9c42",
+  "zernio_youtube": "6b27682f3c7fbf8b055e9c58"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "divertissement",
+  "voix_off": false,
+  "force": "moyen",
+  "a_chaud": false,
+  "heure": "20:17",
+  "streamer": "Mynthos",
+  "title": "Twitch live : Mynthos, « C'est qui, ça ? » sur Meltdown Crew",
+  "source": "Twitch clip SmilingNeighborlyScallionLitty-nRBRTjsEJ9u6GpOt 11,9-16,5 + 19,2-22,8 s (estimation)",
+  "file": "clips/2026-12-20/tellr_mynthos.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Mynthos",
+   "#Reaction",
+   "#Streamer",
+   "#Gaming"
+  ],
+  "format": "court",
+  "zernio_tiktok": "6b2768200f8a0840110bbc6d",
+  "zernio_youtube": "6b27682f3bd91f6789c1418b"
  }
 ]

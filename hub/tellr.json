@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:50:00+01:00",
+ "updated": "2026-12-20T06:35:00+01:00",
  "date_label": "jeudi 17 décembre",
  "alerts": [],
  "channel": {
@@ -8,21 +8,21 @@
   "summary": "17/12 : TikTok 11:38, 15:47, 20:13 et Shorts 11:57, 16:06, 20:34. Le Short Michou × Inox du 14/12 est à 65 428 vues ; YouTube passe à 29 abonnés.",
   "today": [
    {
-    "time": "09:41",
+    "time": "11:47",
     "platform": "TikTok",
-    "title": "Kameto (court)",
+    "title": "Kaatsup (long)",
     "status": "programmé"
    },
    {
-    "time": "16:47",
+    "time": "15:44",
     "platform": "TikTok",
-    "title": "MasterSnakou (court)",
+    "title": "Antoine Daniel (court)",
     "status": "programmé"
    },
    {
-    "time": "21:14",
+    "time": "20:17",
     "platform": "TikTok",
-    "title": "JLTomy (long)",
+    "title": "Mynthos (court)",
     "status": "programmé"
    }
   ],
@@ -217,6 +217,10 @@
    }
   },
   "notes": [
+   "20/12 : heures tirées TikTok 11:47, 15:44, 20:17 ; YouTube 12:09, 16:07, 20:41. 3 créateurs distincts. Moments choisis par estimation (clips Twitch, pas de heatmap), aucun moment fort net.",
+   "Release « sources » vide : Twitch seul. Lancer REPLIK-sources.command redonnerait de la matière.",
+   "Quota API YouTube épuisé ce matin : contrôle IA non appliqué aux Shorts du 18 et 19/12 (1 sur 3 passé), à refaire demain. Réponses aux commentaires : 0 (non traité).",
+   "Stats HUB (growth, vidéos, analyses du dimanche) non rafraîchies ce passage.",
    "18/12 : heures tirées TikTok 12:52, 17:58, 22:21 ; YouTube 13:11, 18:20, 22:49. Long = Mastu (moment issu de la heatmap), courts = Twitch (estimation). Aucun moment fort net : Twitch du jour pauvre, Release quasi épuisée (plus que 2 sources déjà utilisées) : il faut remplir sources/todo.txt avec des créateurs variés.",
    "Réponses aux commentaires : 0 aujourd'hui (non traité ce passage). Contrôle IA YouTube mis à jour sur les 3 Shorts du 17/12.",
    "17/12 : heures tirées 11:38, 15:47, 20:13. 3 créateurs distincts, moments choisis par estimation (clips Twitch, pas de heatmap), aucun moment fort net.",
@@ -224,14 +228,7 @@
    "Release « sources » : il ne reste que 2 vidéos déjà très utilisées ; lancer REPLIK-sources.command redonnerait de la matière.",
    "Réponses : 0 TikTok, 1 YouTube. Étiquette IA retirée sur les 3 Shorts d'hier (accepté).",
    "16/12 : heures tirées 09:17 (fenêtre test), 16:54, 21:23. Court Michou choisi par estimation ; les 2 autres viennent de clips Twitch. 3 créateurs distincts, 1 moment fort.",
-   "Hit : Short Michou × Inox du 14/12 à 52 293 vues sur YouTube (13 commentaires). Un autre moment de la même vidéo est programmé aujourd'hui.",
-   "Test Inoxtag : aucun nouveau moment où il est clairement l'acteur principal, pas de clip marqué inox aujourd'hui.",
-   "Court LittleBigWhale monté puis remplacé par le court Michou avant publication.",
-   "Réponses : 0 TikTok, 2 YouTube. Étiquette IA retirée sur les 3 Shorts d'hier (accepté).",
-   "TELLR 15/12 : 1re journée offre 2 courts + 1 long, sans voix off. 3 créateurs distincts. Moments par estimation (pas de heatmap sur les extraits). YouTube 13:06, 18:29, 22:58. Réponses aux commentaires et mises à jour de stats non faites ce jour.",
-   "Heures tirées : TikTok 11:23, 15:52, 20:19 ; Shorts 11:44, 16:16, 20:47.",
-   "Format fort : 2 sur 3 (Michou, Mastu). Aucun clip à chaud (rien de net chez les streamers ce matin).",
-   "TELLR 19/12 : 3 clips programmés (09:41, 16:47, 21:14), moments par estimation (pas de heatmap), 3 créateurs distincts ; Twitch pauvre, Release épuisée (sources déjà utilisées) ; 0 moment fort net. Réponses aux commentaires et stats HUB non mises à jour ce jour."
+   "Hit : Short Michou × Inox du 14/12 à 52 293 vues sur YouTube (13 commentaires). Un autre moment de la même vidéo est programmé aujourd'hui."
   ],
   "analyses": [
    {
