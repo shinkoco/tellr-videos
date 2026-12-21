@@ -93,6 +93,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net ; Release vide, Twitch du jour : 3 moyens (Kaatsup long, Antoine Daniel, Mynthos courts) ; moments par estimation"
+  },
+  {
+   "date": "2026-12-21",
+   "forts_trouves": 0,
+   "publies": 3,
+   "note": "aucun moment fort net ; Release vide, Twitch du jour : Mastu (long, compilation de chutes au ski), Squeezie et Yavanah en courts ; moments par estimation"
   }
  ],
  "creneaux_ancien": [
@@ -292,6 +298,19 @@
      "12:09",
      "16:07",
      "20:41"
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "heures": [
+     "13:06",
+     "18:09",
+     "22:19"
+    ],
+    "youtube": [
+     "13:31",
+     "18:34",
+     "22:48"
     ]
    }
   ]

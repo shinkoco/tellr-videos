@@ -1394,5 +1394,76 @@
   "format": "court",
   "zernio_tiktok": "6b2768200f8a0840110bbc6d",
   "zernio_youtube": "6b27682f3bd91f6789c1418b"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "divertissement",
+  "voix_off": false,
+  "a_chaud": false,
+  "inox": false,
+  "heure": "13:06",
+  "streamer": "Squeezie",
+  "title": "Twitch FR : Squeezie réagit à un coup de la finale Valorant",
+  "source": "Twitch clip HappyCalmKaleBudStar-BmXaLnJE5sUsybey 21-29,2 s (estimation)",
+  "file": "clips/2026-12-21/tellr_squeezie.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Squeezie",
+   "#Valorant",
+   "#TwitchMoments",
+   "#Gaming"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "zernio_tiktok": "6b28ba0039177638b632344a",
+  "zernio_youtube": "6b28ba181cfca66958481fdd"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "divertissement",
+  "voix_off": false,
+  "a_chaud": false,
+  "inox": false,
+  "heure": "18:09",
+  "streamer": "Mastu",
+  "title": "Twitch clip FR : Mastu va-t-il rester debout au ski ?",
+  "source": "Twitch clips SquareManlyChickenAliens + FantasticImpartialFloofBloodTrail + BreakableCarefulDugongTriHard (montage 3 passages, estimation)",
+  "file": "clips/2026-12-21/tellr_mastu.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Mastu",
+   "#Fail",
+   "#TwitchMoments",
+   "#Humour"
+  ],
+  "format": "long",
+  "force": "moyen",
+  "rubrique": "LE MOMENT DU JOUR",
+  "n": 7,
+  "zernio_tiktok": "6b28ba08f2ac83ef67b9768d",
+  "zernio_youtube": "6b28ba171cfca66958481fd7"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "divertissement",
+  "voix_off": false,
+  "a_chaud": false,
+  "inox": false,
+  "heure": "22:19",
+  "streamer": "Yavanah",
+  "title": "Twitch clip FR : le Cherry Popper de GTA VI, « Cherry, mensonge »",
+  "source": "Twitch clip LittleUnusualMarjoramTriHard-tOGP6kcWy-USUul1 5,2-9,5 + 23,9-28,4 s (estimation)",
+  "file": "clips/2026-12-21/tellr_yavanah.mp4",
+  "hashtags": [
+   "#TELLR",
+   "#Yavanah",
+   "#GTA6",
+   "#Humour",
+   "#Gaming"
+  ],
+  "format": "court",
+  "force": "moyen",
+  "zernio_tiktok": "6b28ba0af2ac83ef67b9769a",
+  "zernio_youtube": "6b28ba1839177638b6323495"
  }
 ]
