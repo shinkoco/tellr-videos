@@ -1,35 +1,16 @@
 {
- "updated": "2026-12-21T06:34:30Z",
+ "updated": "2026-12-22",
  "date_label": "Lundi 21 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "3 vidéos programmées aujourd'hui (Squeezie, Mastu long, Yavanah)",
-  "summary": "21/12 : TikTok 13:06, 18:09 (long), 22:19 et Shorts 13:31, 18:34, 22:48. 1 190 abonnés TikTok ; 447 vues moyennes sur les 18 clips du 15 au 20/12.",
-  "today": [
-   {
-    "time": "13:06",
-    "platform": "TikTok",
-    "title": "Squeezie (court)",
-    "status": "programmé"
-   },
-   {
-    "time": "18:09",
-    "platform": "TikTok",
-    "title": "Mastu (long, LE MOMENT DU JOUR #7)",
-    "status": "programmé"
-   },
-   {
-    "time": "22:19",
-    "platform": "TikTok",
-    "title": "Yavanah (court)",
-    "status": "programmé"
-   }
-  ],
+  "headline": "TEST A jour 2/14 : aucune publication aujourd'hui (rien d'assez fort)",
+  "summary": "22/12 : aucun moment Inoxtag, collab à fort enjeu ni actu chaude exceptionnelle ; 0 publication plutôt que du remplissage.",
+  "today": [],
   "upcoming": [
    {
     "day": "Demain",
-    "text": "2 courts et 1 long en heures tournantes"
+    "text": "TEST A : 0 à 2 publications, seulement si moment exceptionnel (YouTube d'abord)"
    }
   ],
   "warmup": "Après chaque mise en ligne : liker et répondre aux premiers commentaires.",
@@ -217,6 +198,8 @@
    }
   },
   "notes": [
+   "TEST A en cours, jour 2/14 (21/12 au 03/01) : 0 publication le 22/12. Twitch du jour sans moment Inoxtag ni actu chaude (le seul candidat, le Masterkill Gotaga×Inoxtag×Michou, est déjà publié deux fois). Release « sources » vide. Bilan du test attendu le 04/01/2027.",
+   "Contrôle IA (containsSyntheticMedia false) appliqué avec succès aux 3 Shorts du 21/12. Réponses aux commentaires : 0 (non traité).",
    "21/12 : heures tirées TikTok 13:06, 18:09, 22:19 ; YouTube 13:31, 18:34, 22:48. 3 créateurs distincts. Moments choisis par estimation (clips Twitch, pas de heatmap), aucun moment fort net.",
    "Release « sources » vide : Twitch seul. Lancer REPLIK-sources.command redonnerait de la matière.",
    "Contrôle IA (containsSyntheticMedia false) appliqué avec succès aux 9 Shorts des 18, 19 et 20/12 (quota YouTube revenu). Réponses aux commentaires : 0 (non traité).",

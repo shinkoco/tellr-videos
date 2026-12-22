@@ -99,6 +99,12 @@
    "forts_trouves": 0,
    "publies": 3,
    "note": "aucun moment fort net ; Release vide, Twitch du jour : Mastu (long, compilation de chutes au ski), Squeezie et Yavanah en courts ; moments par estimation"
+  },
+  {
+   "date": "2026-12-22",
+   "forts_trouves": 0,
+   "publies": 0,
+   "note": "TEST A : rien d'exceptionnel (pas d'Inoxtag, pas d'actu chaude), 0 publication"
   }
  ],
  "creneaux_ancien": [
@@ -323,5 +329,10 @@
   "court_s": "8-15",
   "long_total_s": "61-66",
   "voix_off": false
+ },
+ "test_A": {
+  "depuis": "2026-12-21",
+  "jusqu_au": "2027-01-03",
+  "par_jour": "1-2"
  }
 }
