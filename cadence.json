@@ -105,6 +105,12 @@
    "forts_trouves": 0,
    "publies": 0,
    "note": "TEST A : rien d'exceptionnel (pas d'Inoxtag, pas d'actu chaude), 0 publication"
+  },
+  {
+   "date": "2026-12-23",
+   "forts_trouves": 0,
+   "publies": 0,
+   "note": "TEST A : Release vide ; Twitch du jour sans Inoxtag ni actu chaude (top clips < 700 vues) ; 0 publication"
   }
  ],
  "creneaux_ancien": [

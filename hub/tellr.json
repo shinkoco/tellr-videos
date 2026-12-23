@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22",
- "date_label": "Lundi 21 décembre 2026",
+ "updated": "2026-12-23",
+ "date_label": "Mercredi 23 décembre 2026",
  "alerts": [],
  "channel": {
   "name": "TELLR",
-  "headline": "TEST A jour 2/14 : aucune publication aujourd'hui (rien d'assez fort)",
-  "summary": "22/12 : aucun moment Inoxtag, collab à fort enjeu ni actu chaude exceptionnelle ; 0 publication plutôt que du remplissage.",
+  "headline": "TEST A jour 3/14 : aucune publication aujourd'hui (rien d'assez fort)",
+  "summary": "23/12 : aucun moment Inoxtag, collab à fort enjeu ni actu chaude exceptionnelle ; Release vide ; 0 publication plutôt que du remplissage.",
   "today": [],
   "upcoming": [
    {
@@ -204,7 +204,8 @@
    "Release « sources » vide : Twitch seul. Lancer REPLIK-sources.command redonnerait de la matière.",
    "Contrôle IA (containsSyntheticMedia false) appliqué avec succès aux 9 Shorts des 18, 19 et 20/12 (quota YouTube revenu). Réponses aux commentaires : 0 (non traité).",
    "Long du jour : compilation de 3 passages de chutes de Mastu (même live), rubrique #7. Mastu : 2e/3e passage en 8 jours, plafond respecté sur 7 jours glissants.",
-   "Bilan lundi : longs 454 vues en moyenne (6 clips) contre 444 pour les courts (12) : pas d'écart net, échantillon trop petit pour conclure."
+   "Bilan lundi : longs 454 vues en moyenne (6 clips) contre 444 pour les courts (12) : pas d'écart net, échantillon trop petit pour conclure.",
+   "TEST A en cours, jour 3/14 : 0 publication (Release vide, Twitch sans Inoxtag ni actu chaude, top clips < 700 vues). Contrôle IA appliqué aux 3 Shorts du 21/12. Réponses aux commentaires : 0 (non traité). Décision attendue au bilan du 04/01 : arrêter si moyenne < 1 500 vues."
   ],
   "analyses": [
    {
